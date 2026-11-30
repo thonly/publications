@@ -346,6 +346,10 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-11-30, later — a second defect fix inside the P-HN window, logged (no entry added; the total stays 161).**
+
+- The rules above name the founder's own visits as a contaminant, excluded by the beacon's admin flag. **heartbank.net's beacon did not carry that flag**: it came over from the old site without it. It does from 2026-11-30 14:05 PST, 22:05 UTC (deployed after a test of the shipped file, run five ways against the old one). Between the window's opening at 13:05 PST and then, a visit from the founder's own browsers carried no flag, and it cannot be told apart afterwards. The window continues; the read will state this gap beside its numbers.
+
 **2026-11-30 — the P-HN window opens (no entry added; the total stays 161).**
 
 - **The moment, as the reading rules owed:** heartbank.net first served the static rebuild to visitors when an old Cloudflare Worker route on the zone was deleted, at a time the session's record places between 12:48 and 13:04 PST. The window is therefore stated from the later bound: **2026-11-30 21:05 UTC (13:05 PST) to 2027-02-28 21:05 UTC**, read once after it closes. The few minutes it gives up are named here rather than guessed.
