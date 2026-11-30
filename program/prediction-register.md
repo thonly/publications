@@ -346,6 +346,11 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-11-30, later still — a change to the front door inside the P-HN window, logged (no entry added; the total stays 161).**
+
+- At 2026-11-30 22:52 UTC (14:52 PST) heartbank.net's front door gained one card, first among the cards below its shelves: the Forest of Humankind at `humankind.333.eco`, in that page's own words. The card was part of the front door as ruled on 2026-11-29, to appear once the forest was live; the founder announced it live and asked for the link the same afternoon.
+- The front door's line and its shelves are unchanged, so under the reading rules the window continues for all three predictions. The card leads away from the documents, so it can only lower **P-HN2**'s share, never raise it. The read states this beside its number.
+
 **2026-11-30, later — a second defect fix inside the P-HN window, logged (no entry added; the total stays 161).**
 
 - The rules above name the founder's own visits as a contaminant, excluded by the beacon's admin flag. **heartbank.net's beacon did not carry that flag**: it came over from the old site without it. It does from 2026-11-30 14:05 PST, 22:05 UTC (deployed after a test of the shipped file, run five ways against the old one). Between the window's opening at 13:05 PST and then, a visit from the founder's own browsers carried no flag, and it cannot be told apart afterwards. The window continues; the read will state this gap beside its numbers.
