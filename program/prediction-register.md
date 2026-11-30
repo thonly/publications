@@ -346,6 +346,12 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-11-30 — the P-HN window opens (no entry added; the total stays 161).**
+
+- **The moment, as the reading rules owed:** heartbank.net first served the static rebuild to visitors when an old Cloudflare Worker route on the zone was deleted, at a time the session's record places between 12:48 and 13:04 PST. The window is therefore stated from the later bound: **2026-11-30 21:05 UTC (13:05 PST) to 2027-02-28 21:05 UTC**, read once after it closes. The few minutes it gives up are named here rather than guessed.
+- **What came before it, and is outside it:** from the custom domain's making (12:16 PST, Cloudflare's record) to the route delete, that Worker answered every visitor outside Long Beach with a one-line placeholder page and forwarded Long Beach to the old app, so no visitor saw the rebuild. No reading of P-HN1 to P-HN3 was made then or since.
+- **One defect fix, logged under the reading rules, the window continuing:** the legal pages' two small links (the host crumb and the link to every version) were made 24 px tall targets, deployed at 13:43 PST the same day. The front door's line and its shelves are unchanged.
+
 **2026-11-30 — three added (P-HN1 to P-HN3). Total now 161.**
 
 - All three in Chapter I, beside P-LP1 to P-LP5 (heartbank.org's rebuilt door, the pattern they follow), for the static rebuild of heartbank.net (MA A765). Ruled 2026-11-29 (*"Approve all"*: a reach prediction pre-registered before launch, against the baseline); the thresholds are the substrate's proposals, approved by the founder 2026-11-30 (*"1: approve"*).
