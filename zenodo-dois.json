@@ -523,12 +523,12 @@
  },
  "prediction-register": {
   "concept_doi": "10.5281/zenodo.22132689",
-  "deposition_id": 24600276,
-  "doi": "10.5281/zenodo.24600276",
+  "deposition_id": 24698090,
+  "doi": "10.5281/zenodo.24698090",
   "published": true,
   "sandbox": false,
-  "sha256": "ca6a3e42b8fc2f37cddf3fd963f49a2ff3665ca5ac0a56e7acea5c40136d332f",
-  "url": "https://zenodo.org/records/24600276"
+  "sha256": "aec1f87f1be6dd985e5bccb6d3c7420c08dedb1224f6289fa4accf78f7c77a79",
+  "url": "https://zenodo.org/records/24698090"
  },
  "proof-of-coordinate": {
   "concept_doi": "10.5281/zenodo.21947366",
