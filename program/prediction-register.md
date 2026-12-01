@@ -354,6 +354,16 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-11-30, latest — a change to heartbank.org inside the P-LP window, logged (no entry added; the total stays 163).**
+
+- At 2026-12-01 06:33 UTC (2026-11-30 22:33 PST) the *Elsewhere* row near the foot of heartbank.org, on `/` and `/km/` alike, gained two cards beside its three: *Families* (the Forest of Humankind, `humankind.333.eco`) and *Thanks* (the Zero-Point Game℠, `earth.333.eco`). The founder asked for them the same evening, after the substrate had advised waiting until the read on 22 January 2027.
+- The top of the page, the storyboard and the link to the app are unchanged, so under the reading rules the window continues. The new cards lead away from the app, so they can only lower **P-LP2a**'s share, never raise it; **P-LP3** compares two pages that changed alike. **P-LP1** (search clicks) and **P-LP4**/**P-LP5** (readers shown the storyboard and the top of the page) do not reach the row that changed. The read states this beside its numbers.
+
+**2026-11-30, latest — a second change to heartbank.net's front door inside the P-HN window, logged (no entry added; the total stays 163).**
+
+- At 2026-12-01 06:31 UTC (2026-11-30 22:31 PST) heartbank.net's front door gained a second card, beside the forest's: `earth.333.eco`, in that page's own words. Unlike the forest's card, it was not part of the front door as ruled on 2026-11-29; the founder asked for it the same evening, after the substrate noted that the front door linked the forest but not the record HeartBank® keeps.
+- The front door's line and its shelves are unchanged, so under the reading rules the window continues for all three predictions. Like the forest's, the card leads away from the documents, so it can only lower **P-HN2**'s share, never raise it. The read states this beside its number.
+
 **2026-11-30, late — two added (P-LT1, P-LT2). Total now 163.**
 
 - *Instrumented but outside the core*: whether practicing a language by imitating one's own cloned voice beats imitating an invented voice, and beats reading alone. Registered before any test sentence is written and before anything is recorded; ruled the same evening as part of keeping a person's cloned voice at heartbank.me (the founder: *"approve everything"*), and started on his word (*"start blind language test"*). He chose the bands (*"Own voice clearly more"*, for both) and the length (*"Longer: 14 days"*); the substrate's lower estimates were sealed first.
