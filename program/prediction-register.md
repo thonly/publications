@@ -29,12 +29,12 @@ This is a living document and the count rises. It opened at sixty-seven on 2026-
 
 | | Count |
 |---|---|
-| Total registered | **161** |
-| Published here | 160 |
+| Total registered | **163** |
+| Published here | 162 |
 | Withheld (operational) | 1 |
 | Already carried by a published paper | 59 |
 | Memory-only at first publication (2026-08-27) | 22 (21 published here + 1 withheld) |
-| Receiving first public timestamp here | 101 |
+| Receiving first public timestamp here | 103 |
 | **Run** | **7** (two desk censuses · five formal checks: P-FA1, P-FA2a, P-FA2b, P-FA4, P-FA5) |
 | **Field tests run** | **3** — pilot-scale reads against a falsifier, all from one pilot: P-PL2 held, P-PL4 and P-PL9 went against the prediction (see Revisions, 2026-11-08). The first field test beyond the pilot stays gated on August 2027 |
 | Running (instrument live; unread, restricted, baseline only, or not yet final) | 9 |
@@ -217,6 +217,7 @@ Registering the first span-chapter prediction is the largest open item in this p
 | P-BM1, P-BM2, P-BM3, P-BM4 | — (no paper yet; first public here) | Whether a signed mail leads its reader to hold a name, to sign a mail of their own, or to thank its sender — wording below |
 | P-BD1, P-BD2, P-BD3 | `every-face-signed-this-cut` | What the first film made with lent likenesses costs, whether its actors watch the cut they sign, and how long the last signature takes — wording below |
 | P-VL1, P-VL2, P-VL3, P-VL4, P-VL5, P-VL6, P-VL7 | — (no paper yet; first public here) | Whether a thank-you sticker carried inside an order travels around one village of home shops, brings people together in person, and moves money between the village's shops — wording below |
+| P-LT1, P-LT2 | — (no paper yet; first public here) | Whether practicing a language by imitating one's own cloned voice beats imitating an invented native voice, and beats reading alone — wording below |
 
 **The Machine Dāna predictions (registered 2026-09-27, before the paper and before any instrument).** The founder's own
 predictions: direction, measure and threshold are his; the sandbox design and sample floors are substrate-set. The instrument is a
@@ -320,6 +321,13 @@ comparison was repaired to a staggered launch before registration).
 - **P-VL5** — **The next circle** — by the close, **at least one person** who first met a stamp as a gift's recipient issues stamps from a shop of their own. *Falsifier: none → the circle does not reproduce; it is one shop's program.* · *Status:* Unrun · *Provenance:* First public here
 - **P-VL6** — **Money between the shops (the crux)** — the order in which the village's participating shops begin issuing stamps is drawn by B-Called℠, a seed no one controls and anyone can recompute. A shop's monthly value of orders placed with it by OTHER participating shops, recorded through HeartBank Shops, rises after it begins issuing stamps by **at least 20% more** than the same before-to-after change in the shops that have not yet begun. *Falsifier: a smaller gap, or none → the stamp does not move money between the village's shops, and the mission's mechanism is not this one.* Scored only if **6 or more** shops take part. Published only as totals across shops, never one shop's sales. ⚠️ It measures money RECORDED through the platform, never all money in the village: a shop that starts recording purchases it used to settle in cash raises the number without moving new money, and the read must say so. · *Status:* Unrun (instrument and draw unbuilt) · *Provenance:* First public here
 - **P-VL7** — **The traceable path** — of the orders stamp-issuing shops receive in the season, taken together, **at least 10%** come from buyers who first reached the shop through a stamp's link (a link marked as coming from a stamp, as the B-Mail predictions mark theirs). *Falsifier: under 10% → the stamp rarely brings a shop a new buyer.* · *Status:* Unrun (instrument unbuilt) · *Provenance:* First public here
+
+**The language test (registered 2026-11-30, before any test sentence is written and before anything is recorded).** A person who learns a language may practice by imitating a voice; with a clone of their own voice they can imitate themselves speaking it well. The founder, learning to speak Khmer better, is the one learner, and the predictions are his: he chose each band from four the substrate offered. The substrate's own estimates were recorded in a private, timestamped record pushed before he was asked: about **+0.1** point for P-LT1 and about **+0.35** for P-LT2, below both bars.
+
+*The instrument, the same for both.* About 72 everyday Khmer sentences are written and checked by a native reader. The founder reads each one aloud once, cold, before any of them has been spoken by a model. Each sentence is then spoken by two voices from the same speech model: his own cloned voice (his timbre; the model supplies the Khmer) and an invented male Khmer voice that belongs to no one. Family members who read Khmer check both renderings of every sentence; a sentence wrong in either voice is dropped. Sixty that pass are drawn into three groups of 20, in an order no one controls (B-Called℠, seeded by a future drand round named before the draw): **own voice** (he imitates his clone) · **invented voice** (he imitates the invented voice) · **read only** (he reads it aloud with nothing to imitate). He practices for **fourteen days**, the same number of repetitions for every sentence in every group, then reads all sixty aloud again in the same room on the same phone. Family members who read Khmer, up to three, hear each sentence's two readings in random order, not told which came first or which group the sentence is in, and score on five points which sounds more like a native speaker (−2 to +2; positive means the later reading). A sentence's score is the mean over the judges who score every pair; each judge also scores ten pairs twice, which measures their consistency. The learner cannot be blind (he knows which voice is his); the judges are.
+
+- **P-LT1** — **One's own voice teaches better than a stranger's** — the sentences practiced by imitating his own cloned voice improve, on average, **at least 0.5 point more** than the sentences practiced by imitating the invented voice. *Falsifier: a difference under 0.5 point → hearing oneself speak well teaches no better, in this test, than hearing anyone speak well.* · *Status:* Unrun · *Provenance:* First public here
+- **P-LT2** — **A model beats none, and one's own voice is enough** — the sentences practiced by imitating his own cloned voice improve, on average, **at least 0.5 point more** than the sentences only read aloud. *Falsifier: a difference under 0.5 point → imitating his own cloned voice adds little to reading aloud.* · *Status:* Unrun · *Provenance:* First public here
 ---
 
 ## Withheld
@@ -345,6 +353,13 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 ---
 
 ## Revisions
+
+**2026-11-30, late — two added (P-LT1, P-LT2). Total now 163.**
+
+- *Instrumented but outside the core*: whether practicing a language by imitating one's own cloned voice beats imitating an invented voice, and beats reading alone. Registered before any test sentence is written and before anything is recorded; ruled the same evening as part of keeping a person's cloned voice at heartbank.me (the founder: *"approve everything"*), and started on his word (*"start blind language test"*). He chose the bands (*"Own voice clearly more"*, for both) and the length (*"Longer: 14 days"*); the substrate's lower estimates were sealed first.
+- **Reading rules.** Read once, after every judge has finished or 21 days after the second reading, whichever comes first. A judge who does not score every pair is left out, and that is reported. Sentences are dropped only at the check, before the draw; if fewer than sixty pass, the three groups shrink equally and the entry says so. Beside each difference the read reports a one-sided permutation test (10,000 shuffles of the group labels, the seed fixed in advance), each judge's own result and consistency, and the checkers' comparison of the two voices: if the clone's Khmer sounds less native than the invented voice's, that works against P-LT1 and is stated. With twenty sentences a group, a difference near half a point can arise by chance, so a result close to either bar is weak evidence either way. One learner is not a population: whatever the result, it says what happened for him.
+
+**The Summary moves:** total 161 → 163, *published here* 160 → 162, *receiving first public timestamp here* 101 → 103. The reconciliation holds: 59 + 103 = 162 published here, plus the one withheld, is 163.
 
 **2026-11-30, later still — a change to the front door inside the P-HN window, logged (no entry added; the total stays 161).**
 
