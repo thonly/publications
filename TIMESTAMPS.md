@@ -1054,3 +1054,11 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | program/prediction-register | `.ots` → `.r36.ots` (Bitcoin-complete, 2 attestations, upgraded before rotation); new `ca6a3e42b8fc…` *(calendar-only at stamping)* | `2026-11-27.sha256` (UTC) | 10.5281/zenodo.24600276 | 2.5.87 |
+
+### 2026-11-30 — `prediction-register`: P-LT1 and P-LT2 registered, the blind language test (founder: *"start blind language test"* · *"Own voice clearly more"* ×2 · *"Longer: 14 days"*; total 163)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| program/prediction-register | `.ots` → `.r39.ots` (Bitcoin-complete, 2 attestations, upgraded before rotation); new `f4fa2b1ecc59…` *(calendar-only at stamping)* | `2026-12-01.sha256` (UTC) | 10.5281/zenodo.24707944 | 2.5.90 |
+
+*Note:* `.r37.ots` and `.r38.ots` were rotated earlier on 2026-11-30 for the P-HN revisions by another session and have no row in this log.
