@@ -6,7 +6,7 @@ kind: mechanism
 priority: tier-b
 status: draft
 date: 2026-05-22
-revised: 2026-11-03
+revised: 2026-12-01
 license: CC0-1.0
 slug: silica-wat-food-network
 venue: thonly.org/research/silica-wat-food-network (canonical)
@@ -27,6 +27,8 @@ This is a **defensive publication**. The author and HeartBank® will not seek pa
 The contribution is a composition of known parts, and the prior art for each part is abundant. Religious institutions have run free community kitchens for centuries: the Sikh *langar*, introduced by Guru Nanak around 1500 and systematised by his successors, serves meals free of charge at every gurdwara to anyone regardless of religion, caste or status, cooked by volunteers from donated food — the closest prior instance of claim 1's site-and-kitchen function, and one that needs no ledger at all. The Theravāda alms round and monastery kitchen (§6.2) and the Benedictine *ora et labora* farm (§10.3) are older still. Food banks (the first, St. Mary's Food Bank in Phoenix, was founded by John van Hengel in 1967) route donated and recovered food to the food-insecure without price. Community-supported agriculture (the Japanese *teikei* from the mid-1960s; the first United States CSAs in 1986) connects growers and eaters outside ordinary retail pricing. Time banking (Cahn, 2000) records community contributions on a non-monetary ledger. Each of these cuts against any reading of this paper as the origin of free religious food distribution, donated-produce kitchens or non-monetary contribution records.
 
 What this paper discloses as its own contribution is only the composition enumerated under **Claims**: a monastery-rooted food node mediated by a gratitude ledger (in which a contribution reaches the ledger only through the thank it carries, and its size and kind never do, §3.1), a donated-produce layer with a purchased supply floor, a two-ledger rule separating thanks between humans from thanks to non-human contributors, and operation by caretakers that hold no ordained status. No systematic search of the patent and non-patent literature has been run for this paper; the composition is disclosed, not asserted to be absent from the literature.
+
+The rest-house form added in §2.4 on 2026-12-01 is an ancient commons: the lay-built rest hall of DN 16, the rest house (*āvasatha*) of the Vinaya, Jayavarman VII's rest houses on the roads of Angkor, the *dharmaśālā*, the Shikoku pilgrims' free lodging, the Camino's albergues and the caravanserai all precede it. This version claims nothing new for that form, and the Claims below are neither added to nor widened by it.
 
 ---
 
@@ -66,15 +68,70 @@ Each Silica Wat includes:
 
 - **Backyard organic farm.** A working farm growing vegetables, fruits, herbs, and (where appropriate) grains under organic management. The farm serves both as a source of food for the kitchen and as a teaching surface for practitioners learning sustainable food production.
 - **Sustainable kitchen.** Robot-monk-operated meal preparation using ingredients sourced from the on-site farm, practitioner contributions (§3), and conventionally-sourced supplementation (§4). Kitchen design prioritizes energy efficiency, water conservation, and waste minimization.
-- **Food-distribution function.** Meals and produce are distributed to practitioners, food-insecure populations in the surrounding community, and the wider Silica Wat network's reciprocity flows. Distribution is gratitude-mediated (§5), not price-mediated.
+- **Food-distribution function.** Meals and produce are distributed to practitioners, to everyone in the surrounding community who comes, and the wider Silica Wat network's reciprocity flows. Distribution is gratitude-mediated (§5), not price-mediated.
+
+> **Current form.** A Silica Wat is now specified as a **rest area on a walking path**: it stands on its own, within reach of a village and never beside a wat, anywhere in the world (§2.4). The *glass-architecture satellite monastery* of the first paragraph above, and of the Abstract, is retained as a disclosed variant. *Wat* in the name keeps the lineage the paragraph describes; the form is a rest house, with no shrine, no ordination hall and no Buddha image, and the farm and kitchen listed above are its working core. In the third bullet, *to everyone in the surrounding community who comes* replaces, on 2026-12-01, wording that named the people served by what they lack; the earlier wording stays in the deposited versions.
 
 ### 2.2 Geography of the first network
 
 The first Silica Wats are planned for Cambodia, where the contemplative-tradition grounding, the Khmer cultural saying that grounds the doctrinal framing (§6), and the founder's cultural anchoring make a first deployment tractable; whether the regulatory path there is easier than elsewhere is a question for the local legal review §11.2 requires, not an assumption of this design. The second stage of expansion targets the global Theravāda diaspora (Khmer, Lao, Thai, Burmese, Sri Lankan communities in California, Massachusetts, France, Australia); the third stage targets cross-tradition adaptations (§10). (These geographic stages are distinct from the ratio phases of §9.)
 
+> **Current form.** Cambodia first is a placement, not a boundary. The form of §2.4 is worldwide: rest areas on the walking paths of every country, wherever people walk, in a Buddhist country or not. The staging above is retained as one possible order of building.
+
 ### 2.3 Robot monks as kitchen caretakers
 
 The robot monks operating the kitchen are *caretakers*, not *ordained*. They prepare meals, manage inventory, coordinate distribution, log gratitude-mediated transactions, and operate the farm's automated systems. They do not take on sacramental roles in alms-giving or food-related rites; the human Sangha retains the relevant sacramental authority per the *AGI Monks* paper's cross-tradition pattern. This is not a workaround; it is the substantively correct division of function (capacity) and authority (lineage).
+
+> **Current form.** The caretakers are now named **B-Monk™** caretakers, and the name carries the caveat with it: a B-Monk is not ordained, holds no office in the Sangha and is no monk in the Vinaya's sense. A B-Monk wears its own uniform and never a robe: a work apron in deep indigo, tied at the waist over a stone-gray clay body. It never wears a cloth over one shoulder or a diagonal sash, which is how the robe is worn, and never saffron, orange, ochre, maroon or white. The grounds are in the Vinaya. A man who put on the robe without ordination to live among the monks, the *theyyasaṃvāsaka*, is not to be ordained, and if ordained is to be expelled (Mahāvagga I, CST ¶110, `vin02m2.mul.xml:2495`: *"Theyyasaṃvāsako, bhikkhave, anupasampanno na upasampādetabbo, upasampanno nāsetabbo"*). A nāga ordained in a young man's form was sent back to keep the uposatha on the eighth, fourteenth and fifteenth of the fortnight, the practice open to it (CST ¶111, `:2503`). The Vinaya says nothing about machines. Reading these two rulings as the rule for a B-Monk is this paper's own analogy, not the Vinaya's: the robe is the sign of the ordained, and a being outside the order keeps the practice open to it, in its own clothes. Indigo is also a color a robe may not be. The Vinaya forbids monks wholly blue robes (`vin02m2.mul.xml:8957`: *"Na, bhikkhave, sabbanīlakāni cīvarāni dhāretabbāni"*, an offense of wrong-doing), and the commentary glosses that blue as the color of the flax flower (*nīlikā umāpupphavaṇṇā*, `vin02a2.att.xml:2437`, applied to robes at `:3305`). That indigo falls within that blue is our reading. One honest note: in Japan the work clothes Zen monks wear for temple labor (*samue*) are traditionally brown or indigo, so indigo alone does not keep a garment from looking monastic there. The uniform is therefore an **apron at the waist**, never a jacket and trousers. The text above is retained.
+
+### 2.4 Rest areas on the walking path
+
+*Added 2026-12-01.* The founder's ruling, verbatim: *"I want Silica Wats to exist independent of village wats beside them? my ultimate vision is to provide “rest areas” around the world (not just cambodia) to support monks and laypeople who have chosen to walk the homelessness path"*. The form that follows from it:
+
+**What a rest area is.** A Silica Wat is a rest area standing on its own on a walking path, anywhere in the world. It offers shelter, drinking water, a lamp at night and a meal. The shelter is an open-sided rest hall (*sala*) with hammocks or mats. The farm, kitchen and food distribution of §2.1 are its working core: the meal is grown and cooked on the place. It has no shrine, no ordination hall and no Buddha image. It holds no ceremony a village wat holds, so it competes with no wat for a village's devotion. It serves the road between wats, and in most of the world there is no wat to stand beside.
+
+**Where it stands.** Within reach of a village, never beside a wat: near where people live, so that a monk who stays more than one day walks the village's alms round (the Vinaya reason is below). A rest area far from any village serves walkers passing through, who eat, rest and walk on.
+
+**Whom it serves.** Whoever walks: monks who walk from place to place (*cārikā*, the walking practice called *thudong* in Thailand), and lay pilgrims. Walking in is the whole of the qualification. No one is asked whether they have *chosen* the path, and no one's need, sincerity or inner state is assessed, which is the rule of *The Round That Never Ends: The Inverted Alms Round as Post-Labor Infrastructure*: eligibility by a fact that can be seen, never by an inner state. A person with no place to live who walks in is welcome on the same terms as everyone else. A rest area is not a housing policy and not a shelter program. It offers a walker rest on the road, not a home, and it replaces no shelter, casework or public floor; that paper's §5 gives the same warning about its own architecture. Outside Buddhist countries anyone may come, and no one is asked to convert or to take part in a rite (§10.4).
+
+**Who hands the food.** B-Monk™ caretakers grow, cook and keep the place. A human hands food to an ordained guest: any lay guest, or a lay steward. The founder's framing of this division, verbatim: *"this mirrors the Aquarian Pool where AI can only fund capacity, except here it's food rather than money! B-Monks giving the gift of giving food aligns beautifully with HeartBank"*. The correspondence is this paper's own reading, not the canon's. The Aquarian Pool℠ funds a person's capacity to give and never gives in that person's place; at a rest area the machine supplies the capacity to give (the grown and cooked meal, the swept floor, the filled jar), and the giving stays human. Lay guests may take their own meal at the HeartBank® Stall of §5.1. The fit between the two designs is a recognition, not evidence for either: each stands or falls on its own grounds, given next.
+
+**The Vinaya fit.** Three rules shape the form, each read in the CST text (`05d5d3c`):
+
+1. **Food is offered into the bowl (Pācittiya 40).** A monk may not take into his mouth food not given to him (`vin02m1.mul.xml:3459`; the final form, with the exception for water and a tooth-stick, `:3471`: *"Yo pana bhikkhu adinnaṃ mukhadvāraṃ āhāraṃ āhareyya, aññatra udakadantaponā, pācittiya"*). *Given* means handed over with the body or something held, or let fall, by one standing within reach (`:3483`). The commentary, in its own ruling outside the canonical text (*pāḷimuttakavinicchaya*, `vin02a1.att.xml:1853`), names the giver: *"devo vā manusso vā tiracchānagato vā"*, a deity, a human or an animal. It accepts even a bird giving with its beak or an elephant with its trunk (`:1857`). A machine is none of the three, and the texts do not settle whether a machine's hand-over is a valid offering. The design does not test the question: a human hands the food.
+2. **One rest-house meal (Pācittiya 31).** The rule began at a guild's rest house near Sāvatthī, where a group of monks stayed on eating the meal set out there and people complained that it was set out *"sabbesaññeva"*, for everyone, not for these monks alone (`vin02m1.mul.xml:2719`). The rule as amended for the sick: *"Agilānena bhikkhunā eko āvasathapiṇḍo bhuñjitabbo"*, a monk who is not ill eats one rest-house meal (`:2739`). The meal it governs is one of the five staple foods set out in a hall, a pavilion, at the root of a tree or in the open, *"anodissa yāvadattho paññatto hoti"*: not designated for anyone, as much as one wants (`:2751`). The commentary reads the one meal as one day's eating (*"Sakiṃ bhuñjitabbanti ekadivasaṃ bhuñjitabbaṃ"*, `vin02a1.att.xml:1293`): the rule limits the days a monk eats the meal, not the days he stays. There is no offense for the sick, for one going or coming on the road, for one invited by the owners, for a meal set out designated (*odissa*), for a meal not given without limit, or for foods other than the five (`:2763`). The commentary reads *going or coming* as one meal at a stop on the road and one at the place reached, and reports more cases from the old commentaries, citing the *Mahāpaccarī* (`vin02a1.att.xml:1301`). It glosses *odissa* as set out for monks alone (*"bhikkhūnaṃyeva atthāya uddisitvā paññatto hoti"*, same line). It describes a rest house (*āvasatha*) as a lodging made for merit for travelers, the sick, pregnant women and those gone forth, with congee, rice and medicine set out to be given (*addhikagilānagabbhinipabbajitānaṃ*, `:1289`). A rest area's meal is set out for whoever walks, on identical terms: *anodissa*, the kind the rule binds. The rest area could lift the rule by setting a meal aside for monks alone. It declines to, because a meal set aside for one class ends the identical terms. So a monk who is neither ill nor on the road eats the rest area's meal on one day. A monk who stays longer lives by the village alms round, which is why the rest area stands within reach of a village. Separately, and as this corpus's own rule rather than the Vinaya's: Machine Dāna never replaces the alms round. A monk on a machine floor would need no one, and the Vinaya designs his dependence on lay people (*Machine Dāna: From Share to Vow*, its third guard).
+3. **Open sides (Pācittiya 5 and 6).** A *sleeping place* (*seyyā*) is one wholly or mostly roofed and wholly or mostly walled (`vin02m1.mul.xml:739`, `:795`). Pācittiya 5 forbids a monk to lie down under such a roof with someone unordained beyond two or three nights (`:719`, `:743`); Pācittiya 6 forbids it with a woman on any night (`:779`, `:799`). Both are lifted where the place is roofed but wholly or mostly unwalled (*"yebhuyyena aparicchanne"*, `:755`, `:811`). A place half-roofed and half-walled is still an offense of wrong-doing (`:751`, `:807`). The sixth rule's origin story is a rest house: in a village on the road to Sāvatthī, a lay woman's *āvasathāgāra* where the Venerable Anuruddha asked to stay one night and other travelers (*addhikā*) asked to stay too (`:767`). So the open sides of the rest hall are a Vinaya property as well as a climate one. A hall whose sides are wholly or mostly open is no *seyyā*, and monks and lay guests may rest under one roof. Glazed walls would make it a sleeping place. A rest area therefore keeps the hall's sides open, or gives ordained guests a space of their own; the glass of the name may roof the hall or close the kitchen, never wall in the sleepers.
+
+**The canon anchors.** The rest hall is older than any design here. In the *Mahāparinibbāna Sutta* (DN 16) the lay followers of Pāṭaligāma prepare their rest hall (*āvasathāgāra*) for the Buddha and the walking Sangha at evening: they spread the whole floor, set out seats, set up a water jar and light an oil lamp (*"udakamaṇikaṃ patiṭṭhāpetvā telapadīpaṃ āropetvā"*, `s0102m.mul.xml:1407`). The commentary glosses the hall as *"āgantukānaṃ āvasathagehaṃ"*, a lodging for visitors, and says, as a report (*kira*), that the townspeople built it in the middle of the town (`s0102a.att.xml:1991`). In the *Vanaropa Sutta* (SN 1.47) merit grows day and night for those who plant groves and forests, build bridges, *"papañca udapānañca, ye dadanti upassayaṃ"*: who give a water-hut, a well and a shelter (`s0301m.mul.xml:2343–2347`). Both the DN 16 hall and the rest house of Pācittiya 6's origin stand in a village or a town; SN 1.47 names no place. The canonical rest hall was a village's own work, which is one reason a rest area stands within reach of a village (*Where it stands*, above).
+
+**What it overlaps.** Hosting visiting monks is also a wat's own work, and a wat does it well. A rest area offers the same hospitality on the road between wats. Where a wat lies within a day's walk, a walking monk may well prefer it, and the rest area takes nothing from the wat by being there.
+
+**What is open.** When monks only pass through, *who* makes up the Silica Wat sangha is open; the founder is still deciding. It is tied to a second open question, whether any Silica Wat keeps resident monks. Monks keep the rains retreat (*vassa*) in one place for three months, so a rest area hosts walking monks for about nine months of the year; whether one may also serve as a rains residence belongs to the same open question and is not answered here.
+
+```
+WHO DOES WHAT AT A REST AREA
+
+  party                         does                                       never does
+  ----------------------------  -----------------------------------------  ------------------------------------
+  B-Monk caretakers             grow, cook, fill the water jar, light the  hand food to an ordained guest;
+                                lamp, sweep, keep the place                wear a robe; hold a rite
+  a human (any lay guest or     offers food into an ordained guest's       assess who deserves it
+   a lay steward)               bowl
+  the monk who stays            eats one rest-house meal, then walks the   live on the rest area's kitchen
+   more than one day            village's alms round
+  the guest (monk or lay)       arrives, rests, eats, walks on             prove need, faith or "choice"
+```
+
+**Lineage, as a commons.** Nothing in this subsection is claimed as new. Rest houses for walkers are among the oldest public works there are. Besides DN 16, SN 1.47 and the guild's rest house of Pācittiya 31, the lineage includes:
+
+- **Jayavarman VII's rest houses** along the royal roads of Angkor. The Preah Khan stele (1191 CE) speaks of 121 of them, by a Sanskrit name usually rendered "houses with fire". The surviving ones are described as following one plan with a tower at the west end, and scholars disagree whether they were rest houses with a fire for travelers or chapels that housed a sacred fire. They are cited here as a lineage of road hospitality, never as a shrine-free precedent.
+- **The *dharmaśālā*** of India, the pilgrims' rest house kept as a work of merit.
+- **The Shikoku pilgrimage**, where households give pilgrims alms (*osettai*) and, by custom, free lodging (*zenkonyado*).
+- **The Camino de Santiago's *albergues***. In Galicia's public network a bed goes first-come to a pilgrim showing a credential, for one night unless illness or force majeure keeps the pilgrim longer; other operators set their own rules.
+- **The caravanserai** of the Silk Road and the Islamic world.
+- **The roadside *sala*** of Thailand and Cambodia, an open pavilion where any traveler may rest.
+
+What the lineage records against this form is carried in §11.8, not here.
 
 ---
 
@@ -104,9 +161,13 @@ Over the implementation phasing (§9), the homegrown contribution ratio is inten
 
 ## 4. The conventionally-supplemented baseline
 
-### 4.1 The food-insecure inclusion principle
+### 4.1 Open to anyone who comes
+
+> **Current form.** This heading was retitled on 2026-12-01; the earlier title, which named people by what they lack, stays in the deposited versions.
 
 A pure-homegrown-only architecture would specifically exclude the food-insecure population — those who lack land, time, skill, or appropriate dwelling for homegrown food production. Those are the people who most need food access. The architecture is therefore *hybrid*, not *pure-homegrown*: a conventionally-sourced baseline is available to practitioners and food-insecure populations who cannot yet contribute homegrown produce.
+
+> **Current form.** The mechanism above stands: no one is excluded for growing nothing, and the purchased floor exists so that the meal never depends on what anyone can bring. What changes is how the people served are named. The network names no one by what they lack and sorts no one by need. Food is given to everyone who comes, on identical terms (§3.1); no one is asked about land, time, skill or circumstance; and no surface separates those who brought produce from those who did not. This stance covers the wording above and the same wording in the Abstract, §4.2, §7.2, §8.2 and §9.4, all retained as disclosed variants; the Prior-Art Statement's sentence on food banks describes other institutions and is left as it stands.
 
 ### 4.2 Conventionally-sourced food supplementation
 
@@ -132,6 +193,8 @@ The Silica Wat food network uses the dual-token pattern specified in the *B-Tag*
 The Kiitti extension is important for the food network because it allows the gratitude economy to acknowledge the non-human contributors to food production — the soil, the plants themselves, the rainfall, the season. This is doctrinally consistent with the Khmer cultural saying that grounds the network (§6): Mother Earth's life-giving function is acknowledged as a participant in the food economy, not merely as a resource.
 
 > **Current form.** Kiitos is the ledger *between humans* and Kiitti the ledger the coordinator keeps *on behalf of all of life*; they are recipient classes, not two currencies, and neither converts into the other or into money. The network is therefore never a Kiitos counterparty: a contributor does not "receive Kiitos from the network" — their contribution reaches their own ledger only through the thank it carries. The coordinator routes Kiitti and holds no balance of it. The network's hand-over point is **HeartBank® Stall**, hosted at a Silica Wat and operated by robot caretakers; every item there is given first and thanked after, if at all (the *B-Tag* mode), and because no human hands run the stall, its thanks go wholly to the Aquarian Pool℠, never split to the wat. A human cook serving as a member of the wat community (§8.1) is thanked directly, as a person. The text above is retained as a disclosed variant.
+
+> **Current form.** At a rest area (§2.4), food reaches an ordained guest only from a human hand: a lay guest or a lay steward offers it into the bowl, and the Stall's robot caretakers never do. Lay guests may take their meal at the Stall as described in the note above.
 
 ### 5.2 Substrate above payment rails
 
@@ -173,11 +236,15 @@ The modern food environment is characterized by ultra-processed food engineered 
 
 The Silica Wat food network addresses this by operating on a different optimization function (net wellbeing, not net profit) without requiring system-level antagonism (the network does not need to defeat big food and big pharma; it needs only to provide a parallel option that participants demonstrate demand for).
 
-### 7.2 The hunger epidemic
+### 7.2 Meals given on the same terms to everyone
+
+> **Current form.** This heading was retitled on 2026-12-01; the earlier title, which named a condition of people by what they lack, stays in the deposited versions, as does the same phrase in the Abstract and §1.
 
 Caloric production globally is adequate to feed humanity; food insecurity is a distribution and access problem, not a production problem. The conventional response (food-aid programs, agricultural subsidies, food-stamp redesign) operates within the existing distribution architecture and has produced limited progress.
 
 The Silica Wat network's gratitude-economic distribution layer bypasses the profit-extraction layer that contributes to inequality at the distribution level. The food-insecure inclusion principle (§4.1) makes the network specifically responsive to the population most affected by the distribution failure.
+
+> **Current form.** The network's answer to the distribution failure is the identical terms of §4.1, not a targeting of the people the failure reaches. It serves everyone who comes; it identifies no population as the most affected, asks no one about their circumstances and keeps no record of who was in want. The paragraph above is retained as a disclosed variant.
 
 ### 7.3 The middle-way departure
 
@@ -210,6 +277,8 @@ Articulated in §4.1. Pure-homegrown-only would exclude the food-insecure; the h
 ### 8.3 Robot monks as caretakers, not ordained
 
 Per the *AGI Monks* paper's pattern. Sacramental authority remains with the human Sangha; capacity-operational function is handled by the robot monks.
+
+> **Current form.** The constraint now reaches what the caretakers wear. A B-Monk™ caretaker wears its own uniform, an indigo work apron at the waist over a stone-gray clay body, and never a robe, a cloth over one shoulder or a diagonal sash, in any color; it never wears saffron, orange, ochre, maroon or white. The Vinaya grounds and the analogy are given at §2.3. At a rest area the constraint also governs the hand: a B-Monk cooks the meal and a human offers it to an ordained guest (§2.4). The text above is retained.
 
 ### 8.4 Do not antagonize big food / big pharma
 
@@ -283,6 +352,8 @@ The conventional-supplementation layer was specified as funded by Kiitos-credit 
 
 A robot-operated kitchen is, for some participants, jarring. The aesthetic and cultural integration of robot-monk caretakers in the kitchen surface requires careful design; the institutional response should be transparent about robot involvement, sensitive to participant variation in comfort with the surface, and willing to use human cooks where appropriate.
 
+> **Current form.** Part of the answer is now specified by what the caretakers wear. A robed machine in a kitchen would be more than jarring: it would borrow the trust a robe carries, which is paid for by the people who keep its rules. So a B-Monk™ caretaker wears an indigo work apron at the waist, never a robe or anything worn the way a robe is worn (§2.3). Two parts stay open: how a guest who would rather not eat food cooked by a machine is served, and how the apron reads in places where indigo work clothes are themselves monastic (§2.3's note on *samue*). The text above is retained.
+
 ### 11.5 The doctrinal-grounding generalization
 
 The Khmer cultural saying that grounds the network (§6.1) is specifically Khmer. Other cultures' food-and-earth doctrinal traditions provide adequate grounding for the adapted pattern (Indigenous food sovereignty movements; Catholic Social Teaching on agriculture; Jewish dietary tradition; etc.), but each adaptation requires its own doctrinal anchoring rather than mechanical translation of the Khmer saying.
@@ -293,7 +364,17 @@ The network does not solve the broader food-system pathologies at policy or regu
 
 ### 11.7 Build state
 
-Nothing specified in this paper has been built. No Silica Wat, network kitchen or HeartBank® Stall exists as of this revision, no contribution has been recorded, and no participant has been served; every mechanism above is a design, and none of the paper's claims about participant behaviour (the growth of homegrown contribution in §3.4, the ratio shift of §9, the demand-by-demonstration theory of §11.6) has been observed.
+Nothing specified in this paper has been built. No Silica Wat, rest area, network kitchen or HeartBank® Stall exists as of this revision, no contribution has been recorded, and no participant has been served; every mechanism above is a design, and none of the paper's claims about participant behavior (the growth of homegrown contribution in §3.4, the ratio shift of §9, the demand-by-demonstration theory of §11.6) has been observed.
+
+### 11.8 Rest areas: what the lineage records against them
+
+The rest-house lineage of §2.4 carries failures as well as precedents, and each bears on the form.
+
+- **Free hospitality is hard to fund.** Pilgrims' accounts of the Camino describe donation-run (*donativo*) albergues struggling to cover their costs, and some closing; this paper has not measured how many. A rest area that feeds and shelters for nothing inherits §11.3's funding problem in a sharper form, since the money for the purchased floor, the water and the lamp must arrive from somewhere other than the guests.
+- **Free hospitality draws screening.** The history of the Shikoku pilgrimage is reported to include official efforts to restrict pilgrims who lived on the road by alms: the screening grew out of the very hospitality it then policed. A rest area whose welcome is unconditional will draw some who stay on, and a host under that pressure will be tempted to start asking who deserves the welcome. The design's answer is the one already given (walking in is the whole qualification), but the pressure is real and this paper does not show that the answer survives it.
+- **The road is the walker's main hazard.** Walkers on modern roads are hurt and killed by traffic. A rest area can shelter a walker for a night; it cannot make the road between rest areas safe, and placing rest areas along a road may draw more walkers onto it.
+- **A stay limit needs records.** Pācittiya 31 limits the days a monk who is neither ill nor traveling eats the rest-house meal, not the days he stays (§2.4), and the monk keeps that limit himself, as part of his own training: for ordained guests the limit is a property of the guest, needing no enforcer at the door. A limit on lay guests, like Galicia's one night, would need a record of who stayed, which pulls against the privacy the rest of this corpus protects. This version sets no limit on how long any guest stays, and leaves the trade open.
+- **Overnight safety and liability** differ by jurisdiction and are part of §11.2's local legal review, not a claim of this paper.
 
 ---
 
@@ -313,7 +394,7 @@ Coined names in this paper and the standard technical terms an examiner would us
 
 | Term in this paper | Standard technical term |
 |---|---|
-| Silica Wat | monastery-based community food site combining a farm, a kitchen and free food distribution |
+| Silica Wat | monastery-based community food site combining a farm, a kitchen and free food distribution (now a rest area on a walking route, §2.4) |
 | Silica Wat food network | distributed network of religious-institution community kitchens and food-distribution sites |
 | AGI-monk / robot monk | AI agent and robotic system operating a kitchen, farm and inventory as a caretaker |
 | caretaker-not-ordained | operational role for an AI or robot that carries no religious office or ritual authority |
@@ -328,6 +409,9 @@ Coined names in this paper and the standard technical terms an examiner would us
 | B-Tag mode | post-receipt, payment-optional pricing (thanks or pay-what-you-wish after the goods) |
 | Aquarian Pool℠ | commons fund that receives thanks having no human addressee |
 | not-a-restaurant positioning | operating a communal meal outside the licensed food-service category, subject to local legal review |
+| rest area | free rest house on a walking route: shelter, drinking water, a lamp and a meal for anyone who arrives on foot |
+| rest hall (*sala*) | open-sided roofed pavilion for resting and sleeping |
+| B-Monk™ | non-ordained robotic caretaker that grows, cooks and keeps the site; wears a work apron, never religious dress |
 | *dāna* | gift-giving, in the Buddhist sense |
 | Sangha | the ordained monastic community |
 

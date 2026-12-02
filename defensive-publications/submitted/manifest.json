@@ -1359,7 +1359,7 @@
       "claims_heading_override": [
         "## Claims"
       ],
-      "body_sha256": "5e4ad2a11ebbe0bb21fc0cc6413ec06a33bf12ff9118a291ba64134eb96a9ba5",
+      "body_sha256": "16b237ba95ad2a47fd91250ea48c55c86b2ad9c2dcd924dce9152fcc58165665",
       "posted": "2026-10-01",
       "url": "https://www.tdcommons.org/dpubs_series/11928",
       "posted_verified": {
@@ -1370,7 +1370,15 @@
         "words": 6240,
         "extra": 0,
         "missing": 0
-      }
+      },
+      "judgements": [
+        {
+          "date": "2026-12-01",
+          "from": "34583c40d1a8",
+          "to": "34583c40d1a8",
+          "note": "prose revision 2026-12-01: rest-area §2.4 and §11.8, Current-form notes, §4.1/§7.2 retitled for Sig-8; Claims and Abstract unchanged, no new claimed matter, so nothing is owed at TDCommons"
+        }
+      ]
     },
     {
       "slug": "steward-routed-alms",
