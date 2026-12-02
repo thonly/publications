@@ -1062,3 +1062,11 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | program/prediction-register | `.ots` → `.r39.ots` (Bitcoin-complete, 2 attestations, upgraded before rotation); new `f4fa2b1ecc59…` *(calendar-only at stamping)* | `2026-12-01.sha256` (UTC) | 10.5281/zenodo.24707944 | 2.5.90 |
 
 *Note:* `.r37.ots` and `.r38.ots` were rotated earlier on 2026-11-30 for the P-HN revisions by another session and have no row in this log.
+
+### 2026-12-01 — `prediction-register`: two front-door notes logged inside their windows (heartbank.net's `earth.333.eco` card inside the P-HN window; heartbank.org's *Elsewhere* cards inside the P-LP window; committed 2026-11-30 22:38 as `ccdcc18`, its chain run at the session's close)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| program/prediction-register | `.ots` → `.r40.ots` (Bitcoin-complete, 3 attestations, upgraded before rotation); new `8f50c304a50a…` *(calendar-only at stamping)* | `2026-12-02.sha256` (UTC) | 10.5281/zenodo.24738835 | 2.5.91 |
+
+*Note:* the text was served one day behind on every leg (the `f4fa2b1…` text, deposited as 10.5281/zenodo.24707944) until this run; `/publish verify` at the close found it, all four legs STALE.
