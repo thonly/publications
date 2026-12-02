@@ -613,12 +613,12 @@
  },
  "silica-wat-food-network": {
   "concept_doi": "10.5281/zenodo.21947381",
-  "deposition_id": 23933587,
-  "doi": "10.5281/zenodo.23933587",
+  "deposition_id": 24740425,
+  "doi": "10.5281/zenodo.24740425",
   "published": true,
   "sandbox": false,
-  "sha256": "3d5f25587fc7e302566b5d544b379ab62b10498e57de00a99941dfd1e99b8623",
-  "url": "https://zenodo.org/records/23933587"
+  "sha256": "b27ccc1b1c70527c10c48534d47831e6ec84c66c6e7148ffa0becf1d7ad59989",
+  "url": "https://zenodo.org/records/24740425"
  },
  "silicon-wat-architecture": {
   "concept_doi": "10.5281/zenodo.23084970",
