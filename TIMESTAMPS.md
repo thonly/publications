@@ -1070,3 +1070,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | program/prediction-register | `.ots` → `.r40.ots` (Bitcoin-complete, 3 attestations, upgraded before rotation); new `8f50c304a50a…` *(calendar-only at stamping)* | `2026-12-02.sha256` (UTC) | 10.5281/zenodo.24738835 | 2.5.91 |
 
 *Note:* the text was served one day behind on every leg (the `f4fa2b1…` text, deposited as 10.5281/zenodo.24707944) until this run; `/publish verify` at the close found it, all four legs STALE.
+
+### 2026-12-01 — `silica-wat-food-network` v7: Silica Wats as rest areas on the walking path (§2.4, §11.8), the B-Monk's own uniform, §4.1 and §7.2 retitled for Sig-8 (founder: *"approve the three asks"*; Claims and Abstract unchanged, mirror acked as prose)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| silica-wat-food-network | `.ots` → `.r6.ots` (Bitcoin-complete, 3 attestations); new `b27ccc1b1c70…` *(calendar-only at stamping)* | `2026-12-02.sha256` (UTC) | 10.5281/zenodo.24740425 *(new version)* | 2.5.92 |
