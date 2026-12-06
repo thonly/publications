@@ -1076,3 +1076,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | silica-wat-food-network | `.ots` → `.r6.ots` (Bitcoin-complete, 3 attestations); new `b27ccc1b1c70…` *(calendar-only at stamping)* | `2026-12-02.sha256` (UTC) | 10.5281/zenodo.24740425 *(new version)* | 2.5.92 |
+
+### 2026-12-06 — `the-press-the-layers-and-the-scope`: §7.11 encryption to a registry name, §2.8 its census and the neighbors found while drafting, claim 5 (MA A797 step 3; founder 2026-12-05 *"§ in press-layers-scope"*; claim narrowed by §ruling-19 and by the XMTP read)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| defensive-publications/the-press-the-layers-and-the-scope | `.ots` → `.r1.ots` (Bitcoin-complete, 3 attestations); new `e7ba1cb0dde7…` *(calendar-only at stamping)* | `2026-12-06.sha256` (UTC) | — *(undeposited: FULL census covering claim 5, L83 and /polish first)* | HELD (`holds.json`) |
