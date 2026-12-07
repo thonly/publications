@@ -44,7 +44,7 @@ This document is published to establish prior art and to place the described mec
 
 A store for agent skills (prompts, skills and agent definitions that people write for coding agents) is specified in which each item's name is scoped under its maker's own account, so that uniqueness is inherited from the account and no second namespace exists; every version is signed by its maker, readable by whoever runs it, checked by the installing agent and pinned, and never updated without the person's new consent; and a security scan is published as a scoped report rather than a verdict. Each item is offered in one of two payment modes: a fixed price, on which a per-transaction fee at cost may apply, or voluntary payment after use ("Thank After"), on which no fee applies. Money passes from buyer to maker by the payment processor's direct charge and never through the store. A fork names its parent's exact signed version in its own signed record, so lineage points upward only, and the parent's payment mode travels to the fork by default: a fork of a voluntary-payment item stays voluntary unless its maker permits sale, and a fork of a sold item is not sold without its maker's permission. The store never lists or counts an item's forks, shows no stars, reviews, or counts of downloads or thanks, and orders search results by a committed, recomputable draw, by maker first and item second, the same for every viewer. A person's coding agent coordinates purchase and install; every purchase and install requires the person's own passkey press.
 
-A full prior-art census, pre-registered publicly, found every part public and the composition not found. Two properties of the design proved to be rules under adversarial review: lineage does not prevent a third party from indexing forks, and the default payment mode binds only a fork that declares its parent. The order is fair per account, not per person. The paper states these limits where they bite and registers no prediction yet; three are stated and owed.
+A full prior-art census, pre-registered publicly, found every part public and the composition not found. Two properties of the design proved to be rules under adversarial review: lineage does not prevent a third party from indexing forks, and the default payment mode binds only a fork that declares its parent. The draw's first level is the verified person, not the account: an account enters it only with a proof that one person stands behind it, one entry per person, and the order is only as fair as that proof. The paper states these limits where they bite and registers no prediction yet; three are stated and owed.
 
 ---
 
@@ -368,11 +368,13 @@ A search's words select which items match. **They do not rank them.** Among the 
       accounts and items eligible in it, and names the seed's
       source: a public random value that does not exist yet and
       that the store does not control.
-   2. Matching items are grouped by maker account.
-   3. Maker accounts are put in order by the draw.
-   4. Within each account, that account's matching items are put
+   2. Matching items are grouped by the verified person behind
+      each maker account (all of one person's accounts share a
+      single entry; an account with no proof is not in the draw).
+   3. People are put in order by the draw.
+   4. Within each person, that person's matching items are put
       in order by the draw.
-   5. Results interleave: one item from each account in turn.
+   5. Results interleave: one item from each person in turn.
    6. Anyone holding the committed roster and the public seed can
       recompute every order the store served.
 
@@ -382,7 +384,7 @@ A search's words select which items match. **They do not rank them.** Among the 
 
 Ranking by relevance would make the words themselves the thing to optimize, and keyword stuffing would become the new popularity signal. In a disclosed variant, relevance sorts matches into a small number of tiers and the draw orders within each tier; the claim (§13) is the version with no relevance ranking.
 
-Grouping by maker first means an account with fifty items and an account with one item each get one turn per round. **The order is fair per account, not per person** (§10.3): one person holding many accounts receives many turns. In a disclosed variant, an account enters the draw only after a proof that one person stands behind it (a proof-of-personhood check, at most one entry per verified person); the institution has not decided whether to use it.
+Grouping by maker first means a maker with fifty items and a maker with one item each get one turn per round. Grouped by *account*, though, one person holding many accounts would receive many turns (§10.3). **So the first draw is among verified people, not accounts:** an account enters the draw only with a proof that one person stands behind it (a proof-of-personhood check), and all of one person's accounts share that person's single entry. The proof is never sold. An account with no such proof is still listed and still reachable by its address; it does not appear in search results. The institution adopted this rule on 7 December 2026.
 
 ### 8.3 Why the same for everyone
 
@@ -420,7 +422,7 @@ Before drafting, the thesis was given to a separate reviewing agent with full ac
 
 ### 10.3 One person, many accounts
 
-*The order is fair per account, not per person.* The free address that lets anyone list without paying also lets one person hold many addresses, and the institution's own registry states that a passkey does not show its holder is one person. The draw's guarantee that volume buys no position therefore holds only if the roster admits one entry per verified person. Requiring a paid handle would fix it by breaking another rule (the handle's fee buys one thing). §8.2 discloses a per-person admission variant; the institution has not chosen it, and the claim does not depend on it.
+*The order is fair per account, not per person.* The free address that lets anyone list without paying also lets one person hold many addresses, and the institution's own registry states that a passkey does not show its holder is one person. The draw's guarantee that volume buys no position therefore holds only if the roster admits one entry per verified person. Requiring a paid handle would fix it by breaking another rule (the handle's fee buys one thing). The institution adopted per-person admission on 7 December 2026 (§8.2); the composition in claim 9 does not depend on it, and claim 11 records it.
 
 ### 10.4 Relevance as a hidden gradient
 
@@ -451,7 +453,7 @@ The composition survives. What it guarantees is narrower than its first descript
 | forks never counted | **rule** on the store's pages | the store does not build the index; anyone else can |
 | parent's mode travels | **rule** for declared forks | the store sets the default; undeclared copies escape it |
 | order same for every viewer | **property** of the draw | the order is computed from the query and the seed only |
-| order fair per person | **not held** | per account only, unless an admission variant is adopted |
+| order fair per person | **rule** at admission | an account enters the draw only with a proof that one verified person stands behind it, one entry per person; ⚠️ only as strong as the proof of personhood (§15) |
 | every purchase and install needs a press | **rule** at the press page | the press page refuses to proceed without a user-verified passkey assertion; ⚠️ a press shows that a listed passkey made the assertion, never that a person was present (§15) |
 
 Properties are cheap now and expensive to change later, which is the reason to choose them carefully: once published and running, a store that took no fee on the gift side cannot begin to without every maker seeing it.
@@ -522,7 +524,7 @@ The paper's `program` lane is therefore *open*: an empirical claim stated, not y
 
 **Voluntary payment may yield little.** Shareware and pay-what-you-want histories suggest most people pay little or nothing. The design's claims are about what the store can carry, not about what makers will earn. Nobody should be promised an income from it.
 
-**Fair per account, not per person.** Without an admission rule the draw can be gamed by holding many accounts, and the institution has not chosen one.
+**Fair per person only as far as the proof of personhood holds.** The draw admits one entry per verified person, so it is exactly as strong as the proof behind it. A check that a person exists does not show that two people are not acting together, and every proof-of-personhood scheme can be gamed at some cost. An account with no proof is listed but does not appear in search, which is a real cost to a maker who will not or cannot prove personhood.
 
 **Half the store in some countries.** Where the processor does not serve makers, only voluntary payment directly to the maker's account is available; fixed-price sales are not.
 
