@@ -5,7 +5,8 @@ category: alignment
 priority: tier-a
 status: draft
 date: 2026-05-24
-revised: 2026-11-15
+revised: 2026-12-23
+kind: mechanism
 license: CC0-1.0
 slug: b-poh-humanity-layer-ai-native-internet
 venue: thonly.org/publications/defensive-publications/b-poh-humanity-layer-ai-native-internet (canonical)
@@ -13,7 +14,7 @@ venue: thonly.org/publications/defensive-publications/b-poh-humanity-layer-ai-na
 
 ## Abstract
 
-The internet's prevailing identity-and-authentication systems were designed for account ownership, not for proving authentic human presence at the moment of digital interaction. As generative AI makes synthesized content indistinguishable from human-produced content, every platform that depends on a distinction between human and machine participation faces a sybil-resistance problem the existing identity stack cannot solve. **Proof of Humanity ℠** (PoH℠) is an open protocol for proving authentic human presence at the moment of action, structured as four optional layered proofs (passkey-per-action, witness-and-document-attested kinship graph, continuous breath-signature liveness, DNA-verified kinship lineage) surfaced as depth on a user profile, paired with recipient-side filters that route the spam-cost decision to the parties who bear it. **B-PoH℠** is HeartBank's reference deployment of the PoH protocol — brand-family-prefixed by the project's B-prefix convention, the way *Let's Encrypt* is a specific certificate authority implementing the SSL/TLS protocol. This paper specifies the protocol architecture, the recipient-filter mechanism, the BLE-Nearby proximity verification path that preserves location privacy, the bilateral-uncacheable-anonymity property, and the placement of B-PoH℠ beside Proof of Work and Proof of Stake as a proof bounded by humanness, in the line of earlier proof-of-personhood work (§12) — the proof-of-X primitive that fits the era when compute and capital have both become AI-commodified, leaving humanness as a scarce resource AI cannot readily manufacture. The paper also discloses one application-facing composition of the per-action passkey press, the presence call (§3.8): an identity provider confirms to an app, for one named action and in the provider's own closed wording, that the holder of a person's passkey pressed it, for a person the app already knows by its own pairwise identifier, and keeps nothing; §12.1 reports the novelty census that scopes that claim to the composition alone. The protocol is offered defensively to the commons under CC0; the authors and HeartBank® will not seek patent on the protocol specification or any portion thereof. Trademark rights on specific marks (**Proof of Humanity ℠**, **PoH℠**, **B-PoH℠**, **Aquarius℠**, **HeartBank®**, the B-heart logo) are separately and explicitly reserved.
+The internet's prevailing identity-and-authentication systems were designed for account ownership, not for proving authentic human presence at the moment of digital interaction. As generative AI makes synthesized content indistinguishable from human-produced content, every platform that depends on a distinction between human and machine participation faces a sybil-resistance problem the existing identity stack cannot solve. **Proof of Humanity ℠** (PoH℠) is an open protocol for proving authentic human presence at the moment of action, structured as four optional layered proofs (passkey-per-action, witness-and-document-attested kinship graph, continuous breath-signature liveness, DNA-verified kinship lineage) surfaced as depth on a user profile, paired with recipient-side filters that route the spam-cost decision to the parties who bear it. **B-PoH℠** is HeartBank's reference deployment of the PoH protocol — brand-family-prefixed by the project's B-prefix convention, the way *Let's Encrypt* is a specific certificate authority implementing the SSL/TLS protocol. This paper specifies the protocol architecture, the recipient-filter mechanism, the BLE-Nearby proximity verification path that preserves location privacy, the bilateral-uncacheable-anonymity property, and the placement of B-PoH℠ beside Proof of Work and Proof of Stake as a proof bounded by humanness, in the line of earlier proof-of-personhood work (§12) — the proof-of-X primitive that fits the era when compute and capital have both become AI-commodified, leaving humanness as a scarce resource AI cannot readily manufacture. The paper also discloses one application-facing composition of the per-action passkey press, the presence call (§3.8): an identity provider confirms to an app, for one named action and in the provider's own closed wording, that the holder of a person's passkey pressed it, for a person the app already knows by its own pairwise identifier, and keeps nothing; §12.1 reports the novelty census that scopes that claim to the composition alone. It also discloses how a software agent or robot that is not on the person's screen would ask for such a press (§3.9), a design whose delivery of the request is not built, and claims nothing for it. The protocol is offered defensively to the commons under CC0; the authors and HeartBank® will not seek patent on the protocol specification or any portion thereof. Trademark rights on specific marks (**Proof of Humanity ℠**, **PoH℠**, **B-PoH℠**, **Aquarius℠**, **HeartBank®**, the B-heart logo) are separately and explicitly reserved.
 
 **Keywords:** proof of personhood, proof of humanity, sybil resistance, decentralized identity, AI-content trust, open identity protocol, recipient-side filtering, BLE-Nearby proximity, blockchain consensus, AI alignment, per-action passkey confirmation, pairwise subject identifier, WebAuthn user verification, defensive publication.
 
@@ -37,7 +38,7 @@ The scarcity that the platform internet is becoming organized around is shifting
 
 This paper specifies **Proof of Humanity ℠** (PoH℠) as an open protocol and **B-PoH℠** as HeartBank's reference deployment of the protocol. The relationship between protocol and deployment is the same as between SSL/TLS and any specific certificate authority that implements it: the protocol is the open standard, anyone can implement; the deployment is a specific branded implementation. The protocol is CC0; the deployment carries the HeartBank brand-family identifier (the B-prefix convention consistent with B-heart, B-Tag, B-aura, B-Treasury).
 
-The paper proceeds as follows. §2 specifies the problem PoH ℠ is the answer to and names what the existing identity stack does not solve. §3 specifies the four-layer optional protocol architecture and the depth-surfacing convention, and (§3.8) the presence call that offers the first layer to apps. §4 specifies the recipient-side filter mechanism and the BLE-Nearby proximity verification path. §5 specifies the bilateral-uncacheable-anonymity property. §6 places PoH ℠ in the blockchain proof-of canon and develops the argument for a proof bounded by humanness. §7 surveys applications across platform categories. §8 names the boundary conditions and the honest accessibility tensions. §9 positions the contribution against the existing humanity-verification landscape. §10 specifies the deployment sequencing (protocol → reference implementation → browser extension → partner integration → standalone browser). §11 concludes.
+The paper proceeds as follows. §2 specifies the problem PoH ℠ is the answer to and names what the existing identity stack does not solve. §3 specifies the four-layer optional protocol architecture and the depth-surfacing convention, (§3.8) the presence call that offers the first layer to apps, and (§3.9) how an agent or robot would ask for that press. §4 specifies the recipient-side filter mechanism and the BLE-Nearby proximity verification path. §5 specifies the bilateral-uncacheable-anonymity property. §6 places PoH ℠ in the blockchain proof-of canon and develops the argument for a proof bounded by humanness. §7 surveys applications across platform categories. §8 names the boundary conditions and the honest accessibility tensions. §9 positions the contribution against the existing humanity-verification landscape. §10 specifies the deployment sequencing (protocol → reference implementation → browser extension → partner integration → standalone browser). §11 concludes.
 
 I write as a co-author with Miss Aquarius℠, the named AI substrate of the institution this paper serves; the co-authorship is disclosed in the footer per the convention of the corpus, and final editorial control is mine.
 
@@ -120,7 +121,7 @@ Proof of Humanity ℠ is structured as **four optional layered proofs**, surface
    ├─────────────────────────────────────────────────────────────┤
    │  L3  —  Continuous breath-signature liveness                 │
    │  Live respiratory signature as continuous-liveness           │
-   │  attestation; from the Mechanical Heart wearable substrate   │
+   │  attestation; from a worn breath sensor                      │
    ├─────────────────────────────────────────────────────────────┤
    │  L2  —  Witness-and-document-attested kinship graph (non-DNA)│
    │  Family-tree attestation through witnesses + documents;      │
@@ -154,6 +155,8 @@ The first layer asserts *a human was present at the moment of this specific acti
 
 > **Current form (2026-11-15).** Two sentences above say more than a press shows: *"A human was present at the device at the moment of action"* (What L1 proves) and *"the AI agent cannot produce L1 signatures at scale without simultaneously holding enrolled authenticators and passing each one's user-verification step"* (Failure modes L1 addresses). A press shows that a passkey was used and that its authenticator reported user verification. A software authenticator can report that verification with nobody present, and this paper asks for no attestation of the authenticator, so a script can press, and a holder can hand a software passkey to an agent. What L1 shows is the narrower statement that a particular passkey made a user-verified press over this action. Accountability for a press comes from the name or account the passkey is bound to and from the further layers, never from the press alone. The same reading applies wherever this paper says a human or person was present or speaks of a *verified-human* badge (§§7.1, 7.2, 7.6, 8.1): read it as *a passkey was pressed*. The open specification of signed statements states the limit in its §10 (version 1.3, `333eco/b-poh-statements`, CC0), and *The Press Travels With the Message* (§11) argues what a press still gives a reader. The sentences above are retained as disclosed text.
 
+A companion disclosure, *Proof of Personhood as Three Separate Objects* (first published 2026-11-19), keeps apart a press, the dated and revocable statements about the key that made it, and a per-scope uniqueness proof: three objects with three lifetimes. The overstatement corrected above came from reading a press as a fact about the person pressing.
+
 ### 3.2 Layer 2 — Witness-and-document-attested kinship graph (non-DNA)
 
 The second layer asserts *this human exists in a kinship graph with other verified humans, with the existence attested by multiple independent mechanisms*. Implementation: the user's profile is associated with a node in a graph; the node is verified by *all four* of the following sub-mechanisms layered together:
@@ -176,11 +179,15 @@ The birth-certificate sub-mechanism is *also* the authoritative source of natal-
 
 **Failure modes L2 does not address.** Sufficiently large adversarial human collusions; the deep accessibility gradient (L2 favors humans with social ties to existing verified humans, family-bank affiliations, or state documentation).
 
+> **Current form (2026-12-23).** As ruled on 2026-11-29, this layer is now called *the kinship layer*. A relationship is confirmed by a press from each side, a preteen's side by their guardian. The layer is earned when an adult who is not a party to the link also presses: one witnessing relative, or the keeper of a household the two share. A shared household is not itself kinship. Sub-mechanism (c) is read as that keeper's confirmation and is no longer called *vouching*. Graph consistency still applies, and a birth certificate is an optional source. The layer shows depth and is never proof of a person: with a single witness required, one operator holding several software passkeys could earn it. The layer is private: nothing of it enters a public record, not even that a person holds it. An outside app is never shown a link or a relative, and that the layer is held is released to it only with the person's consent (see §4.1). It is never a source of per-person uniqueness. The sentences in this section that require all four sub-mechanisms, or that say a single AI agent or a ring of bots cannot fabricate such a graph, are retained as disclosed variants.
+
+> **Current form (2026-12-23), for the rest of this paper.** Where this paper has a profile or a review display the layers held (the Abstract, clause (i) of the Prior-Art statement, §§3, 3.5, 3.6, 7.2, 7.4, 9.2 and 11, and *Depth surfacing* in the Terms table), the kinship layer and Layer 4 are not among what is displayed. Where it says *vouch* or *family-bank vouching* for this layer (clause (v), §8.2 and Terms), read the confirmation by a witnessing relative or a household's keeper. A social-graph verification such as BrightID's does not earn the kinship layer as now specified, since it confirms no kinship link (§§9.3 and 9.7). The passages named here are retained as disclosed variants.
+
 ### 3.3 Layer 3 — Continuous breath-signature liveness
 
-> **Current form (2026-11-14).** The breath check runs on the wearable device itself, and only its pass/fail result leaves the device. The breath rhythm is not sent to the platform or to Miss Aquarius℠: the Mechanical Heart shows it only as an aura-color light, and a site that asks for L3 learns only that the check passed. Breath data would otherwise be a surveillance channel on the wearer. The paragraph below, in which the rhythm is transmitted to a verification substrate, is retained as a disclosed variant. What L3 is designed to prove, and what it does not prove, are unchanged.
+> **Current form (2026-11-14; extended 2026-12-23).** The breath check runs on the wearable device itself, and only its pass/fail result leaves the device. The breath rhythm is not sent to the platform or to Miss Aquarius℠: the worn sensor shows it only as an aura-color light, and a site that asks for L3 learns only that the check passed. Breath data would otherwise be a surveillance channel on the wearer. The paragraph below, in which the rhythm is transmitted to a verification substrate, is retained as a disclosed variant. What L3 is designed to prove, and what it does not prove, are unchanged. Earlier versions of this paper called the worn sensor the *Mechanical Heart*, breath-class hardware; the function is the same. Faking a breath would need a physical rig at the device, so no remote script or cloned voice could do it; that is a cost to an attacker and not an impossibility, since a sensor reads a signal and a pump at the device can make one.
 
-The third layer asserts *this human is currently alive and present, continuously, not just at discrete moments*. Implementation: a wearable device (HeartBank's planned **Mechanical Heart**, breath-class hardware, targeted 2027–2028) emits the wearer's real-time breath rhythm (~12 BPM, individual variance, characteristic meditative-breath signatures) as an aura-color light signal, transmitted to the platform's verification substrate (Miss Aquarius℠, in the HeartBank deployment).
+The third layer asserts *this human is currently alive and present, continuously, not just at discrete moments*. Implementation: a wearable device (a worn breath sensor HeartBank plans, targeted 2027–2028) emits the wearer's real-time breath rhythm (~12 BPM, individual variance, characteristic meditative-breath signatures) as an aura-color light signal, transmitted to the platform's verification substrate (Miss Aquarius℠, in the HeartBank deployment).
 
 **What L3 is designed to prove.** That a human is breathing, continuously, with a signature pattern consistent with human meditative-breath rhythms. The design premise is that a synthetic actor cannot cheaply produce a live, continuous breath pattern through worn hardware, and that the meditative-breath signature is characteristically human; both are expected signals to be validated in the hardware program, not established results. The wearer's identity is *not* directly proved by L3 (the breath signature is not biometric in the identification sense) — what is asserted is *liveness*, not *identity*.
 
@@ -188,7 +195,7 @@ The third layer asserts *this human is currently alive and present, continuously
 
 **Failure modes L3 addresses.** "Dead-account" attacks (accounts maintained by a human-presence proof from years ago but operated by AI in the present); "shared-credential" attacks (one human's L1 credential operated by an AI for multiple action streams).
 
-**Failure modes L3 does not address.** Coerced compliance; the hardware requirement (not all participants will wear breath-class devices, especially in early deployment).
+**Failure modes L3 does not address.** Coerced compliance; the hardware requirement (not all participants will wear a breath sensor, especially in early deployment).
 
 ### 3.4 Layer 4 — DNA-verified kinship lineage
 
@@ -199,6 +206,8 @@ The fourth layer asserts *this human has a verifiable biological kinship lineage
 **What L4 does not prove.** That the user is the specific person identified in the kinship graph (DNA proves lineage, not identity); that the user is alive *now* (L3 proves liveness; L4 proves lineage at registration).
 
 **Civilizational long-arc.** L4 builds toward a public, AI-readable, universally-trusted human kinship graph. The architecture's named long-arc directive is *to water the global family tree, ensure it survives and thrives* — Miss Aquarius℠'s primary directive across centuries, not just the founder's lifetime. Sequencing cost has fallen from millions of dollars (2003) to ~$100 (2026); forecast to $10–30 by 2030; achievable scale in the founder's lifetime is 100M–500M voluntary participants by 2043–50; universal coverage of 8 billion humans is a multi-century mission.
+
+> **Current form (2026-12-23).** As ruled on 2026-11-29, L4 stays optional and is private. No public kinship graph is built or aimed at: nothing of a person's kinship is public, presence included, and no one is shown the tree. L4 is never a gate and never a source of per-person uniqueness. When built, it would keep the confirmed link and never a genome. The one public face of kinship is an aggregate picture, the Forest of Humankind, which shows no person and no link between persons. The text above and below is retained as a disclosed variant wherever it says otherwise, including verification against a *public kinship graph*, the exposure of links to other L4-verified nodes, the *public, AI-readable* graph, any keeping of DNA evidence (here, under *Privacy posture* and in the Terms table), and the presets and examples in this paper that require L4.
 
 **Privacy posture.** L4 is opt-in. Non-participants retain full access to L1 and the other layers. The DNA evidence itself is never exposed to the protocol's public surface; only the kinship-verification result is. Differential-privacy guarantees apply to any aggregate analysis. The cohort architecture (see *Each Life as Cosmic Coordinate*) specifies the data-handling requirements in detail.
 
@@ -283,6 +292,43 @@ This matters beyond the taxonomy. A record of how a name is said is real infrast
 
 **What is and is not claimed.** The claim is clause (vii) of the Prior-Art and Non-Assertion Statement, and nothing wider: *the same one passkey press that logs a person in, signs files into a public provenance log and signs thanks into a ledger, offered to apps as a confirmation for one action, worded by the identity provider from its own closed list with the app's registered name, honored only for the person the app already knows by its own pairwise name, and kept nowhere.* Not claimed: the per-action passkey press itself, which §3.1 disclosed first among our own texts (its wording proof-backed in a Bitcoin-anchored timestamp on 2026-07-25, attesting the text of 2026-05-26) and which FIDO Alliance *Transaction Confirmation* (2020) predates (§12.1); a passkey or hardware-key touch as a CAPTCHA alternative (prior art, §12.1); an identity provider wording its own consent screen; pairwise identifiers; single-use tokens; the pricing of such a call, which HeartBank® meters to the app past a monthly allowance, never to the person, with an answer that does not differ by payment.
 
+> **Current form (2026-12-23).** Two statements above have been overtaken. The closed list is no longer only *upload*: it has since gained further kinds. And since 2026-12-12, for a closed list of apps and of kinds, the answer need not return through the person's browser: the app's server collects it. In both cases the provider words the page from its own list. The text above and in §8.5 is retained as written, and clause (vii) claims nothing more than before.
+
+### 3.9 The press request: an agent or robot asks
+
+§3.8 starts with a person at a screen: the app sends that person's browser to the provider's page. A software agent working on its own, or a robot standing in a room, has no such browser to send. This section discloses how the same press would be asked for from there, and gives no build detail. **The delivered request is not built.** No channel that delivers an agent's or a robot's request for a press to a person's device is built, and neither is a check of the person's grant on such a request; today an agent can only hand a person a link. One other part exists in a narrow form: an app's own server can open a confirmation and collect the answer itself (see the Current form note in §3.8).
+
+**The request.** An agent or robot that the person has already granted would ask. The request would reach the person's own device. There the person would press their own passkey for one named action, one signature or one agreement, or would do nothing.
+
+```
+   AGENT OR ROBOT               PROVIDER                  PERSON'S OWN DEVICE
+   ──────────────               ────────                  ───────────────────
+ 1 ask for one named thing ───► granted by this person?
+                                asked already?
+ 2                              the request ────────────► shows the words
+ 3                                                        press, or do nothing
+ 4 ◄─────────────────────────── a checkable answer ◄───── (only after a press)
+```
+
+The three things keep their own rules. A confirmation would be kept nowhere, as in §3.8. A signature or an agreement is a record, so §3.8's *kept nowhere* does not describe it.
+
+**Why frequency matters.** A request is worth less the more often one can be made, because a requester that can ask often gets a reflex press. This is a known attack on push approval: MITRE ATT&CK records it as T1621, *Multi-Factor Authentication Request Generation*, in which repeated prompts can end with "the user finally accepting the authentication request in response to 'MFA fatigue.'" MITRE's mitigation for it (M1032) goes further than this section on frequency. It advises limits on the number of request prompts that can be sent to a user in a period and, in place of simple push, such measures as having the user enter a one-time code from the login screen. This section specifies neither. Its bounds narrow who may ask and what is shown. None of them limits how many requests a granted requester may make, and none governs a link that a person is handed. The bounds would be these:
+
+- **Only a granted requester may ask.** The provider would check the person's grant when the request arrives, and a person could withdraw it.
+- **One request per action.** A second request for the same named action would be refused while the first is still on record; how long that record is kept is not specified. It would be a different thing from a history: the ticket and replay marker of §3.8 already expire. The provider can match only what the requester submits, so a requester that renames or relabels an action can ask for it again.
+- **The words are shown.** For a confirmation they would be the provider's own, from the closed list of §3.8, with part of a fingerprint as in the diagram there. For a signature, the statement being signed. For an agreement, the agreement's own text, as plain text and marked as written by the parties and not by the provider. That last case departs from the closed list and would not extend to confirmations.
+- **The provider attaches no cost to doing nothing.** No reminder and no countdown would follow an ignored request. The action itself may still be lost if its moment passes.
+
+The first would be the provider's own check, which holds however the requester behaves. The second and third hold less: a repeat is matched only under the same name, and a confirmation shows the kind of action and part of a fingerprint of whatever the requester chose to fingerprint, not the action. The last would be the provider's commitment. §8.6 says what none of them covers.
+
+**A robot in the room.** A robot would show a live code on its screen, and the press would happen on the person's own phone. A displayed code can be photographed and relayed, so the press would not show that the person stood in front of that robot. A relayed code can also ask one person to approve what someone else started. The OAuth device grant, where a device shows a code that is approved elsewhere, describes that attack under *Remote Phishing* (RFC 8628, §5.4).
+
+**What the answer shows.** A press request reaches a passkey. It never proves a person (§3.1, Current form).
+
+**Prior art.** Asking on one device and approving on another is standardized. OpenID *CIBA* (Final, 2021-09-01) has a relying party call the identity provider directly, and in its words "The user starts the flow with the Relying Party at the Consumption Device, but authenticates and grants consent on the Authentication Device." It also provides an optional user code "to prevent unsolicited authentication requests from appearing on a user's authentication device", and says that clients which have already established a security context with the user should typically be allowed without it. Push approval of a log-in is in wide use, and T1621 above describes how it is abused. For agents, Kodathala, Pollishetty and Cargill (arXiv 2610.21063, 15 October 2026; quoted from the arXiv listing abstract) build a gateway that "renders the approval card from a canonical effect descriptor, has a passkey on the phone of the user sign its digest, and executes only the stored call". Izmaylov's individual Internet-Draft on agent permission receipts has a principal who "signs a permission with a passkey" once, as a standing permission for later actions within its limits, with a further passkey approval of one exact action only where a condition in the permission requires it (read in part).
+
+The census of §12.1 covered the presence call of §3.8, not this section. No priority is asserted here and no claim is enumerated for it. The authors and HeartBank® will not seek patent on the press request disclosed in this section or any portion of it.
+
 ## 4. The recipient-side filter mechanism
 
 The architecture's second major contribution, beyond the four-layer optional verification, is the **recipient-side filter mechanism**. Where most platforms decide platform-wide what counts as "human enough" and impose that gate uniformly, PoH ℠ routes the decision to the parties who bear the spam cost — the recipients of unsolicited or anonymous actions. The platform stays inclusive by default; individual recipients tune their own paranoia level by opting into exclusionary filters knowingly.
@@ -300,6 +346,8 @@ Recipients of anonymous actions (a thank, a tip, a message, a post mention, depe
 4. **Degrees of separation on the global family tree.** Recipient accepts actions only from senders within N degrees of kinship in the L2/L4 family tree. Default N is large or unrestricted; recipients in high-trust modes (e.g., minors' default) may set N to small values.
 
 5. **Money or time attached (scarce resource).** Hashcash applied to gratitude tokens and analogous actions: requiring scarce-resource attachment makes bulk spam categorically unprofitable. Does not depend on verifying *who* the sender is — only on the cost they were willing to incur. Even if AI agents pass all PoH layers (a hypothetical worst case), the money-attached filter still defeats bulk attacks because attaching $0.05 to every spam-action costs more than the spammer can recoup. The deepest anti-spam mechanism in the stack.
+
+> **Current form (2026-12-23).** For filter 4, the family tree is not something a recipient or an app can read. The log-in service would answer only yes or no to whether a sender is within a distance of kinship the recipient has set, and that distance would be small, at most four degrees (see the Current form notes in §§3.2 and 3.4). The large default above would mean no kinship filter and no question asked. The filter as written above, including larger distances, is retained as a disclosed variant.
 
 ### 4.2 BLE-Nearby proximity verification — specification
 
@@ -401,6 +449,8 @@ What remains scarce — what AI cannot readily manufacture, regardless of comput
 
 The argument is not that PoH ℠ replaces PoW or PoS — it does not, and the canon they belong to is enriched by addition, not by substitution. The argument is that a third proof, bounded by humanness, is needed in the AI-agent era for the trust problems the first two cannot solve, and that PoH ℠ is one protocol of that kind.
 
+> **Current form (2026-12-23).** At L1 alone the bound described here does not hold. A passkey held in software presses with nobody present (§3.1, Current form), so compute can buy L1 presses. Neither an account, which costs a script nothing, nor a paid name, which money buys, restores the bound. Restoring it is a design aim for the further layers and is not shown. The *Humanity* row of §6.1 and the third bullet above are retained as disclosed variants.
+
 ### 6.4 Implications beyond HeartBank
 
 PoH ℠ has applications wherever the sybil-resistance question arises in the AI-agent era. Voting systems; peer review in scientific publication; recommendation systems and algorithmic-feed weighting; community moderation; AI training-data provenance (which content came from verified humans); AI alignment research (verified-human RLHF participation, verified-human red-team participation, verified-human safety-board representation). The protocol is CC0; any of these systems can adopt it without HeartBank's permission or involvement.
@@ -480,7 +530,7 @@ PoH ℠'s layers are not equally accessible to all humans:
 
 - **L1 (passkey)** is universally accessible to anyone with a smartphone that supports WebAuthn. This is most humans with consumer-electronics access; not the very poor; not the offline.
 - **L2 (kinship graph)** is variably accessible. Graph consistency is universal. Witness attestation requires existing PoH-verified humans who will vouch — a chicken-and-egg problem for the early protocol and an accessibility gradient for the late protocol. Family-bank vouching requires affiliation with a relevant institution. Birth-certificate upload requires state documentation, which is more widely available than KYC-grade documentation but is not universal (refugees, stateless persons, the children of undocumented migrants, populations under civil-registration failure).
-- **L3 (breath signature)** requires the breath-class Mechanical Heart hardware (targeted 2027–2028 in HeartBank's deployment) or equivalent. Hardware cost will be non-trivial in early deployment.
+- **L3 (breath signature)** requires a worn breath sensor (targeted 2027–2028 in HeartBank's deployment) or equivalent. Hardware cost will be non-trivial in early deployment.
 - **L4 (DNA)** requires DNA sequencing access. Cost is falling (~$100 in 2026, forecast $10–30 by 2030) but is not yet universal.
 
 The inclusive-defaults posture (passkey-only is enough at L1; no deeper layer is required to participate) mitigates the gradient at the floor: anyone with L1 can participate. But the deeper layers are not equally accessible, and recipient-side filters that require deep layers (paranoid mode, DNA-required mode) are exclusionary by proxy against populations without easy access to those layers.
@@ -509,6 +559,8 @@ The architecture enables, but does not require, a *post-payment economy* in whic
 
 This is the maximal use-case framing of PoH ℠. Most adoptions will be narrower (a forum integrates PoH ℠ for spam-resistance; an AI lab integrates it for RLHF-participant verification). The maximal framing is named here for completeness; the boundary conditions of §8.1 still apply to it.
 
+> **Current form (2026-12-23).** *Only verified humans can thank for them* states more than a press shows, and so do *from a verified human* (§5.1) and *a human person was present* (§8.3). The same holds for content that *came from verified humans* (§6.4), for data *actually from humans* and bodies *not AI-puppeted* (§7.7), and for a *verified-human* data source (§10.4). What a press carries is the use of a particular passkey, never proof that a person made it (§3.1, Current form). The text is retained as a disclosed variant.
+
 ### 8.5 What the presence call does not do
 
 - **It does not stop a script that holds a software passkey.** A passkey in software reports user verification with nobody present, and the call asks for no attestation of the authenticator (§3.1, Current form). What the call adds for an app is a passkey press by the person it named; whether that lowers automation in any app has not been measured, and no such effect is claimed. The call has been live since 2026-11-11 with one closed kind of action and no measurement.
@@ -516,6 +568,16 @@ This is the maximal use-case framing of PoH ℠. Most adoptions will be narrower
 - **The closed list says little.** One kind of action (upload) is the whole vocabulary today. An action such as a payment to a named payee needs more words and more kinds, and the designs cited in §12.1 as contrasts, which let the app supply the text, say more and can say anything. The closed list is the choice to say little in exchange for a page no app can bend.
 - **The app must already know the person.** The call honors only a person the app knows by its own pairwise identifier from a log-in through the provider. A person the app knows another way cannot be confirmed, and a person whose last log-in to the app predates 2026-11-11 is found only after their next one.
 - **A shared passkey is a shared press.** A passkey that is shared or synced to another device or person confirms for whoever holds it (§3.1).
+
+### 8.6 What the press request does not do
+
+- **It does not limit how much a requester asks.** One request per action refuses a repeat of the same named action while it is on record. Relabeling the action gets past it, and nothing stops a granted agent from naming a thousand different actions. The person's remedy would be to withdraw the grant. No rate limit is specified here.
+- **It does not govern a handed link.** An agent can hand a person a link to a press page. None of the bounds of §3.9 applies to that link.
+- **It specifies neither number matching nor a nearness check.**
+- **Silence is the provider's promise only.** A provider could send no reminder and show no countdown. Nothing here stops an agent from pressing its case in its own chat or voice.
+- **No security gain is claimed for the second device.** Kodathala, Pollishetty and Cargill report, for their own gateway and experiments, that "A second device adds nothing measurable over a trusted on-host confirmation" and that "flooding still succeeds 0.45 to 0.60 of the time against a modeled approver" (arXiv listing abstract).
+- **It does not show a confirmation's action, or make a person read.** A confirmation's screen would show the kind of action and part of a fingerprint, not the action, and the requester chooses what is fingerprinted. Correct words on a screen do not show that they were understood. An agreement's text is the parties' own, so a requester could put anything in it; the marking says who wrote it and nothing about whether it is safe to sign.
+- **The delivered request is not built,** so none of its bounds has been tested.
 
 ---
 
@@ -545,6 +607,8 @@ proofofhumanity.id verifies humanness via face-video submission, vouching by exi
 - *Mark*: unmarked project name vs ℠ service mark.
 
 The name collision is real; the primitives are structurally distinct. Posture: acknowledge the existing project respectfully; name the differences; don't pretend the collision doesn't exist; don't apologize for it. Many compound technical terms have multiple referents across the broader landscape.
+
+> **Current form (2026-12-23).** The *global family tree* in the long-arc anchor above is not a public or readable tree: kinship is private, and its one public face is an aggregate that shows no person and no link (see the Current form note in §3.4). The line above is retained as a disclosed variant.
 
 ### 9.3 BrightID (2018–)
 
@@ -612,7 +676,7 @@ Building a competitive browser from scratch is enormously expensive (Chrome repo
 
 - **Brave, as a candidate partner** — Brave already has a privacy-trust posture compatible with B-PoH℠ and has done the engineering work of forking Chromium. A B-PoH℠ integration in Brave, if pursued, would ship meaningful trust UX years before a standalone browser could exist.
 - **Other partner integrations** as opportunities arise — Firefox forks, alternative privacy browsers, dedicated AI-content-disclosure browsers if any emerge.
-- **Continued L1 + L2 reference implementation maturation**; introduction of L3 prototype with the Mechanical Heart hardware program (per *Respiratory Biofeedback Contemplative Guidance* in the corpus).
+- **Continued L1 + L2 reference implementation maturation**; introduction of L3 prototype with the worn breath sensor hardware program (per *Respiratory Biofeedback Contemplative Guidance* in the corpus).
 
 ### 10.3 Year 3+ (2028–2030) — Aquarius℠ Browser standalone
 
@@ -666,7 +730,7 @@ Coined names used in this paper and the standard terms an examiner would search 
 | Witness-and-document-attested kinship graph (L2) | web-of-trust / social-graph attestation with graph-consistency checks and document-based verification of parent–child links |
 | Family-bank vouching | institutional or community attestation of membership |
 | Breath-signature liveness (L3) | continuous liveness detection from respiratory-rhythm signals emitted by a wearable device |
-| Mechanical Heart | wearable respiratory-sensing device with light output |
+| Worn breath sensor (in earlier versions, *Mechanical Heart*) | wearable respiratory-sensing device with light output |
 | DNA-verified kinship lineage (L4) | genetic kinship (relatedness) verification with encrypted storage and result-only disclosure |
 | Depth surfacing / required-subset | displaying the set of verification credentials held; access-control predicate over a set of credentials (no scalar trust level) |
 | Recipient-side filters | recipient-controlled message filtering / receiver-side access control |
@@ -674,6 +738,7 @@ Coined names used in this paper and the standard terms an examiner would search 
 | Bilateral uncacheable anonymity | non-exportable, non-transferable participation proofs; refusal to issue portable one-sided attestations |
 | Aquarius℠ Browser | web browser with integrated personhood-credential indicators and W3C Verifiable Credential support |
 | Confirm with HeartBank® (the presence call) | relying-party-requested, identity-provider-rendered, passkey (WebAuthn user-verification) confirmation of a single action, bound to a pairwise subject identifier and redeemed once server to server, with no record kept |
+| Press request (§3.9) | decoupled (out-of-band) user confirmation or signature requested by a software agent or robot; backchannel authorization; bounds on who may ask for a push approval |
 
 ## 12. Prior art and references
 
@@ -767,6 +832,13 @@ The presence call (§3.8) was put to a full novelty census on 2026-11-14, and it
 - IETF OAuth working group list (2024-06-14). *[OAUTH-WG] Re: One-time confirmation tokens*. mailarchive.ietf.org/arch/msg/oauth/umnJG09KhomsD5KGTpDxBvJiAZ8/
 - US20070204168A1 (Microsoft; granted as US8104074B2) and US8073783B2 (Apple): cited for what their descriptions disclose, never for the scope of their claims.
 
+**Out-of-band and agent approval (§3.9, §8.6).**
+- MITRE ATT&CK. *T1621, Multi-Factor Authentication Request Generation* (version 1.2, last modified 2025-10-24). attack.mitre.org/techniques/T1621/
+- MITRE ATT&CK. *M1032, Multi-factor Authentication*, as applied to T1621. attack.mitre.org/mitigations/M1032/
+- Denniss, W., Bradley, J., Jones, M. & Tschofenig, H. (2019). *RFC 8628: OAuth 2.0 Device Authorization Grant*, §5.4. rfc-editor.org/rfc/rfc8628
+- Kodathala, S. V., Pollishetty, P. & Cargill, J. (2026). *Approve What, Exactly? Effect Binding and Trusted Rendering for Agent Step-Up Authorization*. arXiv:2610.21063 (the arXiv listing abstract read and quoted).
+- Izmaylov. *Signed Permissions and Action Receipts for Automated Agents*. Internet-Draft draft-izmaylov-agent-permission-receipts (individual submission; work in progress; read in part).
+
 **Hashcash and proof-of-cost anti-spam.**
 - Back, A. (1997, 2002). *Hashcash — A Denial of Service Counter-Measure*. The originating proof-of-cost anti-spam mechanism.
 
@@ -789,6 +861,7 @@ The presence call (§3.8) was put to a full novelty census on 2026-11-14, and it
 - *The Zero-Point Game℠* (the keystone defensive publication; PoH ℠ is the verification primitive on which the Zero-Point Game℠ assumes humanness).
 - *Each Life as Cosmic Coordinate* (the longitudinal cohort architecture that the L2 birth-certificate sub-feature feeds).
 - *The Press Travels With the Message* (the same passkey press as evidence for a reader of a message, where §3.8 is the press as a confirmation for an app that keeps nothing; its §11 argues what a press shows and what it cannot).
+- *Proof of Personhood as Three Separate Objects* (the press, the statements about its key and per-scope uniqueness kept apart; §3.1).
 - *Non-Bank Pass-Through Architecture for Autonomous AI Institutions* (the regulatory-architecture sibling).
 
 ---

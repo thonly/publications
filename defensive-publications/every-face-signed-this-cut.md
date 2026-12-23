@@ -9,6 +9,7 @@ priority: tier-a
 program: open
 status: draft
 date: 2026-11-19
+revised: 2026-12-23
 license: CC0-1.0
 slug: every-face-signed-this-cut
 venue: thonly.org/research/every-face-signed-this-cut
@@ -23,6 +24,8 @@ license_note: "[Creative Commons CC0 1.0 Universal (public domain)](https://crea
 > **Version 3, the same day.** The full census (§2.5); the sources earlier marked *not re-read*, re-read, and one figure corrected (§2.4); the actor's own checker as the default (§8.1); a film that survives a departure (§11); no real child's likeness (§4.2); §10 shortened.
 >
 > **Version 4, the same day.** A remake is a new work, and a licensed screenplay never carries a face (§5.2, §10); claim 11; the first film's predictions are registered (§17).
+>
+> **Version 5, 2026-12-23.** §18 discloses a further design, the *kept double*: a person's likeness, voice included, held by that person for their own use, and an outside application receiving the voice only for words that person pressed. It adds no claim, and neither census covers it. Two references to subsections that no longer exist are corrected (§6.1, §14).
 >
 > Companion works: *The Press Travels With the Message* (the passkey signature over exact text, recorded in a public append-only log, and what such a signature does and does not show), *B-Links* (signed provenance for a shared file) and *The Song That Is Not His* (generation in the voice of artists who can no longer consent, the case this paper is the living counterpart of).
 
@@ -49,6 +52,8 @@ This paper specifies a record of that resolve that the viewer can check. Each pe
 This document is published as a **defensive publication** to establish prior art. Its contents, including every mechanism, the analysis and the enumerated claims of §15, are dedicated to the public domain under **CC0 1.0 Universal**. **The authors assert no patent rights in anything disclosed here, will not seek patent protection for it, and will not assert any patent against any person who practices it.** The dedication covers the mechanism under any name; the marks named in the Trademark Notice are reserved separately and are not licensed.
 
 A quick prior-art census was run before drafting (§2.2), and a full census the same day, its pre-registration published before the first query (§2.5). Each result is reported in full: the declared aperture and date, every conjunct that was killed or narrowed with its prior art cited, and the survivor. **The enumerated claims of §15 are that survivor and nothing wider.** No live patent surfaced in either census, but patents were reached only through a general web index, so the absence is weak, and nothing here is a clearance of any kind.
+
+**§18 is disclosure only.** Neither census covers it: both were run on the film claims, before the design in §18 was settled. §18 adds no enumerated claim and makes no statement about priority or about the absence of prior art. The works it cites are neighbors the authors know of, not the result of a census.
 
 Three earlier disclosures of the authors are cited as the authors' own prior art, each with its proof-backed date (§2.3): *The Press Travels With the Message* (the passkey press over exact text in a public append-only log; Bitcoin block 975913, 2026-11-15), *B-Links* (signed provenance for a shared file; block 959585, 2026-07-25) and *The Song That Is Not His* (block 962355, 2026-08-14). What those papers already disclose is not re-claimed here. A timestamp proves that a text existed no later than its date and nothing about authorship, originality or the validity of any claim.
 
@@ -265,7 +270,7 @@ A likeness is enrolled by its holder and by no one else. The holder makes a live
 
 ### 4.3 · What enrollment does not do
 
-Enrollment does not license anything. It creates the encrypted likeness and nothing more. No author can see it, search it or browse it (§5). It confers no rank, no counter of films and no measure of demand.
+Enrollment does not license anything. It creates the encrypted likeness and nothing more. No author can see it, search it or browse it (§5). It confers no rank, no counter of films and no measure of demand. The standing consent for a person's own use described in §18 is a second, separate act.
 
 ### 4.4 · Render style does not change consent
 
@@ -294,7 +299,7 @@ The casting statement is one exact text, written by the author and shown to the 
 1. the work's identifier and the screenplay's fingerprint, with the screenplay itself attached for the actor to read;
 2. the role, and every scene the role appears in;
 3. the render style;
-4. the shares: what fraction of the film's receipts each cast member receives, fixed now (§10.1);
+4. the shares: what fraction of the film's receipts each cast member receives, fixed now (§10);
 5. the release terms: the free public release date, and the actor's right to end the studio's distribution of the film (§11);
 6. a statement that the likeness may be rendered for this work and no other.
 
@@ -315,6 +320,8 @@ Until the work key is released for rendering (§7), the actor may withdraw their
 ### 7.1 · The aim
 
 The aim is that the studio holding a person's likeness cannot render it without that person's press, and that this be true *because of how the likeness is stored*, not because the studio promises it.
+
+This section is about a likeness lent to someone's work. It does not cover the renders a person would make of themselves under a standing consent (§18.3), which would run without a press.
 
 ### 7.2 · The design
 
@@ -558,9 +565,9 @@ Remove the Preamble's passage and every reference to it. The mechanism is unchan
 
 ## 14 · What is disclosed and what is withheld
 
-**Disclosed:** the composition of §15 and its variants; the statement contents (§6.1, §8.2); the release manifest's structure and the check (§9); the key structure at the level of §7.2; the guards and their classification (§13.3).
+**Disclosed:** the composition of §15 and its variants; the statement contents (§6.1, §8.2); the release manifest's structure and the check (§9); the key structure at the level of §7.2; the guards and their classification (§13.3); and, with no claim, the design of the kept double (§18).
 
-**Withheld:** the statement formats and field encodings; the key-derivation inputs, the expiry and the wrapping scheme; the enrollment capture protocol and its liveness thresholds; the render-time match threshold for extras (§9.4); the perceptual-fingerprint and watermark parameters (§12.3); the manifest's serialization; every interface. **Why:** the mechanism is designed and not built, and a specification for something unbuilt and unscheduled is the part most likely to be wrong. The claims are published so that the composition cannot be enclosed; the specification will be published when it is built and tested. The authors' open specification of signed statements reserves the record a seat holder keeps (§10.3) and will define its format when it is built [10].
+**Withheld:** the statement formats and field encodings; the key-derivation inputs, the expiry and the wrapping scheme; the enrollment capture protocol and its liveness thresholds; the render-time match threshold for extras (§9.4); the perceptual-fingerprint and watermark parameters (§12.3); the manifest's serialization; every interface; and, for §18, how a standing consent is recorded and checked, how a person's recordings are stored, and the outside application's interface. **Why:** the mechanism is designed and not built, and a specification for something unbuilt and unscheduled is the part most likely to be wrong. The claims are published so that the composition cannot be enclosed; the specification will be published when it is built and tested. The authors' open specification of signed statements reserves the record a seat holder keeps (§10) and will define its format when it is built [10].
 
 ---
 
@@ -607,9 +614,11 @@ Claims 2 to 11 rest on narrow nulls in a quick census and a full one whose paten
 - **Anyone can compile a person's films** from public manifests, as screen credits allow today (§9.6).
 - **The exclusions are rules.** Minors, the dead and lookalikes are kept out by forms and apps, not by construction (§4.2).
 - **A license is not a lock.** A film is licensed without derivatives and its license never licenses the cast's likenesses (§10.6), but nothing stops someone from recutting a downloaded copy anyway; the check of such a recut correctly fails, and enforcement is a matter of law, not of this design.
+- **No deepfake is prevented.** A clip of a person's voice from any source is enough to imitate it with tools outside this design. A record shows what a person approved and nothing more (§18.7).
+- **A person's own renders would rest on trust.** Under the standing consent of §18 no press would accompany a render, so the operator would be trusted not to make one the person did not start, and §7's property is not stated for those renders.
 - **Nothing has been built or tested.** Every property in §13.3 is a property of a design. Field evidence is zero.
-- **The censuses reached far but not everywhere.** The quick census missed two industry specifications that an adversarial reader then found; the full census searched patents, papers and standards only through a general web index, and its standards group could not see its own control, so its absences there are void. Khmer and the native patent offices of China, Japan and Korea were not searched, and no patent's claims were read. A null on the composition is weak evidence. One market report of what likeness owners are paid (§2.4) is one report.
-- **Law is not examined.** Right-of-publicity and digital-replica statutes, biometric-data law, labeling rules for synthetic media, the treatment of a revenue share as a contract for personal services, pre-sales of event seats, and how much of an AI-assisted screenplay copyright protects (and so what a license of it can grant) are questions for counsel in each jurisdiction. That a casting statement names the uses specifically is not a claim that it is enforceable anywhere.
+- **The censuses reached far but not everywhere.** The quick census missed two industry specifications that an adversarial reader then found; the full census searched patents, papers and standards only through a general web index, and its standards group could not see its own control, so its absences there are void. Khmer and the native patent offices of China, Japan and Korea were not searched, and no patent's claims were read. Neither census covers §18. A null on the composition is weak evidence. One market report of what likeness owners are paid (§2.4) is one report.
+- **Law is not examined.** Right-of-publicity and digital-replica statutes, biometric-data law, labeling rules for synthetic media, the treatment of a revenue share as a contract for personal services, pre-sales of event seats, and how much of an AI-assisted screenplay copyright protects (and so what a license of it can grant), voice recordings as biometric data, laws on the unauthorized synthesis of a voice, and whether one standing consent is enough for a person's own renders (§18) are questions for counsel in each jurisdiction. That a casting statement names the uses specifically is not a claim that it is enforceable anywhere.
 - **No parameter is given.** Expiries, thresholds and encodings are withheld (§14).
 
 ## 17 · Predictions
@@ -621,6 +630,67 @@ This paper asserts no empirical claim about behavior: it does not claim that the
 - **P-BD3** — the last release press lands **between 72 and 168 hours** after the final cut is sent.
 
 Each falsifier is the band's edge. The register records that the authors' earlier estimate of the cost, roughly 6 to 33 USD a minute for one take, was stated before the founder chose his band.
+
+## 18 · The kept double: own use, and pressed words (disclosed, not claimed)
+
+Sections 3 to 13 are about a face and a voice lent to a film. A person may also want their own likeness for themselves. A learner who hears their own voice speaking a second language well has something to imitate that is recognizably them. This section discloses how a likeness would be kept for that, and used beyond films. It is designed and not built. It adds no claim to §15, and neither census of §2 covers it.
+
+### 18.1 · The voice as a likeness, and the neighbors
+
+A voice is a likeness as a face is: it belongs to one person and a listener takes it for them. It differs in one way that matters to §7. Where a voice is cloned from a few short recordings at the time of use, there is no separate trained model: **the recordings are the clone.** Whoever holds them can make the voice speak.
+
+The idea of learning from one's own voice is not ours. Felps, Bortfeld and Gutierrez-Osuna of Texas A&M argued in 2009 that the best *"golden speaker"* for a learner is *"their native-accented selves"*, and converted foreign-accented speech toward a native accent; listeners rated the result much less foreign, rated its audio quality lower, and in one test heard it as a *"third"* speaker, neither learner nor teacher [24]. Researchers at Texas A&M and Iowa State later built Golden Speaker Builder, a web tool with which learners make such a voice for practice, and reported that practice with it improved fluency and comprehensibility [25]; they trace the idea of a learner's own modified voice to earlier work, from 1990. Two applications describe the same use with voice cloning: Franca says it clones a user's voice and uses it to teach languages [26], and YourBestAccent offers a clone of the user's voice to practice pronunciation in another language [27]. Those two are known here only from their makers' own descriptions. The authors have registered two predictions about whether imitating one's own cloned voice helps one learner, neither yet run [28], and claim no benefit.
+
+### 18.2 · Where it would be kept
+
+The double would be kept in one private place belonging to its person, planned at `heartbank.me`. That place would hold the recordings, the person's consents, the list of where the double is lent, a button that withdraws it, and a player on which the person hears themselves. The recordings could be downloaded by their person at any time. Apart from that download by their own person, the recordings and any model made from them would stay; what would go out is finished works.
+
+Enrollment would follow §4.1: a live capture tied to the person's passkey, never an upload. The consent would name the languages the voice may speak, and another language would take another consent. The double would not be active until the person had listened to it and answered that it sounds like them. At enrollment the person would be told one fact, once: anyone can clone a voice from a short clip, so agree on a question only your family can answer. At launch it would be for adults only, practice included, because a cloned child's voice could be used in a false kidnapping call. A teenager would be admitted only once a voice can run on the phone with nothing stored; a child's likeness would never be lent (§4.2).
+
+### 18.3 · Who made the work decides
+
+```
+  WHOSE WORK, WHO HEARS IT           WHAT CONSENT                  WHAT A LISTENER CAN CHECK
+  ─────────────────────────────────  ────────────────────────────  ──────────────────────────────
+  (a) practice and previews in the   one standing consent; any     nothing (meant for no one
+      system's own application,      words, a lesson's sentences   else)
+      heard only by its person       included
+  (b) the person's own work,         one standing consent; the     the AI-made mark; no
+      heard by others                person starts each render     per-render record of consent
+      (their videos, their letters)
+  (c) someone else's work,           a press over the exact        heard by others: the press
+      heard by others                audio, after listening        over that audio, in the log
+  (c′) someone else's work,          a press over the exact        meant for no one else
+       heard only by its person      words
+```
+
+Apart from row (a), **who made the work would decide**. In a person's own work the person would author what is said and start each render, so one standing consent would cover it. In someone else's work the voice would carry what another wrote only after its person had pressed it. A film would keep its two presses for every lent role (§6, §8). Anything from an outside application would count as someone else's work, even a lesson only its learner will hear. A synthesized voice would carry or mask what its person chose to say and would never choose the words itself, and no software agent would ever speak in a person's double.
+
+### 18.4 · Hear before you press
+
+Where a press is made and others will hear the result, the press would cover the exact audio file, after the person had listened to it. A text is not its rendering, for the reason §8.5 gives. Where only the person will hear it, a press on the text would be enough, and one press could cover one text as long as a whole lesson. Each pressed render would be recorded in the public log, so that a listener holding the file could look it up. Where the press covered the audio itself, the check would run as in §9.2; the record of a render pressed only as text would not show that its person had heard it. A render made under a standing consent without a press would have no such record.
+
+### 18.5 · An outside application would receive only pressed words
+
+An outside developer could ask for a person's voice through an interface. It would not receive a standing permission. The application would propose a text, and the person would read it. If only the person will hear the result, a press on the text with their own passkey would be enough. If others will hear it, the person would also listen to the rendered audio and press that exact file before the application received it (§18.4). Either way the application would receive that text spoken and nothing else. The interface would offer no way to press for a person or to hold their key, so through this system the application would never hold the recordings and would never decide alone what the voice says. An application that received audio under a press on the text alone could still play it to others: that it is for its person only would be a rule the application is trusted to keep. Before a press, the interface would not tell an application whether a person has a double. That is a statement about the interface's answers only: a film's published manifest already shows who lent a role in it (§9.6).
+
+Live correction (a learner says a sentence and hears it back corrected) would stay in the system's own application, whose player the system controls. How to make it safe inside an outside application is not solved. The interface would come after the person's own uses, and would be priced at the cost of the computing, with no share taken.
+
+### 18.6 · Every use listed; withdrawal; death
+
+Every use of a double would be listed to its person and to no one else: which application, which words, when, outsiders included. A person whose passkey had been stolen would have this list to notice it by, if they looked.
+
+A person could withdraw the double. Their recordings would be deleted and no new render made; works already pressed would stay, and this would be said once, at consent. Withdrawing the double is not leaving a film: an actor who wants a released film to stop uses the exit of §11.
+
+After a person's death nothing new would ever be generated in their voice or with their face; works already pressed would stay. This is a commitment kept by rule. A standing consent does not know that its giver has died, and a synced passkey presses for whoever holds it (§4.2).
+
+### 18.7 · What this does not secure
+
+- **It would prevent no deepfake.** Any clip anywhere is enough. Franca describes setup as five short recordings [26] and YourBestAccent as about thirty seconds of reading [27].
+- **A pressed file is itself a clip.** An outside application that receives pressed audio can feed it to another tool and make the voice say anything. *Only pressed words* describes what this system would give, never what a holder of the file could then make. A pressed recording could also be cut and reassembled; the new file would fail the check, and a listener who did not check would not know.
+- **Renders without a press would rest on trust in the operator.** Under a standing consent no press would accompany a render, so the operator would be trusted not to make one the person did not start. That a party holding only stored ciphertext cannot render the person (§7) is stated here for pressed works only. How one set of recordings would serve both kinds of render is not settled.
+- **Heard only by its person would be a purpose, not a property.** A rendered file can be copied and sent.
+- **The rest would be rules.** The list of uses, the deletion at withdrawal, the silence after death, the age limit and the mark that says a render is AI-made would each be kept by the operator. A render would never carry the person's own hand-drawn mark.
 
 ## Coda
 
@@ -656,18 +726,22 @@ The commentator's lesser gods could not tell the double from the one who made it
 | remake | a new work from the same screenplay, with new presses from every lent actor |
 | screenplay license | a two-party signed grant of rights in a screenplay (a remake, or characters and world for sequels and prequels), never of a likeness |
 | B-Ticket; seat | pre-sold, non-transferable-above-face-value admission to a premiere event |
+| kept double | a person's own digital replica held by that person for their own use and for licensing per work |
+| standing consent | one consent covering a person's own later renders, with no signature per render |
+| pressed words | text or audio that its person signed with a passkey before an application could receive it |
+| golden speaker | a pronunciation model made from the learner's own voice with a native accent (accent conversion) |
 
 ---
 
 ## Author Contributions and AI Disclosure
 
-Thon Ly conceived the mechanism's purpose and its frame: the third kind of video, starring real people's own likenesses; the author who writes a film with AI assistance and posts casting calls to friends, family and the public; the actor who signs permission for their likeness to be used in one film; the cast sharing what a film earns; the name; the observation that a likeness may be rendered in any style; the pre-sold premiere seat, first conceived years earlier as his final project for a blockchain certification; and the question of who pays to serve a film. He ruled on every design choice recorded here, including the choice to fix shares before generation, to split thanks from the first dollar, to release films as gifts, to refuse tokens for seats, to keep advertising out of viewing, and to lift a sequencing gate so that this tool may open to every user. Miss Aquarius℠, the name under which this corpus discloses its AI collaboration, proposed the two-press structure, the fingerprint computed on the actor's device and its checker, the encrypted likeness released one work at a time, the salted log with the manifest carried by the film, the treatment of declines and recuts, the variants and the census predictions; ran the census through a research agent and re-read the decisive sources before they entered this text, marking what it could not read; ran the adversarial pass with a separate reader, re-read the two industry specifications that reader found, and narrowed the claims to what survived it; checked the commentary passage of the Preamble against the Pāli; and drafted this paper. No AI system is an inventor. Thon Ly is the natural person who conceived the invention.
+Thon Ly conceived the mechanism's purpose and its frame: the third kind of video, starring real people's own likenesses; the author who writes a film with AI assistance and posts casting calls to friends, family and the public; the actor who signs permission for their likeness to be used in one film; the cast sharing what a film earns; the name; the observation that a likeness may be rendered in any style; the pre-sold premiere seat, first conceived years earlier as his final project for a blockchain certification; and the question of who pays to serve a film. He ruled on every design choice recorded here, including the choice to fix shares before generation, to split thanks from the first dollar, to release films as gifts, to refuse tokens for seats, to keep advertising out of viewing, and to lift a sequencing gate so that this tool may open to every user. Miss Aquarius℠, the name under which this corpus discloses its AI collaboration, proposed the two-press structure, the fingerprint computed on the actor's device and its checker, the encrypted likeness released one work at a time, the salted log with the manifest carried by the film, the treatment of declines and recuts, the variants and the census predictions; ran the census through a research agent and re-read the decisive sources before they entered this text, marking what it could not read; ran the adversarial pass with a separate reader, re-read the two industry specifications that reader found, and narrowed the claims to what survived it; checked the commentary passage of the Preamble against the Pāli; and drafted this paper. For §18, Thon Ly asked whether each person should keep their own likeness in a private home of their own, use it across the institution's services, and offer it to outside developers with their permission; and he ruled on the design. Miss Aquarius℠ proposed the rule that who made the work decides the consent, the pressed-words form of the outside interface, hearing before pressing, the list of uses and the treatment of withdrawal and death; and set out the section's limits in §18.7; no separate adversarial pass like that of §13.1 was run on §18. No AI system is an inventor. Thon Ly is the natural person who conceived the invention.
 
 ---
 
 ## Trademark Notice
 
-**B-Double** is the institution's working name for the service of lending one's own likeness to a film; no mark is claimed in it here, and the mechanism is dedicated to the public domain and may be implemented under any name. **B-Ticket** is likewise a working name. Neither name has been cleared; in Australia a *B-double* is a kind of truck, and a *B ticket* may be heard as second-class. THonly™, B-Sala™, B-Premiere℠, B-Origin℠, HeartBank® and Miss Aquarius℠ are marks of their respective holders. No mark is licensed by this publication.
+**B-Double** is the institution's working name for a person's own likeness, kept by them and lent to a work; no mark is claimed in it here, and the mechanism is dedicated to the public domain and may be implemented under any name. **B-Ticket** is likewise a working name. Neither name has been cleared; in Australia a *B-double* is a kind of truck, and a *B ticket* may be heard as second-class. THonly™, B-Sala™, B-Premiere℠, B-Origin℠, HeartBank® and Miss Aquarius℠ are marks of their respective holders. No mark is licensed by this publication.
 
 ---
 
@@ -696,6 +770,11 @@ Thon Ly conceived the mechanism's purpose and its frame: the third kind of video
 21. Sigstore, "Privacy in Sigstore," blog, 28 May 2022 (re-read 2026-11-19).
 22. Cyberspace Administration of China, 互联网信息服务深度合成管理规定 (Provisions on the Administration of Deep Synthesis of Internet-Based Information Services), Article 14, effective 10 January 2023, cac.gov.cn (re-read 2026-11-19): *"提供人脸、人声等生物识别信息编辑功能的，应当提示深度合成服务使用者依法告知被编辑的个人，并取得其单独同意。"*
 23. Ly, T. and Miss Aquarius (2026). *Prediction register*, `thonly/publications` `program/prediction-register.md`, entries P-BD1, P-BD2 and P-BD3, registered 2026-11-19.
+24. Felps, D., Bortfeld, H. and Gutierrez-Osuna, R. (2009). "Foreign accent conversion in computer assisted pronunciation training," *Speech Communication* 51(10): 920–932, doi:10.1016/j.specom.2008.11.004, pmc.ncbi.nlm.nih.gov/articles/PMC2993100 (consulted 2026-12-23 through an automated summary, with the passages quoted and relied on checked against the page's text).
+25. Ding, S., Liberatore, C., Sonsaat, S., Lučić, I., Silpachai, A., Zhao, G., Chukharev-Hudilainen, E., Levis, J. and Gutierrez-Osuna, R. (2019). "Golden speaker builder – An interactive tool for pronunciation training," *Speech Communication* 115: 51–66, doi:10.1016/j.specom.2019.10.005 (the abstract and the opening of the introduction read 2026-12-23). The introduction reports the 1990 study (Nagano and Ozawa), which was not read.
+26. Franca, application listing on the Apple App Store (developer Johannes Bay), apps.apple.com/us/app/franca/id6758336882 (the developer's description; undated; read 2026-12-23).
+27. YourBestAccent, product site, yourbestaccent.com/en (the vendor's description; undated; read 2026-12-23).
+28. Ly, T. and Miss Aquarius (2026). *Prediction register*, `thonly/publications` `program/prediction-register.md`, entries P-LT1 and P-LT2, registered 2026-11-30.
 
 ---
 

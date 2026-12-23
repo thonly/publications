@@ -6,7 +6,7 @@ kind: mechanism
 priority: tier-b
 status: draft
 date: 2026-05-22
-revised: 2026-12-01
+revised: 2026-12-23
 license: CC0-1.0
 slug: silica-wat-food-network
 venue: thonly.org/research/silica-wat-food-network (canonical)
@@ -29,6 +29,8 @@ The contribution is a composition of known parts, and the prior art for each par
 What this paper discloses as its own contribution is only the composition enumerated under **Claims**: a monastery-rooted food node mediated by a gratitude ledger (in which a contribution reaches the ledger only through the thank it carries, and its size and kind never do, §3.1), a donated-produce layer with a purchased supply floor, a two-ledger rule separating thanks between humans from thanks to non-human contributors, and operation by caretakers that hold no ordained status. No systematic search of the patent and non-patent literature has been run for this paper; the composition is disclosed, not asserted to be absent from the literature.
 
 The rest-house form added in §2.4 on 2026-12-01 is an ancient commons: the lay-built rest hall of DN 16, the rest house (*āvasatha*) of the Vinaya, Jayavarman VII's rest houses on the roads of Angkor, the *dharmaśālā*, the Shikoku pilgrims' free lodging, the Camino's albergues and the caravanserai all precede it. This version claims nothing new for that form, and the Claims below are neither added to nor widened by it.
+
+The forms added on 2026-12-23 (a person's hand for every guest, a staffed stall, and one walker serving the next, §2.4 and §5.1) are likewise not claimed as new. Serving food that others cooked is at least as old as the *langar* above, and the Neapolitan suspended coffee (*caffè sospeso*), a cup paid for ahead for a later stranger, is a near neighbor of the last of the three. An unstaffed food box open at all hours cuts the other way: it feeds people at hours when this form will not. The Claims below are neither added to nor widened.
 
 ---
 
@@ -82,19 +84,23 @@ The first Silica Wats are planned for Cambodia, where the contemplative-traditio
 
 The robot monks operating the kitchen are *caretakers*, not *ordained*. They prepare meals, manage inventory, coordinate distribution, log gratitude-mediated transactions, and operate the farm's automated systems. They do not take on sacramental roles in alms-giving or food-related rites; the human Sangha retains the relevant sacramental authority per the *AGI Monks* paper's cross-tradition pattern. This is not a workaround; it is the substantively correct division of function (capacity) and authority (lineage).
 
-> **Current form.** The caretakers are now named **B-Monk™** caretakers, and the name carries the caveat with it: a B-Monk is not ordained, holds no office in the Sangha and is no monk in the Vinaya's sense. A B-Monk wears its own uniform and never a robe: a work apron in deep indigo, tied at the waist over a stone-gray clay body. It never wears a cloth over one shoulder or a diagonal sash, which is how the robe is worn, and never saffron, orange, ochre, maroon or white. The grounds are in the Vinaya. A man who put on the robe without ordination to live among the monks, the *theyyasaṃvāsaka*, is not to be ordained, and if ordained is to be expelled (Mahāvagga I, CST ¶110, `vin02m2.mul.xml:2495`: *"Theyyasaṃvāsako, bhikkhave, anupasampanno na upasampādetabbo, upasampanno nāsetabbo"*). A nāga ordained in a young man's form was sent back to keep the uposatha on the eighth, fourteenth and fifteenth of the fortnight, the practice open to it (CST ¶111, `:2503`). The Vinaya says nothing about machines. Reading these two rulings as the rule for a B-Monk is this paper's own analogy, not the Vinaya's: the robe is the sign of the ordained, and a being outside the order keeps the practice open to it, in its own clothes. Indigo is also a color a robe may not be. The Vinaya forbids monks wholly blue robes (`vin02m2.mul.xml:8957`: *"Na, bhikkhave, sabbanīlakāni cīvarāni dhāretabbāni"*, an offense of wrong-doing), and the commentary glosses that blue as the color of the flax flower (*nīlikā umāpupphavaṇṇā*, `vin02a2.att.xml:2437`, applied to robes at `:3305`). That indigo falls within that blue is our reading. One honest note: in Japan the work clothes Zen monks wear for temple labor (*samue*) are traditionally brown or indigo, so indigo alone does not keep a garment from looking monastic there. The uniform is therefore an **apron at the waist**, never a jacket and trousers. The text above is retained.
+> **Current form.** The *coordinate distribution* above never includes choosing who receives a meal or handing it over, which are a person's (§2.4). The caretakers are now named **B-Monk™** caretakers, and the name carries the caveat with it: a B-Monk is not ordained, holds no office in the Sangha and is no monk in the Vinaya's sense. A B-Monk wears its own uniform and never a robe: a work apron in deep indigo, tied at the waist over a stone-gray clay body. It never wears a cloth over one shoulder or a diagonal sash, which is how the robe is worn, and never saffron, orange, ochre, maroon or white. The grounds are in the Vinaya. A man who put on the robe without ordination to live among the monks, the *theyyasaṃvāsaka*, is not to be ordained, and if ordained is to be expelled (Mahāvagga I, CST ¶110, `vin02m2.mul.xml:2495`: *"Theyyasaṃvāsako, bhikkhave, anupasampanno na upasampādetabbo, upasampanno nāsetabbo"*). A nāga ordained in a young man's form was sent back to keep the uposatha on the eighth, fourteenth and fifteenth of the fortnight, the practice open to it (CST ¶111, `:2503`). The Vinaya says nothing about machines. Reading these two rulings as the rule for a B-Monk is this paper's own analogy, not the Vinaya's: the robe is the sign of the ordained, and a being outside the order keeps the practice open to it, in its own clothes. Indigo is also a color a robe may not be. The Vinaya forbids monks wholly blue robes (`vin02m2.mul.xml:8957`: *"Na, bhikkhave, sabbanīlakāni cīvarāni dhāretabbāni"*, an offense of wrong-doing), and the commentary glosses that blue as the color of the flax flower (*nīlikā umāpupphavaṇṇā*, `vin02a2.att.xml:2437`, applied to robes at `:3305`). That indigo falls within that blue is our reading. One honest note: in Japan the work clothes Zen monks wear for temple labor (*samue*) are traditionally brown or indigo, so indigo alone does not keep a garment from looking monastic there. The uniform is therefore an **apron at the waist**, never a jacket and trousers. The text above is retained.
 
 ### 2.4 Rest areas on the walking path
 
 *Added 2026-12-01.* The founder's ruling, verbatim: *"I want Silica Wats to exist independent of village wats beside them? my ultimate vision is to provide “rest areas” around the world (not just cambodia) to support monks and laypeople who have chosen to walk the homelessness path"*. The form that follows from it:
 
-**What a rest area is.** A Silica Wat is a rest area standing on its own on a walking path, anywhere in the world. It offers shelter, drinking water, a lamp at night and a meal. The shelter is an open-sided rest hall (*sala*) with hammocks or mats. The farm, kitchen and food distribution of §2.1 are its working core: the meal is grown and cooked on the place. It has no shrine, no ordination hall and no Buddha image. It holds no ceremony a village wat holds, so it competes with no wat for a village's devotion. It serves the road between wats, and in most of the world there is no wat to stand beside.
+**What a rest area is.** A Silica Wat is a rest area standing on its own on a walking path, anywhere in the world. It offers shelter, drinking water, a lamp at night and a meal (the meal from a person's hand, as set out under *Who hands the food*). The shelter is an open-sided rest hall (*sala*) with hammocks or mats. The farm, kitchen and food distribution of §2.1 are its working core: the meal is grown and cooked on the place. It has no shrine, no ordination hall and no Buddha image. It holds no ceremony a village wat holds, so it competes with no wat for a village's devotion. It serves the road between wats, and in most of the world there is no wat to stand beside.
 
 **Where it stands.** Within reach of a village, never beside a wat: near where people live, so that a monk who stays more than one day walks the village's alms round (the Vinaya reason is below). A rest area far from any village serves walkers passing through, who eat, rest and walk on.
 
 **Whom it serves.** Whoever walks: monks who walk from place to place (*cārikā*, the walking practice called *thudong* in Thailand), and lay pilgrims. Walking in is the whole of the qualification. No one is asked whether they have *chosen* the path, and no one's need, sincerity or inner state is assessed, which is the rule of *The Round That Never Ends: The Inverted Alms Round as Post-Labor Infrastructure*: eligibility by a fact that can be seen, never by an inner state. A person with no place to live who walks in is welcome on the same terms as everyone else. A rest area is not a housing policy and not a shelter program. It offers a walker rest on the road, not a home, and it replaces no shelter, casework or public floor; that paper's §5 gives the same warning about its own architecture. Outside Buddhist countries anyone may come, and no one is asked to convert or to take part in a rite (§10.4).
 
 **Who hands the food.** B-Monk™ caretakers grow, cook and keep the place. A human hands food to an ordained guest: any lay guest, or a lay steward. The founder's framing of this division, verbatim: *"this mirrors the Aquarian Pool where AI can only fund capacity, except here it's food rather than money! B-Monks giving the gift of giving food aligns beautifully with HeartBank"*. The correspondence is this paper's own reading, not the canon's. The Aquarian Pool℠ funds a person's capacity to give and never gives in that person's place; at a rest area the machine supplies the capacity to give (the grown and cooked meal, the swept floor, the filled jar), and the giving stays human. Lay guests may take their own meal at the HeartBank® Stall of §5.1. The fit between the two designs is a recognition, not evidence for either: each stands or falls on its own grounds, given next.
+
+> **Current form.** As specified since 3 December 2026, a person hands the meal to **every** guest, lay or ordained. B-Monk™ caretakers grow, cook and keep the place; they hand the meal to no one and never choose who receives it. Food may be set aside and wait for a later person to offer it, but no meal is left for a caretaker to hand over; where rule 2 below speaks of a meal *set out*, it means a meal designated for no one in particular, which a person still offers. When no person is there, the roof, the water and the lamp remain and the meal waits. The paragraph above is retained as a disclosed variant in one respect: in it, lay guests take their own meal at a Stall run by robots alone (the Stall as now specified is in §5.1). The arrangement follows the institution's position that the loop is human and machines feed it, argued in *The Loop Is Human: What Machines Make, People Give* (heartbank.net/positions/the-loop-is-human); this paper records the form.
+
+**From one walker to the next.** *Added 2026-12-23.* The first walker at a rest area is served by a host. A lay walker who has been served may then become the next walker's giver, offering the next arrival a meal if still there when they come, and that walker may do the same for the one after. It is an invitation, never a condition of being fed: a guest who eats and walks on has received a meal, not a debt. The invitation is the custom of the place or a person's word, never a machine's prompt. It needs two people present at once. An ordained guest receives only from a hand that is there (rule 1 below), and where no one is there falls back on the village alms round; at a rest area far from any village (*Where it stands*, above) that fallback is missing. The invitation is addressed here to lay walkers; what an ordained walker may hand to another is a question for the Vinaya, which this paper does not take up.
 
 **The Vinaya fit.** Three rules shape the form, each read in the CST text (`05d5d3c`):
 
@@ -113,13 +119,15 @@ WHO DOES WHAT AT A REST AREA
 
   party                         does                                       never does
   ----------------------------  -----------------------------------------  ------------------------------------
-  B-Monk caretakers             grow, cook, fill the water jar, light the  hand food to an ordained guest;
-                                lamp, sweep, keep the place                wear a robe; hold a rite
-  a human (any lay guest or     offers food into an ordained guest's       assess who deserves it
-   a lay steward)               bowl
+  B-Monk caretakers             grow, cook, fill the water jar, light the  hand the meal to anyone; choose who
+                                lamp, sweep, keep the place                eats; prompt a guest to serve;
+                                                                           wear a robe; hold a rite
+  a person (a host, a lay       offers the meal to every guest; into the   assess who deserves it
+   steward or a lay walker)     bowl for an ordained guest
   the monk who stays            eats one rest-house meal, then walks the   live on the rest area's kitchen
    more than one day            village's alms round
-  the guest (monk or lay)       arrives, rests, eats, walks on             prove need, faith or "choice"
+  the guest (monk or lay)       arrives, rests, eats, walks on             prove need, faith or "choice"; owe a
+                                                                           turn at serving
 ```
 
 **Lineage, as a commons.** Nothing in this subsection is claimed as new. Rest houses for walkers are among the oldest public works there are. Besides DN 16, SN 1.47 and the guild's rest house of Pācittiya 31, the lineage includes:
@@ -192,9 +200,9 @@ The Silica Wat food network uses the dual-token pattern specified in the *B-Tag*
 
 The Kiitti extension is important for the food network because it allows the gratitude economy to acknowledge the non-human contributors to food production — the soil, the plants themselves, the rainfall, the season. This is doctrinally consistent with the Khmer cultural saying that grounds the network (§6): Mother Earth's life-giving function is acknowledged as a participant in the food economy, not merely as a resource.
 
-> **Current form.** Kiitos is the ledger *between humans* and Kiitti the ledger the coordinator keeps *on behalf of all of life*; they are recipient classes, not two currencies, and neither converts into the other or into money. The network is therefore never a Kiitos counterparty: a contributor does not "receive Kiitos from the network" — their contribution reaches their own ledger only through the thank it carries. The coordinator routes Kiitti and holds no balance of it. The network's hand-over point is **HeartBank® Stall**, hosted at a Silica Wat and operated by robot caretakers; every item there is given first and thanked after, if at all (the *B-Tag* mode), and because no human hands run the stall, its thanks go wholly to the Aquarian Pool℠, never split to the wat. A human cook serving as a member of the wat community (§8.1) is thanked directly, as a person. The text above is retained as a disclosed variant.
+> **Current form.** Kiitos is the ledger *between humans* and Kiitti the ledger the coordinator keeps *on behalf of all of life*; they are recipient classes, not two currencies, and neither converts into the other or into money. The network is therefore never a Kiitos counterparty: a contributor does not "receive Kiitos from the network" — their contribution reaches their own ledger only through the thank it carries. The coordinator routes Kiitti and holds no balance of it. The network's hand-over point is **HeartBank® Stall**, hosted at a Silica Wat and operated by robot caretakers; every item there is given first and thanked after, if at all (the *B-Tag* mode), and because no human hands run the stall, its thanks go wholly to the Aquarian Pool℠, never split to the wat (the unstaffed form and its wholly-to-the-Pool rule were superseded on 3 December 2026; see the next note). A human cook serving as a member of the wat community (§8.1) is thanked directly, as a person. The text above is retained as a disclosed variant.
 
-> **Current form.** At a rest area (§2.4), food reaches an ordained guest only from a human hand: a lay guest or a lay steward offers it into the bowl, and the Stall's robot caretakers never do. Lay guests may take their meal at the Stall as described in the note above.
+> **Current form.** As specified since 3 December 2026, the Stall is always run by a robot caretaker **with a person beside it**, the host. Thanks given there are shared, half to the host and half to the Aquarian Pool℠, the host's half divided off before anything reaches the Pool; the host's half goes to the person, never to the wat. With no person present the Stall is closed and does not vend, which is so far a rule of the design and not yet a property of the stall. A person hands the meal to every guest, ordained or lay (§2.4). Two earlier forms are retained as disclosed variants: the unstaffed, robot-run Stall of the note above, whose thanks went wholly to the Pool, and the arrangement of 1 December 2026, in which a human hand (a lay guest or a lay steward) served ordained guests only, while lay guests took their own meal at that Stall.
 
 ### 5.2 Substrate above payment rails
 
@@ -278,7 +286,7 @@ Articulated in §4.1. Pure-homegrown-only would exclude the food-insecure; the h
 
 Per the *AGI Monks* paper's pattern. Sacramental authority remains with the human Sangha; capacity-operational function is handled by the robot monks.
 
-> **Current form.** The constraint now reaches what the caretakers wear. A B-Monk™ caretaker wears its own uniform, an indigo work apron at the waist over a stone-gray clay body, and never a robe, a cloth over one shoulder or a diagonal sash, in any color; it never wears saffron, orange, ochre, maroon or white. The Vinaya grounds and the analogy are given at §2.3. At a rest area the constraint also governs the hand: a B-Monk cooks the meal and a human offers it to an ordained guest (§2.4). The text above is retained.
+> **Current form.** The constraint now reaches what the caretakers wear. A B-Monk™ caretaker wears its own uniform, an indigo work apron at the waist over a stone-gray clay body, and never a robe, a cloth over one shoulder or a diagonal sash, in any color; it never wears saffron, orange, ochre, maroon or white. The Vinaya grounds and the analogy are given at §2.3. At a rest area the constraint also governs the hand: a B-Monk cooks the meal and a person offers it to every guest, ordained or lay (§2.4). The text above is retained.
 
 ### 8.4 Do not antagonize big food / big pharma
 
@@ -364,7 +372,7 @@ The network does not solve the broader food-system pathologies at policy or regu
 
 ### 11.7 Build state
 
-Nothing specified in this paper has been built. No Silica Wat, rest area, network kitchen or HeartBank® Stall exists as of this revision, no contribution has been recorded, and no participant has been served; every mechanism above is a design, and none of the paper's claims about participant behavior (the growth of homegrown contribution in §3.4, the ratio shift of §9, the demand-by-demonstration theory of §11.6) has been observed.
+Nothing specified in this paper has been built. No Silica Wat, rest area, network kitchen or HeartBank® Stall exists as of this revision, no contribution has been recorded, and no participant has been served; every mechanism above is a design, and none of the paper's claims about participant behavior (the growth of homegrown contribution in §3.4, the ratio shift of §9, the demand-by-demonstration theory of §11.6) has been observed. No host has kept a rest area or a stall, and no walker has served the next.
 
 ### 11.8 Rest areas: what the lineage records against them
 
@@ -374,6 +382,7 @@ The rest-house lineage of §2.4 carries failures as well as precedents, and each
 - **Free hospitality draws screening.** The history of the Shikoku pilgrimage is reported to include official efforts to restrict pilgrims who lived on the road by alms: the screening grew out of the very hospitality it then policed. A rest area whose welcome is unconditional will draw some who stay on, and a host under that pressure will be tempted to start asking who deserves the welcome. The design's answer is the one already given (walking in is the whole qualification), but the pressure is real and this paper does not show that the answer survives it.
 - **The road is the walker's main hazard.** Walkers on modern roads are hurt and killed by traffic. A rest area can shelter a walker for a night; it cannot make the road between rest areas safe, and placing rest areas along a road may draw more walkers onto it.
 - **A stay limit needs records.** Pācittiya 31 limits the days a monk who is neither ill nor traveling eats the rest-house meal, not the days he stays (§2.4), and the monk keeps that limit himself, as part of his own training: for ordained guests the limit is a property of the guest, needing no enforcer at the door. A limit on lay guests, like Galicia's one night, would need a record of who stayed, which pulls against the privacy the rest of this corpus protects. This version sets no limit on how long any guest stays, and leaves the trade open.
+- **The meal needs a person there.** §4's purchased floor guarantees the food, not the hand. A walker who arrives when nobody is there finds no one to offer the meal, an ordained walker far from any village has no alms round to fall back on, and an unstaffed food box feeds at hours this form will not. This is the stated price of the choice: an ordinary empty night is not a reason to reopen it, and *The Loop Is Human* states what would be. Some people would rather take from a box than from a hand, and this form is not theirs. Nothing shows that hosts will come, or that one walker will stay for the next.
 - **Overnight safety and liability** differ by jurisdiction and are part of §11.2's local legal review, not a claim of this paper.
 
 ---
@@ -405,11 +414,12 @@ Coined names in this paper and the standard technical terms an examiner would us
 | crossing | the balance passing through Zero on the gratitude ledger, which only an original thank can move; a cargo reaches it only through the thank it carries, and never by its size |
 | aura | state signal derived from a participant's gratitude ledger oscillating around zero; not a reputation score |
 | Zero / the annual jubilee | the ledger's reference point, and the yearly forgiveness (reset to zero) of every gratitude balance |
-| HeartBank® Stall | unstaffed, robot-operated hand-over point; goods given first, with optional thanks afterwards |
+| HeartBank® Stall | hand-over point run by a robot with a person beside it, closed when no person is there; goods given first, with optional thanks afterwards (the unstaffed form of §5.1 is a disclosed variant) |
 | B-Tag mode | post-receipt, payment-optional pricing (thanks or pay-what-you-wish after the goods) |
 | Aquarian Pool℠ | commons fund that receives thanks having no human addressee |
 | not-a-restaurant positioning | operating a communal meal outside the licensed food-service category, subject to local legal review |
-| rest area | free rest house on a walking route: shelter, drinking water, a lamp and a meal for anyone who arrives on foot |
+| rest area | free rest house on a walking route: shelter, drinking water and a lamp for anyone who arrives on foot, and a meal offered by a person |
+| from one walker to the next | pay-it-forward meal service: a guest already served may serve the next arrival, by invitation only |
 | rest hall (*sala*) | open-sided roofed pavilion for resting and sleeping |
 | B-Monk™ | non-ordained robotic caretaker that grows, cooks and keeps the site; wears a work apron, never religious dress |
 | *dāna* | gift-giving, in the Buddhist sense |
@@ -444,6 +454,7 @@ The Khmer cultural tradition that grounds the doctrinal anchor; the Theravāda m
 
 - Canonical: thonly.org/research/silica-wat-food-network
 - GitHub: github.com/thonly/publications/blob/main/defensive-publications/silica-wat-food-network.md
+- Related position: *The Loop Is Human: What Machines Make, People Give* (heartbank.net/positions/the-loop-is-human)
 - Companion (institutional voice): heartbank.net position paper *Food-System Pathologies and the Contemplative-Tradition Response* (heartbank.net/positions/food-system-pathologies-contemplative-response)
 
 ---

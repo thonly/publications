@@ -386,11 +386,11 @@
       "claims_headings": [
         "BODY"
       ],
-      "claims_sha256": "38e5bc51b0daea4dd3c797ca8f82363e3d4f5288aba2d8b47054914edd9afc91",
+      "claims_sha256": "6614b8d3f92bf9c3d6e11202d02f5e0fcdf7c4ca67075994ada565d3e54c8bbe",
       "claims_heading_override": [
         "BODY"
       ],
-      "body_sha256": "7ff33faa6cd00e4e3a84f714db183f5bebef31e7a1c1495a3c5bb34cf7d2c24d",
+      "body_sha256": "57b7594e185aa1a933cf845047787da7d904f811fdab19d500d4b72f3726f403",
       "posted": "2026-09-28",
       "url": "https://www.tdcommons.org/dpubs_series/11884",
       "posted_verified": {
@@ -408,6 +408,12 @@
           "from": "aaa344b2f3e6",
           "to": "38e5bc51b0da",
           "note": "2026-11-03: current form corrected to ratified directives; a scope note; no enumerated claims and no new matter a claim rests on."
+        },
+        {
+          "date": "2026-12-23",
+          "from": "38e5bc51b0da",
+          "to": "6614b8d3f92b",
+          "note": "2026-12-23: new §8.6 and a §7.4 line bound the pattern where a funder with discretion is a container's only funder; several sentences narrowed to match; prior art cited as others' work; no enumerated claims and no new matter a claim rests on."
         }
       ]
     },
@@ -1141,11 +1147,11 @@
       "claims_headings": [
         "## Findings disclosed"
       ],
-      "claims_sha256": "64746b9cba4de62fffb3233cc2da99712303745e27cf156595ad4a6d33430ef7",
+      "claims_sha256": "45193e1f7453ed5340ec2092e33202d768a7144e34385a499458fec7ae752f47",
       "claims_heading_override": [
         "## Findings disclosed"
       ],
-      "body_sha256": "f109973cf72625f3dd245d7a729b34818f6295a30c65d70e23fa6f38a26976d8",
+      "body_sha256": "e03ba08c05e94cb7d1a0ecc25031cc2874d721d14af6ccd21622e63212a57d30",
       "posted": "2026-10-07",
       "url": "https://www.tdcommons.org/dpubs_series/12027",
       "posted_verified": {
@@ -1156,7 +1162,15 @@
         "words": 10882,
         "extra": 0,
         "missing": 0
-      }
+      },
+      "judgements": [
+        {
+          "date": "2026-12-23",
+          "from": "64746b9cba4d",
+          "to": "45193e1f7453",
+          "note": "2026-12-23: finding 3 narrowed to say the paper defines no kind for a learned behavior (§4.4); no new claim or matter."
+        }
+      ]
     },
     {
       "slug": "proof-of-coordinate",
