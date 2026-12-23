@@ -1082,3 +1082,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | defensive-publications/the-press-the-layers-and-the-scope | `.ots` → `.r1.ots` (Bitcoin-complete, 3 attestations); new `e7ba1cb0dde7…` *(calendar-only at stamping)* | `2026-12-06.sha256` (UTC) | — *(undeposited: FULL census covering claim 5, L83 and /polish first)* | HELD (`holds.json`) |
+
+### 2026-12-23 — `the-press-the-layers-and-the-scope`: the FULL census of claim 5 reported (§2.8), claim 5 narrowed to its survivors, one §13 line on PRF across a scanned code (MA A812; founder 2026-12-23 *"do 1, 3, 4"*)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| defensive-publications/the-press-the-layers-and-the-scope | `.ots` → `.r2.ots` (Bitcoin-complete); new `5de63b9ec53b…` *(calendar-only at stamping)* | dispatched the same day | — *(undeposited: L83, L104's counsel read and /polish first)* | HELD (`holds.json`) |
