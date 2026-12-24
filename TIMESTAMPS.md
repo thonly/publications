@@ -1088,3 +1088,16 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | defensive-publications/the-press-the-layers-and-the-scope | `.ots` → `.r2.ots` (Bitcoin-complete); new `5de63b9ec53b…` *(calendar-only at stamping)* | dispatched the same day | — *(undeposited: L83, L104's counsel read and /polish first)* | HELD (`holds.json`) |
+
+### 2026-12-23 — six defensive publications revised in one batch (founder: *"do all Draftable now in parallel"*; the five new Zenodo versions on his *"yes"*, the same day)
+
+§8.6 where a container has one funder · §3.9 the press request · a person's hand for every guest · what *kind* means · three Current-form notes · §18 the kept double (disclosure only). No enumerated claim changed.
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| capacity-funded-human-disbursed-ai-alignment | `.ots` → `.r4.ots` (Bitcoin-complete); new `df24ab71de42…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25585797 *(new version)* | 2.5.96 |
+| b-poh-humanity-layer-ai-native-internet | `.ots` → `.r8.ots` (Bitcoin-complete); new `e80c50b3f265…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25585800 *(new version)* | 2.5.96 |
+| silica-wat-food-network | `.ots` → `.r7.ots` (Bitcoin-complete); new `537e55f8bfb2…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25586144 *(new version)* | 2.5.96 |
+| patthana-typed-causation-vocabulary | `.ots` → `.r5.ots` (Bitcoin-complete); new `0830b786eb63…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25586145 *(new version)* | 2.5.96 |
+| the-gift-operation | `.ots` → `.r9.ots` (Bitcoin-complete); new `ce2011e86987…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25586150 *(new version)* | 2.5.96 |
+| every-face-signed-this-cut | `.ots` → `.r5.ots` (Bitcoin-complete); new `551597c1276b…` *(calendar-only at stamping)* | `2026-12-23.sha256` | — *(undeposited: a census of §18 before any claim, /polish first)* | HELD (`holds.json`) |
