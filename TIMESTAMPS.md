@@ -1101,3 +1101,11 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | patthana-typed-causation-vocabulary | `.ots` → `.r5.ots` (Bitcoin-complete); new `0830b786eb63…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25586145 *(new version)* | 2.5.96 |
 | the-gift-operation | `.ots` → `.r9.ots` (Bitcoin-complete); new `ce2011e86987…` *(calendar-only at stamping)* | `2026-12-23.sha256` | 10.5281/zenodo.25586150 *(new version)* | 2.5.96 |
 | every-face-signed-this-cut | `.ots` → `.r5.ots` (Bitcoin-complete); new `551597c1276b…` *(calendar-only at stamping)* | `2026-12-23.sha256` | — *(undeposited: a census of §18 before any claim, /polish first)* | HELD (`holds.json`) |
+
+### 2026-12-25 — `prediction-register`: two front-door notes logged inside their windows (heartbank.org's redraw of 24 December inside the P-LP window, committed as `281a6d2`; heartbank.net's of 25 December inside the P-HN window, `fee6c70`)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| program/prediction-register | `.ots` → `.r41.ots` (Bitcoin-complete, 3 attestations); new `6d59c93ff20b…` *(calendar-only at stamping)* | `2026-12-25.sha256` | — *(not deposited yet)* | — *(rides the next index)* |
+
+*Note:* the first of the two notes was public from 24 December and carried no proof of its own until this stamp, which covers both.
