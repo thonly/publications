@@ -354,6 +354,13 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-12-24 — heartbank.org's look changed inside the P-LP window, logged (no entry added; the total stays 163).**
+
+- At 2026-12-25 03:54 UTC (2026-12-24 19:54 PST) heartbank.org, on `/` and `/km/` alike, was redrawn. A family kitchen now stands beside the headline, the cards have new drawings, and the explainer moved from beside the headline to the section *How a thank-you travels*. The founder approved it the same day, knowing the read is due on 22 January 2027.
+- **What did not change:** the headline, the words and the link of the app button, every word of the Khmer copy, and the storyboard, compared before and after. The only added words are *Pause* and *Play* on the drawing's own button.
+- **What did change:** the button's look and its place on the page. The reading rules end the window for **P-LP2a** and **P-LP3** on "a change to the headline, the app button or the Khmer copy". This note reads that as the button's words and link, so the window continues. That reading is ours, and a stricter one would end the window at this minute.
+- So the read gives **P-LP2a** and **P-LP3** for the whole window and for each side of this minute, with the visits in each. Unlike the cards of 30 November, a redrawn page can move the share either way. **P-LP1** (search clicks) is read as registered. **P-LP4** and **P-LP5** are unrun: the storyboard is the same, but **P-LP5**'s readers would now be shown a different top of the page, and the read says which one they saw.
+
 **2026-11-30, latest — a change to heartbank.org inside the P-LP window, logged (no entry added; the total stays 163).**
 
 - At 2026-12-01 06:33 UTC (2026-11-30 22:33 PST) the *Elsewhere* row near the foot of heartbank.org, on `/` and `/km/` alike, gained two cards beside its three: *Families* (the Forest of Humankind, `humankind.333.eco`) and *Thanks* (the Zero-Point Game℠, `earth.333.eco`). The founder asked for them the same evening, after the substrate had advised waiting until the read on 22 January 2027.
