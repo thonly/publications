@@ -354,6 +354,13 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-12-25 — heartbank.net's look changed inside the P-HN window, logged (no entry added; the total stays 163).**
+
+- At 2026-12-25 20:20 UTC (12:20 PST) heartbank.net was redrawn, in English and in Khmer alike. A village in one great tree now stands behind the front door's line, the cards have new drawings that move, every page has a new header, menu and footer, and a link shared from any page carries a new picture, one for each language. The founder approved it the same day, knowing the read is due after 28 February 2027.
+- **What did not change:** the front door's line, and its four shelves: the same documents, in the same order, with the same words and links. The visible words of 62 pages were compared before and after. The only added words are *Pause* and *Play*, in each language, on the drawings' own button.
+- **What did change:** how the line and the shelves look, a drawing beside the first white paper, and the pictures on shared links. The reading rules end the window for **P-HN2** on "a change to the front door's line or its shelves". This note reads that as their words, documents, order and links, so the window continues. That reading is ours, and a stricter one would end the window for **P-HN2** at this minute.
+- The change can move all three numbers, in either direction: **P-HN1** and **P-HN2** through the page's look, **P-HN3** through the link pictures, which its own text names. From this minute the window measures the rebuild and the redesign together. So the read, once after the window closes, gives each prediction for the whole window and for each side of this minute, with the visits in each. No reading of the three has been made.
+
 **2026-12-24 — heartbank.org's look changed inside the P-LP window, logged (no entry added; the total stays 163).**
 
 - At 2026-12-25 03:54 UTC (2026-12-24 19:54 PST) heartbank.org, on `/` and `/km/` alike, was redrawn. A family kitchen now stands beside the headline, the cards have new drawings, and the explainer moved from beside the headline to the section *How a thank-you travels*. The founder approved it the same day, knowing the read is due on 22 January 2027.
