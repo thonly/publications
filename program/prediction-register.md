@@ -29,12 +29,12 @@ This is a living document and the count rises. It opened at sixty-seven on 2026-
 
 | | Count |
 |---|---|
-| Total registered | **163** |
-| Published here | 162 |
+| Total registered | **164** |
+| Published here | 163 |
 | Withheld (operational) | 1 |
 | Already carried by a published paper | 59 |
 | Memory-only at first publication (2026-08-27) | 22 (21 published here + 1 withheld) |
-| Receiving first public timestamp here | 103 |
+| Receiving first public timestamp here | 104 |
 | **Run** | **7** (two desk censuses · five formal checks: P-FA1, P-FA2a, P-FA2b, P-FA4, P-FA5) |
 | **Field tests run** | **3** — pilot-scale reads against a falsifier, all from one pilot: P-PL2 held, P-PL4 and P-PL9 went against the prediction (see Revisions, 2026-11-08). The first field test beyond the pilot stays gated on August 2027 |
 | Running (instrument live; unread, restricted, baseline only, or not yet final) | 9 |
@@ -106,6 +106,7 @@ This is a living document and the count rises. It opened at sixty-seven on 2026-
 | **P-LP2a** | **The rebuilt door is used** — a **correction of P-LP2, entered as a new prediction**; P-LP2's wording stands unchanged. Over the **90 days** from the DNS cutover (2026-10-24, 09:39 PDT), **at least 10%** of human landing visits (one device on one UTC day, on `/` or `/km/`) include a click on a link to thank.heartbank.org. *Why the correction:* the baseline, read 2026-10-24 over the UTC days 2026-09-24 → 2026-10-23, is **0 of 92** landing visits on the old page, so P-LP2's "at least 1.5 times the old share" is satisfied by any rate above zero and could never fail. *Falsifier: under 10% → the door is not found, or not wanted, on a page whose one job is to send people to the app.* Instrument: the estate's per-site cut (`site-cut.mjs`, built 2026-10-24), read once at the end of the window. Scored if the window holds **100 or more** human landing visits. ⚠️ The founder's own visits and any tester's are counted. | Unrun | First public here |
 | **P-HN1** | **The rebuilt heartbank.net is read more** — over the **90 days** from the moment heartbank.net first serves the static rebuild (MA A765; the DNS record moved 2026-11-30 and the moment is logged in a later Revisions note), human page views on heartbank.net (every page, `/km/` included) number **at least 2×** the baseline rate. Baseline, read before the rebuild through `/estate`'s site cut: **103 human page views in the 30 UTC days 2026-10-30 → 2026-11-28** (48 of them landing visits), so the 90-day threshold is **618**. *Falsifier: fewer than 618 → the rebuilt site is not read more than the old one.* Instrument: the estate beacon (`analytics.js`), read through `/estate`'s per-site cut, machines and the founder's own visits excluded. Read once, at the end of the window. | Unrun | First public here |
 | **P-HN2** | **The front door leads to the writing** — over the same window, **at least 15%** of human landing visits (one device on one UTC day, on `/` or `/km/`) also open a document page (`/white-papers/…`, `/positions/…`, `/annual-reports/…` or `/press/…`) the same day. *Falsifier: under 15% → the front door does not lead to the writing it was rebuilt around.* Instrument as P-HN1. Scored if the window holds **100 or more** human landing visits; fewer is *unresolved*, not confirmed. | Unrun | First public here |
+| **P-HN2a** | **The front door leads to the writing, with its shelves illustrated** — the **follower of P-HN2, entered as a new prediction** because the shelves changed; P-HN2's wording stands unchanged. Over the **90 days** from the minute heartbank.net first serves drawings on its position-paper, annual-report and press shelves and on its five list pages (logged in a later Revisions note), **at least 15%** of human landing visits (one device on one UTC day, on `/` or `/km/`) also open a document page (`/white-papers/…`, `/positions/…`, `/annual-reports/…` or `/press/…`) the same day. *Falsifier: under 15% → the front door, drawings and all, does not lead to the writing it was rebuilt around.* Instrument as P-HN1. Scored if the window holds **100 or more** human landing visits; fewer is *unresolved*, not confirmed. It asks whether the illustrated door reaches the bar, never whether the drawings caused it: there is no page without them to compare against. | Unrun | First public here |
 | **P-HN3** | **Cambodia finds it** — over the same window, **at least 10%** of human page views on heartbank.net come from devices whose time zone is Asia/Phnom_Penh. Baseline: **0%** in the same 30 days. *Falsifier: under 10% → the Khmer pages, now addresses of their own with their own link previews, do not bring Cambodian readers.* Instrument as P-HN1: the beacon sends the browser's time zone, never a location. Scored if the window holds **100 or more** human page views. ⛔ The site never asks anyone where they are. | Unrun | First public here |
 | **P-BO1** | **People sign their work where they make it** — over the **90 days** from the first production record made by the dpixxi editor's B-Origin integration, **at least 10%** of exports by users who are shown the Sign option end in a signed record. *Falsifier: under 10% → provenance is not wanted at the moment of export.* Instrument: records whose tool is the dpixxi editor, divided by the editor's own export count for users shown the option (supplied by the editor's owner). Scored if the window holds **500 or more** such exports. | Unrun | First public here |
 | **P-BO2** | **Checking a file leads to signing one** — over the **90 days** from the B-Origin portal's launch (origin.333.eco), **at least 3%** of human portal visits that check a file also sign a file of their own in the same visit. *Falsifier: under 3% → the portal is a checker, not a door to Sign.* Instrument: the estate beacon's events (a check, then a completed signature, one device on one UTC day), machines excluded. Scored if the window holds **300 or more** checks. | Unrun | First public here |
@@ -353,6 +354,16 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 ---
 
 ## Revisions
+
+**2026-12-25, later — one added (P-HN2a), and P-HN2's window ends early. Total now 164.**
+
+- The founder asked the same afternoon for drawings on the three shelves of heartbank.net's front door that had none (position papers, annual reports, press) and on its five list pages, knowing that it would end one test early: the substrate had held them back until the read, and he asked *"why wait until feb 28?"* The shelves keep their words, documents, order and links. This morning's note read a new look as leaving the window open. A picture placed on a shelf is a change to the shelf, so the reading rule applies as written: **P-HN2**'s window ends at the minute the drawings are first served, and a new entry begins.
+- **P-HN2** — its wording and its status are unchanged. It is read once, with P-HN1 and P-HN3 after 28 February 2027, over the shorter window it was given: 2026-11-30 21:05 UTC to that minute. Under 100 human landing visits it is *unresolved*, as registered.
+- **P-HN2a** — the same measure, the same bar (15%), the same length (90 days) and the same instrument, from that minute. The bar is carried over, not chosen again, and no reading of any of the four has been made. It is registered here before the drawings are live; the minute is logged in a later note.
+- **P-HN1** and **P-HN3** continue: the reading rule ends neither for a change to the shelves. Their read is given for the whole window and for each side of both changes of 25 December.
+- **Reading rules for P-HN2a.** As for P-HN2: read once, at the end; a defect fix is logged and the window continues; a change to the front door's line or its shelves ends the window and starts a new entry. The contaminants are the ones already named.
+
+**The Summary moves:** total 163 → 164, *published here* 162 → 163, *receiving first public timestamp here* 103 → 104. The reconciliation holds: 59 + 104 = 163 published here, plus the one withheld, is 164.
 
 **2026-12-25 — heartbank.net's look changed inside the P-HN window, logged (no entry added; the total stays 163).**
 

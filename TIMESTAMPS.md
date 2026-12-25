@@ -1109,3 +1109,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | program/prediction-register | `.ots` → `.r41.ots` (Bitcoin-complete, 3 attestations); new `6d59c93ff20b…` *(calendar-only at stamping)* | `2026-12-25.sha256` | — *(not deposited yet)* | — *(rides the next index)* |
 
 *Note:* the first of the two notes was public from 24 December and carried no proof of its own until this stamp, which covers both.
+
+### 2026-12-25 (later) — `prediction-register`: P-HN2a registered before its window opens, and P-HN2's window to end early (founder: *"yes to all"*)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| program/prediction-register | `.ots` → `.r42.ots` (Bitcoin-complete); new `e159dc50485f…` *(calendar-only at stamping)* | *(rides the note that logs the minute, same day)* | — *(not deposited yet)* | — *(rides the next index)* |
