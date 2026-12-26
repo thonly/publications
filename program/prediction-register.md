@@ -355,6 +355,12 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-12-26 — P-HN2's window closes and P-HN2a's opens (no entry added; the total stays 164).**
+
+- **The minute, as the reading rules owed:** heartbank.net first served the drawings on its three shelves and its five list pages at **2026-12-26 09:03 UTC** (01:03 PST), seen from outside at 09:03:46. The founder approved it on 25 December (*"yes to all"*); P-HN2a had been public since 22:03 UTC that day.
+- **P-HN2**'s window is therefore 2026-11-30 21:05 UTC to 2026-12-26 09:03 UTC, about 25 and a half days. It is read once, with **P-HN1** and **P-HN3** after 28 February 2027. **P-HN2a**'s window is **2026-12-26 09:03 UTC to 2027-03-26 09:03 UTC**, read once after it closes.
+- **What did not change:** every word (all 62 pages compared, before and after), the shelves' documents, their order and their links. The only added words are *Pause* and *Play* on the list pages' own drawing button. No reading of any of the four has been made.
+
 **2026-12-25, later — one added (P-HN2a), and P-HN2's window ends early. Total now 164.**
 
 - The founder asked the same afternoon for drawings on the three shelves of heartbank.net's front door that had none (position papers, annual reports, press) and on its five list pages, knowing that it would end one test early: the substrate had held them back until the read, and he asked *"why wait until feb 28?"* The shelves keep their words, documents, order and links. This morning's note read a new look as leaving the window open. A picture placed on a shelf is a change to the shelf, so the reading rule applies as written: **P-HN2**'s window ends at the minute the drawings are first served, and a new entry begins.
