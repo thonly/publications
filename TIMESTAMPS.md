@@ -1127,3 +1127,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | program/prediction-register | `.ots` → `.r44.ots` (Bitcoin-complete, 3 attestations); new `2b778a4119b4…` *(calendar-only at stamping)* | the day's manifest, by the push | — *(not deposited)* | — *(rides the next index)* |
+
+### 2026-12-27 — `prediction-register`: deposit and index brought up to the current text (A869)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| program/prediction-register | unchanged text `2b778a4119b4…` *(calendar-only)* | `2026-12-28.sha256` | new version `10.5281/zenodo.25709506` | corpus 2.7.2 |
