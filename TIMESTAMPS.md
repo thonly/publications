@@ -1121,3 +1121,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | program/prediction-register | `.ots` → `.r43.ots` (Bitcoin-complete, 3 attestation(s); it covers P-HN2a before its window opened); new `931a503f0731…` *(calendar-only at stamping)* | `2026-12-26.sha256` | — *(not deposited yet)* | — *(rides the next index)* |
+
+### 2026-12-27 — `prediction-register`: heartbank.org's new link pictures logged inside the P-LP window (`3b3ebc6`)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| program/prediction-register | `.ots` → `.r44.ots` (Bitcoin-complete, 3 attestations); new `2b778a4119b4…` *(calendar-only at stamping)* | the day's manifest, by the push | — *(not deposited)* | — *(rides the next index)* |
