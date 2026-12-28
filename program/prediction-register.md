@@ -355,6 +355,12 @@ Predictions are added, never removed. A resolved prediction keeps its original w
 
 ## Revisions
 
+**2026-12-27 — heartbank.org's link pictures changed inside the P-LP window, logged (no entry added; the total stays 164).**
+
+- At 2026-12-28 01:29 UTC (2026-12-27 17:29 PST) a link shared from heartbank.org began to carry a new picture, one for `/` and one for `/km/`: the front page's own family kitchen by day, under the same headline, in place of white words on a black card. The founder approved it the same day, knowing the read is due on 22 January 2027.
+- **What did not change:** anything on either page. The two pages' own files are the same, byte for byte: the headline, the app button, the Khmer copy, the storyboard, and the picture's written description. So by the reading rules the window for **P-LP2a** and **P-LP3** continues.
+- **What it can move:** who arrives, by a shared link. A chat app may go on showing the old picture for a while, so the change reaches people gradually after this minute. The read therefore also gives **P-LP2a** and **P-LP3** for each side of it, beside the minute logged on 24 December, with the visits in each. **P-LP1** (search clicks) is read as registered. This note was written without looking at any of the numbers.
+
 **2026-12-26 — P-HN2's window closes and P-HN2a's opens (no entry added; the total stays 164).**
 
 - **The minute, as the reading rules owed:** heartbank.net first served the drawings on its three shelves and its five list pages at **2026-12-26 09:03 UTC** (01:03 PST), seen from outside at 09:03:46. The founder approved it on 25 December (*"yes to all"*); P-HN2a had been public since 22:03 UTC that day.
