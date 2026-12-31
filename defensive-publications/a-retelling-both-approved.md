@@ -28,7 +28,7 @@ A thank-you is the first of these. It is one person making another's goodness kn
 
 This paper describes a way to let the goodness travel and leave the two people at home. It retells the kindness as a short drawn film, with the circumstances changed, only if both of them approve it, and with a record that lets a stranger check that something real stands behind it without learning whose.
 
-*(The passage is cited as a recognition, tier: flourish. It also cuts against one feature of the design, which §4.2 states. Deleting the passage changes nothing in the mechanism.)*
+*(The passage is cited as a recognition, tier: flourish. It also shaped one choice, stated in §4.1: only the person who wrote the thank-you may start a retelling. Deleting the passage changes nothing in the mechanism.)*
 
 ---
 
@@ -46,7 +46,7 @@ The authors cite three earlier disclosures of their own, each with the date fixe
 
 This defensive publication discloses a consent and record mechanism for **AI-generated video that retells a real act of kindness between two private people**. Existing practice already disguises real people in documentary film with synthetic faces, turns a thank-you note or a submitted story into a generated clip, asks a story's sender for permission and changes names and places, publishes advertising only when every approver has approved, and proves membership in a group without saying which member. None of these, in the searches reported here, has **the two people inside the story approve a disguised retelling of it, neither of them shown, with a record a stranger can check without learning who they are.**
 
-In the mechanism, a person who wrote a thank-you may leave a standing permission for it to be retold, off by default. The person thanked may ask for a retelling; without that permission the request ends exactly as an unanswered one does. The retelling is disguised on their own device before any outside model sees it, anchored by one new sentence that states the kindness without disguise, and checked privately on each person's device for details that could still point to them. Both approve the script, a visibly drawn film is generated, and both approve the exact final file. A refusal from either ends it and looks no different from nothing having happened. The released film says it was inspired by a recorded thank-you, was made with AI and had its details changed. A record bound to the file lets a viewer check that a thank was recorded before the film and that both people approved it: at first on the operator's word, labeled as such, and in the disclosed stronger form by a zero-knowledge proof. The film earns no money and no reputation, is not ranked, and one recorded thank can stand behind only one film. A variant applies the same rule at capture: camera glasses whose only output, even to the wearer, is a drawn retelling.
+In the mechanism, only the person who wrote a thank-you may ask for it to be retold, and the person thanked approves or lets the request lapse. The retelling is disguised on the writer's own device before any outside model sees it, anchored by one new sentence that states the kindness without disguise, and checked privately on each person's device for details that could still point to them. Both approve the script, a visibly drawn film is generated, and both approve the exact final file. A refusal from either ends it and looks no different from nothing having happened. The released film says it was inspired by a recorded thank-you, was made with AI and had its details changed. A record bound to the file lets a viewer check that a thank was recorded before the film and that both people approved it: at first on the operator's word, labeled as such, and in the disclosed stronger form by a zero-knowledge proof. The film earns no money and no reputation, is not ranked, and one recorded thank can stand behind only one film. A variant applies the same rule at capture: camera glasses whose only output, even to the wearer, is a drawn retelling.
 
 The design lowers the risk that the two are recognized. It does not remove it. An approval shows that a key pressed, never that a person consented freely, and no record here shows that the kindness happened. Whether such a film moves anyone to kindness is untested.
 
@@ -133,8 +133,8 @@ Part (d) was predicted to be only narrowed and proved to be ordinary public prac
 
 | Role | Who | What they hold |
 |---|---|---|
-| **writer** | the person who wrote the thank-you; usually the one helped | a passkey; a standing permission, off by default |
-| **thanked** | the person the thank-you was written to; the one who helped | a passkey; the request |
+| **writer** | the person who wrote the thank-you; usually the one helped | a passkey; the request |
+| **thanked** | the person the thank-you was written to; the one who helped | a passkey |
 | **operator** | the service that keeps the record of thanks and serves films | a public append-only log |
 | **maker** | the service that renders the drawn film from a script | the disguised script only |
 | **viewer** | anyone | the film file and the log |
@@ -148,14 +148,14 @@ Writer and thanked are adults. Each uses their own key on their own device.
   ------                        -------                     ----------------
   writes a thank  ------------> receives it
   [recorded in the log, dated]
-  may set: "may be retold"
-  (off by default)
-                                asks for a retelling
-                                |
-                                v
-                        DISGUISE ON THE DEVICE
-                        + one new true sentence
-                        + list of changed kinds (never published)
+  asks for a retelling
+  |
+  v
+  DISGUISE ON THE DEVICE
+  + one new true sentence
+  + list of changed kinds (shown to both, never published)
+  |
+  +---------------------------> the request arrives
                                 |
       private check <-----------+-----------> private check
       "could point to you"                    "could point to you"
@@ -187,17 +187,17 @@ The last row is the aim. The second is a limit: whoever keeps the thanks can rea
 
 ## 4 · Starting, and who may
 
-### 4.1 · The writer's permission is set in advance, quietly
+### 4.1 · Only the writer starts one
 
-The writer may set, as a standing preference and off by default, that thanks they write may be retold. It is not asked while they are writing. A thank-you composed under the question *may this become a film?* is written for an audience, and stops being the thing the film was meant to retell.
+A retelling begins when the person who wrote the thank-you asks for it. No one else can. The writer is usually the one who was helped, so the hardship in the story is theirs, and a film always begins as one person making another's goodness known. No one is ever in the position of asking for a film about their own good deed.
 
-The person thanked can always ask, from a place they have to go to, and is never told what the setting is. A request made where the setting is off reaches no one and ends, at the same fixed time, exactly as a refused or unanswered one does (§7.3).
+No surface prompts the writer to ask. There is no suggestion when a thank is written or delivered, no reminder, and no count of films made or not made. A thank-you composed under the question *may this become a film?* is written for an audience, and stops being the thing the film was meant to retell.
 
-### 4.2 · The person thanked asks
+### 4.2 · The person thanked approves or lets it lapse
 
-The person thanked asks for a retelling; no surface prompts them to. There is no suggestion after a thank arrives, no reminder, and no count of films made or not made.
+The request goes to the person thanked, who may approve the script and then the file, or do nothing. Their approval is needed because the film is about what they did, and someone who knows them may recognize it.
 
-This is where the preamble's passage cuts against the design: the person who helped is the one asking for a film about the help. Two things soften it and neither removes it. The words retold are the other person's praise, and neither of them is named. A **variant** removes the tension entirely: only the writer may start a retelling, so that the film is always one person making another's goodness known. The variant is disclosed here (§9.3).
+A **variant** is also disclosed, in which the person thanked asks and the writer has set a standing permission in advance (§9.3). The form described here is preferred to it.
 
 ### 4.3 · Adults only
 
@@ -217,7 +217,7 @@ No film is made under this design, because both cannot approve it. A story told 
 
 ### 5.1 · On the device, first
 
-The first step is a rewriting of the thank-you into a script, done on the person's own device, by hand or by a model that runs there. Only the rewritten script leaves. A model used later, to enrich the telling or to draw it, receives a text that already has the circumstances changed.
+The first step is a rewriting of the thank-you into a script, done on the writer's own device, by hand or by a model that runs there. Only the rewritten script leaves. A model used later, to enrich the telling or to draw it, receives a text that already has the circumstances changed.
 
 This ordering matters more than the quality of any single rewrite. A disguise applied by a remote model requires sending that model the thing to be disguised.
 
@@ -309,9 +309,9 @@ Where possible the fingerprint is also computed by a checker the operator did no
 
 ### 7.3 · A refusal looks like nothing
 
-With only two people, a refusal cannot be hidden from the one who asked. It can be kept from looking like a refusal. A request ends after a fixed period, stated when it is made and never counted down. An explicit no is not reported when it is given. A refusal, an unanswered request and a permission that was never on all end at that same moment with the same screen: nothing. No reason is asked and no reminder is sent.
+With only two people, a refusal cannot be hidden from the one who asked. It can be kept from looking like a refusal. A request ends after a fixed period, stated when it is made and never counted down. An explicit no is not reported when it is given. A refusal and an unanswered request end at that same moment with the same screen: nothing. No reason is asked and no reminder is sent.
 
-This does not remove pressure. A person who has just been helped may find it hard to refuse the helper, in an app or across a table. Keeping the request quiet, never prompting it and never showing a countdown reduce the pressure the system itself adds, which is all a system can do.
+This does not remove pressure. The request travels from the person helped to the person who helped, who owes nothing, but it can still be awkward to refuse someone who is grateful, in an app or across a table. Keeping the request quiet, never prompting it and never showing a countdown reduce the pressure the system itself adds, which is all a system can do.
 
 ### 7.4 · Leaving
 
@@ -448,9 +448,9 @@ Rendering from a description is therefore public, and claim 11 is claimed only a
 - **More than two parties**, where a kindness was given by several people or to several: every adult in either role approves, and the proof carries a count per role.
 - **A different record of the gratitude** than a ledger: any dated, two-party record that can be committed to a public tree.
 
-### 9.3 · Only the writer may start
+### 9.3 · The person thanked asks, with the writer's standing permission
 
-The person helped is the only one who can ask for a retelling; the person thanked receives the request and approves or lets it lapse. This reverses §4.2 and removes the case in which the helper asks for a film of their own help.
+The writer may set, as a standing preference, off by default and never asked while they are writing, that thanks they write may be retold. The person thanked may then ask for a retelling, from a place they have to go to, and is never told what the setting is. A request made where the setting is off reaches no one and ends, at the same fixed time, exactly as a refused or unanswered one does. All else is unchanged. It is not the preferred form, because it lets the person who helped ask for a film about their own help.
 
 ---
 
@@ -499,12 +499,12 @@ Once a film's label and record are stripped, it is one more drawn story. The des
 
 ## 13 · Enumerated claims
 
-The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
+The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10 and 12 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
 
 1. A method of releasing a generated video retelling an act of kindness between two people, in which: a thank from one of them (the writer) to the other (the thanked) has been recorded with a date; a script is produced that changes identifying circumstances of the act; neither person is depicted; each of the two approves, by a cryptographic act of their own that is not published in any form naming them, the script and then the exact final file before release; the video is withheld unless both do; and a record bound to that file allows a party to check that the recorded thank predates the video and that both approved it, without learning who either is.
 2. The method of claim 1, in which one sentence stating the act without disguise is composed for the video, copied from no earlier text, approved by both, and presented with it, while the list of changed details is shown to the two and not published.
 3. The method of claim 1, in which the script with changed circumstances is produced on a device held by one of the two before any remote model receives any of the content, and the remote model receives only that script.
-4. The method of claim 1, in which a standing permission of the writer, off by default and not solicited when the thank is written, governs whether a retelling can proceed, a request may be made whether or not the permission is on, and an explicit refusal, an unanswered request and an absent permission end identically at the same fixed time.
+4. The method of claim 1, in which only the writer can request a retelling, no surface solicits the request, and an explicit refusal and an unanswered request end identically at a fixed time.
 5. The method of claim 1, in which each party is shown on their own device, before approving, the details of the script that could point to that party, each with a suggested change, the list being neither stored nor published and no numerical anonymity score being produced.
 6. The method of claim 1, in which the video is rendered in a visibly drawn style chosen by the two, the more cautious choice prevailing where they differ.
 7. The method of claim 1, in which the record consists of two zero-knowledge proofs, one per role, each showing knowledge of a secret whose commitment appears in a leaf of a published tree of recorded thanks, both disclosing a common value derived from a random number in that leaf, so that the two proofs concern one thank without identifying it.
@@ -512,6 +512,7 @@ The independent claims are 1 and 11. Each is what a quick search did not find (�
 9. The method of claim 1, in which the record is a statement signed by the operator after its private check, carrying the file's fingerprint and a coarse period and no identifier of the parties or the thank, and labeled as resting on the operator's word.
 10. The method of claim 1, in which the released video earns no payment, adds to no reputation score and is not ordered by popularity.
 11. A wearable camera whose only output of a recording, to any person including its wearer, is a visibly drawn rendering of the whole scene, generated from a structured description of the scene and not from its pixels, in which words and place are disguised or removed along with faces, the captured image and sound being erased without an export path, and a nearby person's device can obtain from the wearable's secure hardware a signed reply showing that it runs in this mode.
+12. A variant of claim 4, in which the thanked person makes the request, a standing permission of the writer, off by default and not solicited when the thank is written, governs whether it can proceed, and an explicit refusal, an unanswered request and an absent permission end identically at the same fixed time.
 
 ---
 
@@ -525,7 +526,7 @@ The independent claims are 1 and 11. Each is what a quick search did not find (�
 
 **The record can be laundered.** Two people can agree to approve a fiction, and the film then carries a line that lends it weight. The line is worded to claim only what was checked, and a viewer may still read more into it.
 
-**The person who helped publishes their own help.** Where the person thanked starts the retelling, that is what it is, however well hidden. The variant in §9.3 avoids it.
+**The person who helped still consents to publishing their own help.** Only the writer can start a retelling, and the person thanked does approve it. In the variant of §9.3 they also start it.
 
 **The keeper of the thanks can tell.** An operator that holds the words of a thank can set them beside a film and match the two. The proof of §8.3 hides the pair from the public and not from that operator.
 
@@ -570,7 +571,7 @@ A thank-you says that someone was good. Until now it could stay private and safe
 
 ## Author Contributions and AI Disclosure
 
-**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score. He ruled on the design choices.
+**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score. He ruled on the original design and, after review, that only the writer of a thank may start a retelling. The other limits added in review are the authors' proposals.
 
 **Miss Aquarius℠** (AI co-author) proposed the two-party approval, the disguise and check rules, the record's two forms and the answer against a score, conducted the searches with the author's approval, and drafted this paper. An adversarial reading before drafting broke the unqualified claims of safety, of consent and of a public check, and the text reflects it.
 
