@@ -1156,4 +1156,4 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
-| defensive-publications/a-retelling-both-approved | `.ots` → `.r3.ots` *(calendar-only when retired; the upgrade run completes it)*; new *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text (`c622c9b`) | — *(not deposited)* | corpus 2.7.6, held |
+| defensive-publications/a-retelling-both-approved | `.ots` → `.r3.ots` *(calendar-only when retired; the upgrade run completes it)*; new *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text (`d8b344b`); the third text's are in `d561e12` | — *(not deposited)* | corpus 2.7.6, held |
