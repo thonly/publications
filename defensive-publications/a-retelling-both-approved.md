@@ -308,7 +308,7 @@ A disguised story has had its facts thinned. Music can carry what it felt like w
 
 A music model outside the device receives only the disguised lyrics and a description of mood, never the thank-you.
 
-**A song can leave its film.** An audio track lifted from it has no drawing, no line and no record, and a writer who shares or sings the song under their own name ties themselves to the film. Both are told this before they press. A song released alone is not a retelling in this paper's sense unless the same two approvals and record are made over its own file (§9.2).
+**A song can leave its film.** An audio track lifted from it has no drawing, no line and no record, and a writer who shares or sings the song under their own name ties themselves to the film. Both are told this before they press. A song released alone is not a retelling in this paper's sense unless the same two approvals and record are made over its own file (§9.4).
 
 **Nothing is claimed for the song itself.** Services that have an AI write and sing a song about a person and add a video are already offered [34]. This section was added after the two searches of 2026-12-31 and was not searched as they were; claim 13 is a dependent claim on the whole method.
 
@@ -379,14 +379,15 @@ with a proof, given to the operator and not published, that the leaf is the hash
      the leaf made of the two ids in role order and r
        is in the tree with root R,
      my role is (writer | thanked),
-   and I publish  N = H( "retelling" , r )
+   and I publish  N = H( "retelling" , K , r )
    with F, the fingerprint of this script or this file,
-   as a public input of the proof.
+   and K, its kind (film or standalone song, §9.4),
+   as public inputs of the proof.
 ```
 
 The secret `s` is released to the proof only after the device has verified its holder, so making the proof is the approval. The proof holds for `F` and no other file. No signature and no public key is published.
 
-**What the log accepts.** The two proofs over the script are logged together, and only when both exist, so one person's approval is never published alone. A release then enters the log only if two proofs arrive with the same root `R`, the same value `N`, opposite roles and the same fingerprint `F`; and only if `N` has not been used by a different film.
+**What the log accepts.** The two proofs over the script are logged together, and only when both exist, so one person's approval is never published alone. A release then enters the log only if two proofs arrive with the same root `R`, the same value `N`, opposite roles, the same kind `K` and the same fingerprint `F`; and only if `N` has not been used by a different release. A release whose file is not of its stated kind fails the check.
 
 **What a viewer checks.** The viewer computes the file's fingerprint, reads the entry, verifies both proofs, and confirms that `R` was published before the proofs over the script were logged.
 
@@ -401,7 +402,7 @@ The secret `s` is released to the proof only after the device has verified its h
      +--> roles differ, same N, N unused elsewhere?    yes/no
 ```
 
-The shared value `N` does two jobs. It shows that the two proofs concern the same recorded thank without saying which, and, because each thank has one leaf, it lets one thank stand behind only one film.
+The shared value `N` does two jobs. It shows that the two proofs concern the same recorded thank without saying which, and, because each thank has one leaf and the kind is part of `N`, it lets one thank stand behind at most one film and one standalone song. The two values do not link the film to the song by themselves, but the words the two share do.
 
 **What the operator can and cannot tell.** The operator knows which leaf belongs to which thank. It does not know `r`, so it cannot compute `N` and the proofs do not tie a film to a leaf. A simpler variant in which the operator chooses `r` is also disclosed, and there it can. **In every variant, an operator that holds the words of a thank could match a film to it by reading both**; the proof hides the two people from the public, not from whoever keeps the thanks.
 
@@ -475,16 +476,23 @@ The writer may set, as a standing preference, off by default and never asked whi
 
 ### 9.4 · A listening room for the songs
 
-The songs can also be heard on their own, in a free listening room that works like a radio: the listener does not choose what comes next.
+The songs can also be heard on their own, in a free listening room. It finds new songs the way a radio does: the listener does not choose which unheard song comes next. A song once heard is theirs to return to.
 
 | Rule | Reason |
 |---|---|
 | a song plays only if the writer offers it and the person thanked approves, with both approvals and the record made over its own audio file | a song without its film needs its own (§6.4) |
-| either may withdraw it | it is theirs |
-| the order comes from a list committed first and a random value no one can choose, as in the authors' earlier disclosure [35] | no one, the operator included, decides which song is heard |
-| no play counts, likes, ratings, followers or artist pages | nothing to win (§10) |
+| either may withdraw it; the room stops playing it, and its app removes a kept copy when next connected | it is theirs |
+| unheard songs come in an order from a list committed first and a random value no one can choose, as in the authors' earlier disclosure [35] | no one, the operator included, decides which new song is heard |
+| a listener may keep any song they have heard, replay it and put kept songs in playlists of their own | a song is learned by hearing it again |
+| a listener may narrow the draw by what they choose, such as language, musical style or mood; within that, the order is still drawn | a listener's own taste, without anyone steering it |
+| nothing is recommended from what a listener plays or skips | a system that learns what holds a listener starts to compete to hold them |
+| no play counts, likes, ratings, followers or artist pages; kept songs and playlists stay on the listener's device | nothing to win (§10) |
 | listening is free and a song earns nothing | the same |
 | the line of §8.5 is spoken before the song and shown while it plays | audio has no drawing to say what it is |
+
+A server that delivers audio can see which songs a device asks it for; a kept song plays without asking.
+
+**Withdrawal has limits.** The room can stop offering a song, but it cannot recall a copy made elsewhere, or a refrain someone already knows by heart, and that refrain is the one undisguised sentence. Both are told this before they press.
 
 A song can be learned by heart. Its refrain, the one true sentence, can then travel in a listener's memory, sung by someone who never saw the film and does not know whose it was. Whether listeners will return to a song about strangers is not known. The measure proposed is whether they go on to thank someone, not how long they listen.
 
@@ -497,7 +505,7 @@ A record that stands behind a touching film is worth faking only if the film can
 - The film earns no money and takes no payments or tips.
 - It adds nothing to anyone's reputation or score, and views count toward nothing.
 - Films are not ranked by views or by any measure of popularity.
-- One recorded thank stands behind one film.
+- One recorded thank stands behind at most one film and one standalone song (§9.4).
 - It names no one, so it cannot build anyone's following.
 
 This takes away most of the reason to manufacture one. It does not take away all of it: a person may fake a kindness for reasons no system pays.
@@ -536,7 +544,7 @@ Once a film's label and record are stripped, it is one more drawn story. The des
 
 ## 13 · Enumerated claims
 
-The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10 and 12 to 14 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
+The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10 and 12 to 15 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
 
 1. A method of releasing a generated video retelling an act of kindness between two people, in which: a thank from one of them (the writer) to the other (the thanked) has been recorded with a date; a script is produced that changes identifying circumstances of the act; neither person is depicted; each of the two approves, by a cryptographic act of their own that is not published in any form naming them, the script and then the exact final file before release; the video is withheld unless both do; and a record bound to that file allows a party to check that the recorded thank predates the video and that both approved it, without learning who either is.
 2. The method of claim 1, in which one sentence stating the act without disguise is composed for the video, copied from no earlier text, approved by both, and presented with it, while the list of changed details is shown to the two and not published.
@@ -545,13 +553,14 @@ The independent claims are 1 and 11. Each is what a quick search did not find (�
 5. The method of claim 1, in which each party is shown on their own device, before approving, the details of the script that could point to that party, each with a suggested change, the list being neither stored nor published and no numerical anonymity score being produced.
 6. The method of claim 1, in which the video is rendered in a visibly drawn style chosen by the two, the more cautious choice prevailing where they differ.
 7. The method of claim 1, in which the record consists of two zero-knowledge proofs, one per role, each showing knowledge of a secret whose commitment appears in a leaf of a published tree of recorded thanks, both disclosing a common value derived from a random number in that leaf, so that the two proofs concern one thank without identifying it.
-8. The method of claim 7, in which the operator accepts exactly one leaf for each recorded thank, on proof that the leaf commits to those two parties in role order and without learning the random number, and the common value is refused if already used by another video, so that one recorded thank supports one video.
+8. The method of claim 7, in which the operator accepts exactly one leaf for each recorded thank, on proof that the leaf commits to those two parties in role order and without learning the random number, and the common value is derived from that number and the kind of release, video or standalone audio, and is refused if already used by another release of the same kind, so that one recorded thank supports at most one video and at most one standalone song.
 9. The method of claim 1, in which the record is a statement signed by the operator after its private check, carrying the file's fingerprint and a coarse period and no identifier of the parties or the thank, and labeled as resting on the operator's word.
 10. The method of claim 1, in which the released video earns no payment, adds to no reputation score and is not ordered by popularity.
 11. A wearable camera whose only output of a recording, to any person including its wearer, is a visibly drawn rendering of the whole scene, generated from a structured description of the scene and not from its pixels, in which words and place are disguised or removed along with faces, the captured image and sound being erased without an export path, and a nearby person's device can obtain from the wearable's secure hardware a signed reply showing that it runs in this mode.
 12. A variant of claim 4, in which the thanked person makes the request, a standing permission of the writer, off by default and not solicited when the thank is written, governs whether it can proceed, and an explicit refusal, an unanswered request and an absent permission end identically at the same fixed time.
 13. The method of claim 1, in which the video carries a generated instrumental underscore by default and sung lyrics only at the writer's request, the lyrics being written only from the disguised script and put to the same private check, the sung voice being neither party's and imitating no identifiable performer, and both approvals covering the file with its sound.
-14. The method of claim 13, in which songs released with their own two approvals and record over their own audio file are played to listeners in an order computed from a list committed first and a random value no party can choose, with no play count, rating or following kept, shown or used to order them, and no payment for listening to them.
+14. The method of claim 13, in which songs released with their own two approvals and record over their own audio file are offered to a listener who has not heard them in an order computed from a list committed first and a random value no party can choose, with no play count, rating or following kept, shown or used to order them, and no payment for listening to them.
+15. The method of claim 14, in which a listener's device keeps songs the listener has heard, replays them and arranges them in lists the listener makes, narrows the computed order only by attributes the listener chooses, and selects no song from a record of what the listener has played or skipped; and in which a withdrawn song is no longer offered and the device removes its kept copy when next connected.
 
 ---
 
@@ -614,7 +623,7 @@ A thank-you says that someone was good. Until now it could stay private and safe
 
 ## Author Contributions and AI Disclosure
 
-**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score; and, on reading the first version, that a generated song and score could carry the story's feeling; and that such songs could be listened to for their own sake and learned by heart. He ruled on the original design, after review that only the writer of a thank may start a retelling, and that a quiet underscore is the default sound. The other limits added in review are the authors' proposals.
+**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score; and, on reading the first version, that a generated song and score could carry the story's feeling; that such songs could be listened to for their own sake and learned by heart; and that listeners should have playlists. He ruled on the original design, after review that only the writer of a thank may start a retelling, and that a quiet underscore is the default sound. The other limits added in review are the authors' proposals.
 
 **Miss Aquarius℠** (AI co-author) proposed the two-party approval, the disguise and check rules, the record's two forms and the answer against a score, conducted the searches with the author's approval, and drafted this paper. An adversarial reading before drafting broke the unqualified claims of safety, of consent and of a public check, and the text reflects it.
 
