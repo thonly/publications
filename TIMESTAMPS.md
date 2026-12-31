@@ -1157,3 +1157,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | defensive-publications/a-retelling-both-approved | `.ots` → `.r3.ots` *(calendar-only when retired; the upgrade run completes it)*; new *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text (`d8b344b`); the third text's are in `d561e12` | — *(not deposited)* | corpus 2.7.6, held |
+
+### 2026-12-31 — `a-retelling-both-approved` revised: replay and listener playlists; one film and one song per thank; the limits of withdrawal (founder: *"yes; listeners can also get personalized playlists like Spotify?"*)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| defensive-publications/a-retelling-both-approved | `.ots` → `.r4.ots` (Bitcoin-complete); new *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text (`d98e31f`); the fourth text's are in `d8b344b` | — *(not deposited)* | corpus 2.7.7, held |
