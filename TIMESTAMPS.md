@@ -1133,3 +1133,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | program/prediction-register | unchanged text `2b778a4119b4…` *(calendar-only)* | `2026-12-28.sha256` | new version `10.5281/zenodo.25709506` | corpus 2.7.2 |
+
+### 2026-12-31 — `a-retelling-both-approved`: new defensive publication, B-Story (founder: *"yes"*)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| defensive-publications/a-retelling-both-approved | new `80095be47d86…` *(calendar-only at stamping)* | `2026-12-31.sha256` | — *(not deposited: full census and model round owed)* | corpus 2.7.3, held (readable, not served) |
