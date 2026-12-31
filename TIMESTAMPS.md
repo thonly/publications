@@ -1145,3 +1145,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | defensive-publications/a-retelling-both-approved | `.ots` → `.r1.ots` (⚠️ retired while still calendar-only, about 30 minutes after stamping; the upgrade job completes it); new `b471fb082582…` *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text; the first text's tokens are in commit `98fd05b` | — *(not deposited)* | corpus 2.7.4, held |
+
+### 2026-12-31 — `a-retelling-both-approved` revised: sound (founder: *"yes; all excellent; you read my mind: the quiet underscore is the right default"*)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| defensive-publications/a-retelling-both-approved | `.ots` → `.r2.ots` (Bitcoin-complete); `.r1.ots`, retired while pending, is complete too; new *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text; the second text's tokens are in commit `3a07c71` | — *(not deposited)* | corpus 2.7.5, held |
