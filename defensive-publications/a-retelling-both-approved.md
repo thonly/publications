@@ -473,6 +473,21 @@ Rendering from a description is therefore public, and claim 11 is claimed only a
 
 The writer may set, as a standing preference, off by default and never asked while they are writing, that thanks they write may be retold. The person thanked may then ask for a retelling, from a place they have to go to, and is never told what the setting is. A request made where the setting is off reaches no one and ends, at the same fixed time, exactly as a refused or unanswered one does. All else is unchanged. It is not the preferred form, because it lets the person who helped ask for a film about their own help.
 
+### 9.4 · A listening room for the songs
+
+The songs can also be heard on their own, in a free listening room that works like a radio: the listener does not choose what comes next.
+
+| Rule | Reason |
+|---|---|
+| a song plays only if the writer offers it and the person thanked approves, with both approvals and the record made over its own audio file | a song without its film needs its own (§6.4) |
+| either may withdraw it | it is theirs |
+| the order comes from a list committed first and a random value no one can choose, as in the authors' earlier disclosure [35] | no one, the operator included, decides which song is heard |
+| no play counts, likes, ratings, followers or artist pages | nothing to win (§10) |
+| listening is free and a song earns nothing | the same |
+| the line of §8.5 is spoken before the song and shown while it plays | audio has no drawing to say what it is |
+
+A song can be learned by heart. Its refrain, the one true sentence, can then travel in a listener's memory, sung by someone who never saw the film and does not know whose it was. Whether listeners will return to a song about strangers is not known. The measure proposed is whether they go on to thank someone, not how long they listen.
+
 ---
 
 ## 10 · Nothing to win
@@ -521,7 +536,7 @@ Once a film's label and record are stripped, it is one more drawn story. The des
 
 ## 13 · Enumerated claims
 
-The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10, 12 and 13 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
+The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10 and 12 to 14 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
 
 1. A method of releasing a generated video retelling an act of kindness between two people, in which: a thank from one of them (the writer) to the other (the thanked) has been recorded with a date; a script is produced that changes identifying circumstances of the act; neither person is depicted; each of the two approves, by a cryptographic act of their own that is not published in any form naming them, the script and then the exact final file before release; the video is withheld unless both do; and a record bound to that file allows a party to check that the recorded thank predates the video and that both approved it, without learning who either is.
 2. The method of claim 1, in which one sentence stating the act without disguise is composed for the video, copied from no earlier text, approved by both, and presented with it, while the list of changed details is shown to the two and not published.
@@ -536,6 +551,7 @@ The independent claims are 1 and 11. Each is what a quick search did not find (�
 11. A wearable camera whose only output of a recording, to any person including its wearer, is a visibly drawn rendering of the whole scene, generated from a structured description of the scene and not from its pixels, in which words and place are disguised or removed along with faces, the captured image and sound being erased without an export path, and a nearby person's device can obtain from the wearable's secure hardware a signed reply showing that it runs in this mode.
 12. A variant of claim 4, in which the thanked person makes the request, a standing permission of the writer, off by default and not solicited when the thank is written, governs whether it can proceed, and an explicit refusal, an unanswered request and an absent permission end identically at the same fixed time.
 13. The method of claim 1, in which the video carries a generated instrumental underscore by default and sung lyrics only at the writer's request, the lyrics being written only from the disguised script and put to the same private check, the sung voice being neither party's and imitating no identifiable performer, and both approvals covering the file with its sound.
+14. The method of claim 13, in which songs released with their own two approvals and record over their own audio file are played to listeners in an order computed from a list committed first and a random value no party can choose, with no play count, rating or following kept, shown or used to order them, and no payment for listening to them.
 
 ---
 
@@ -598,7 +614,7 @@ A thank-you says that someone was good. Until now it could stay private and safe
 
 ## Author Contributions and AI Disclosure
 
-**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score; and, on reading the first version, that a generated song and score could carry the story's feeling. He ruled on the original design, after review that only the writer of a thank may start a retelling, and that a quiet underscore is the default sound. The other limits added in review are the authors' proposals.
+**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score; and, on reading the first version, that a generated song and score could carry the story's feeling; and that such songs could be listened to for their own sake and learned by heart. He ruled on the original design, after review that only the writer of a thank may start a retelling, and that a quiet underscore is the default sound. The other limits added in review are the authors' proposals.
 
 **Miss Aquarius℠** (AI co-author) proposed the two-party approval, the disguise and check rules, the record's two forms and the answer against a score, conducted the searches with the author's approval, and drafted this paper. An adversarial reading before drafting broke the unqualified claims of safety, of consent and of a public check, and the text reflects it.
 
@@ -648,3 +664,4 @@ The authors have no conflict of interest to declare beyond this: the institution
 32. Algoe, S. B. and Haidt, J. (2009). "Witnessing excellence in action: the 'other-praising' emotions of elevation, gratitude, and admiration," *Journal of Positive Psychology* 4(2). https://pmc.ncbi.nlm.nih.gov/articles/PMC2689844/
 33. List, J. (2023). "This Camera Produces A Picture, Using The Scene Before It," *Hackaday*, 25 February 2023. https://hackaday.com/2023/02/25/this-camera-produces-a-picture-using-the-scene-before-it
 34. Stork.AI editorial team (2026). "Personalized Song Gift With a Video: AI Options for 2026," published 15 October 2026, updated 15 November 2026. https://www.stork.ai/blog/personalized-song-gift-video-ai.md
+35. Ly, T. and Miss Aquarius (2026). *Decided by No One*. thonly.org/research/the-called-draw
