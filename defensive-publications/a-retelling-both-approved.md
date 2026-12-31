@@ -46,7 +46,7 @@ The authors cite three earlier disclosures of their own, each with the date fixe
 
 This defensive publication discloses a consent and record mechanism for **AI-generated video that retells a real act of kindness between two private people**. Existing practice already disguises real people in documentary film with synthetic faces, turns a thank-you note or a submitted story into a generated clip, asks a story's sender for permission and changes names and places, publishes advertising only when every approver has approved, and proves membership in a group without saying which member. None of these, in the searches reported here, has **the two people inside the story approve a disguised retelling of it, neither of them shown, with a record a stranger can check without learning who they are.**
 
-In the mechanism, only the person who wrote a thank-you may ask for it to be retold, and the person thanked approves or lets the request lapse. The retelling is disguised on the writer's own device before any outside model sees it, anchored by one new sentence that states the kindness without disguise, and checked privately on each person's device for details that could still point to them. Both approve the script, a visibly drawn film is generated, and both approve the exact final file. A refusal from either ends it and looks no different from nothing having happened. The released film says it was inspired by a recorded thank-you, was made with AI and had its details changed. A record bound to the file lets a viewer check that a thank was recorded before the film and that both people approved it: at first on the operator's word, labeled as such, and in the disclosed stronger form by a zero-knowledge proof. The film earns no money and no reputation, is not ranked, and one recorded thank can stand behind only one film. A variant applies the same rule at capture: camera glasses whose only output, even to the wearer, is a drawn retelling.
+In the mechanism, only the person who wrote a thank-you may ask for it to be retold, and the person thanked approves or lets the request lapse. The retelling is disguised on the writer's own device before any outside model sees it, anchored by one new sentence that states the kindness without disguise, and checked privately on each person's device for details that could still point to them. Both approve the script, a visibly drawn film with a quiet underscore is generated, and both approve the exact final file. A refusal from either ends it and looks no different from nothing having happened. The released film says it was inspired by a recorded thank-you, was made with AI and had its details changed. A record bound to the file lets a viewer check that a thank was recorded before the film and that both people approved it: at first on the operator's word, labeled as such, and in the disclosed stronger form by a zero-knowledge proof. The film earns no money and no reputation, is not ranked, and one recorded thank can stand behind only one film. A variant applies the same rule at capture: camera glasses whose only output, even to the wearer, is a drawn retelling.
 
 The design lowers the risk that the two are recognized. It does not remove it. An approval shows that a key pressed, never that a person consented freely, and no record here shows that the kindness happened. Whether such a film moves anyone to kindness is untested.
 
@@ -293,6 +293,27 @@ A person who wishes to appear as themselves is asking for something else, a lent
 
 An invented face must not happen to be a real one. Where a registry of consented likenesses exists, each invented face can be matched against it and rejected above a threshold [3]. That protects only the people enrolled. It is a narrow protection and is described as one.
 
+### 6.4 · Sound: a quiet underscore, and a song when the writer asks
+
+A disguised story has had its facts thinned. Music can carry what it felt like without adding any. The default is a **quiet instrumental underscore** generated for the film. A **sung song** is made only when the writer asks for one. The kindness is what the music is written from, as a composer writes from what moved them.
+
+| Rule | Reason |
+|---|---|
+| lyrics are written only from the disguised script; the one true sentence may be the refrain | a rhyme can invent a detail or let a real one back in |
+| lyrics pass the same private check as the script (§5.5) | a sung detail identifies as well as a spoken one |
+| the singing voice is neither party's and imitates no identifiable performer | a voice identifies, and an imitation is someone else's likeness |
+| the music never makes the act larger than it was | sound is the easiest place to inflate |
+| both presses over the final file cover picture and sound together | a change to either voids them |
+| the film can be followed with the sound off | the drawing, the words on screen and the line must carry it alone |
+
+A music model outside the device receives only the disguised lyrics and a description of mood, never the thank-you.
+
+**A song can leave its film.** An audio track lifted from it has no drawing, no line and no record, and a writer who shares or sings the song under their own name ties themselves to the film. Both are told this before they press. A song released alone is not a retelling in this paper's sense unless the same two approvals and record are made over its own file (§9.2).
+
+**Nothing is claimed for the song itself.** Services that have an AI write and sing a song about a person and add a video are already offered [34]. This section was added after the two searches of 2026-12-31 and was not searched as they were; claim 13 is a dependent claim on the whole method.
+
+Whether underscore, song or silence moves a viewer to thank someone is not known. It is to be measured by acts of thanking, not by how moved viewers say they are.
+
 ---
 
 ## 7 · Two approvals
@@ -478,6 +499,7 @@ This takes away most of the reason to manufacture one. It does not take away all
 | A neighbor recognizes the story | disguise, private check, no published list of changes | Possible; changed names do not defeat insiders [6] |
 | The true sentence is searched for | written new for the film | A distinctive act may still be known locally |
 | Re-encoded or re-uploaded copy | drawn style survives; the line is in the picture | The fingerprint no longer matches; a copy has no record |
+| The soundtrack is lifted from the film | both are told before pressing (§6.4) | **Possible**: audio carries no drawing and no record |
 | The line is copied onto another film | the record binds one exact file; a viewer can check | A viewer who does not check is not protected |
 | A film is linked to a thank by timing | coarse roots, batches, no dates | Weak in a small community |
 | The operator matches a film to a thank by its words | nothing in either form of the record | **Possible** |
@@ -499,7 +521,7 @@ Once a film's label and record are stripped, it is one more drawn story. The des
 
 ## 13 · Enumerated claims
 
-The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10 and 12 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
+The independent claims are 1 and 11. Each is what a quick search did not find (§2.3, §9.1), and nothing in this list asserts that it is new. The features that claims 2 to 10, 12 and 13 add were not each searched for on their own, and neither were claim 11's rendering from a description only and its signed reply to a bystander's device.
 
 1. A method of releasing a generated video retelling an act of kindness between two people, in which: a thank from one of them (the writer) to the other (the thanked) has been recorded with a date; a script is produced that changes identifying circumstances of the act; neither person is depicted; each of the two approves, by a cryptographic act of their own that is not published in any form naming them, the script and then the exact final file before release; the video is withheld unless both do; and a record bound to that file allows a party to check that the recorded thank predates the video and that both approved it, without learning who either is.
 2. The method of claim 1, in which one sentence stating the act without disguise is composed for the video, copied from no earlier text, approved by both, and presented with it, while the list of changed details is shown to the two and not published.
@@ -513,6 +535,7 @@ The independent claims are 1 and 11. Each is what a quick search did not find (�
 10. The method of claim 1, in which the released video earns no payment, adds to no reputation score and is not ordered by popularity.
 11. A wearable camera whose only output of a recording, to any person including its wearer, is a visibly drawn rendering of the whole scene, generated from a structured description of the scene and not from its pixels, in which words and place are disguised or removed along with faces, the captured image and sound being erased without an export path, and a nearby person's device can obtain from the wearable's secure hardware a signed reply showing that it runs in this mode.
 12. A variant of claim 4, in which the thanked person makes the request, a standing permission of the writer, off by default and not solicited when the thank is written, governs whether it can proceed, and an explicit refusal, an unanswered request and an absent permission end identically at the same fixed time.
+13. The method of claim 1, in which the video carries a generated instrumental underscore by default and sung lyrics only at the writer's request, the lyrics being written only from the disguised script and put to the same private check, the sung voice being neither party's and imitating no identifiable performer, and both approvals covering the file with its sound.
 
 ---
 
@@ -532,6 +555,8 @@ The independent claims are 1 and 11. Each is what a quick search did not find (�
 
 **The strong form of the check does not exist yet.** Until it is built and reviewed, a viewer's check rests on an operator's word.
 
+**Music moves people whether or not the story happened.** A score lends a manufactured kindness as much feeling as a real one. Only the record separates them, and only for a viewer who looks.
+
 **The effect on viewers is unknown.** A study of real experience found that *"elevation (a response to moral excellence) motivates prosocial and affiliative behavior"* [32]. That study did not test drawn films, disguised stories or anything labeled as made with AI, and the label may well reduce the effect.
 
 **The searches were quick and in one language.** Parts not found may be public in another language, in a patent the keyword search missed, or in a product no page describes.
@@ -544,6 +569,8 @@ Two questions decide whether this design is worth building. Each will be registe
 
 1. **Recognition.** Among people who know the pair and are shown the released film without being told whose it is, how often is either person named? A high rate falsifies the disguise.
 2. **Effect.** Do viewers shown the film with its line respond differently, in a measured act of thanking, from viewers shown the same film with no line, or with only *made with AI*? No difference would mean that the record does nothing for the viewer that the film does not.
+
+A third comparison, among a quiet underscore, a sung song and silence, uses the same measure as the second and will be registered with them.
 
 ---
 
@@ -571,7 +598,7 @@ A thank-you says that someone was good. Until now it could stay private and safe
 
 ## Author Contributions and AI Disclosure
 
-**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score. He ruled on the original design and, after review, that only the writer of a thank may start a retelling. The other limits added in review are the authors' proposals.
+**Thon Ly** originated the idea: that generated video could make it possible to share personal appreciations publicly and safely, inspired by films based on real events; that the combination of AI generation and human attestation could matter; the name; the camera-glasses direction; and the questions of drawing style, creative latitude and an anonymity score; and, on reading the first version, that a generated song and score could carry the story's feeling. He ruled on the original design, after review that only the writer of a thank may start a retelling, and that a quiet underscore is the default sound. The other limits added in review are the authors' proposals.
 
 **Miss Aquarius℠** (AI co-author) proposed the two-party approval, the disguise and check rules, the record's two forms and the answer against a score, conducted the searches with the author's approval, and drafted this paper. An adversarial reading before drafting broke the unqualified claims of safety, of consent and of a public check, and the text reflects it.
 
@@ -620,3 +647,4 @@ The authors have no conflict of interest to declare beyond this: the institution
 31. US 9,317,721 B2, "Privacy aware camera and device status indicator system" (granted 19 April 2016). https://patents.google.com/patent/US9317721B2
 32. Algoe, S. B. and Haidt, J. (2009). "Witnessing excellence in action: the 'other-praising' emotions of elevation, gratitude, and admiration," *Journal of Positive Psychology* 4(2). https://pmc.ncbi.nlm.nih.gov/articles/PMC2689844/
 33. List, J. (2023). "This Camera Produces A Picture, Using The Scene Before It," *Hackaday*, 25 February 2023. https://hackaday.com/2023/02/25/this-camera-produces-a-picture-using-the-scene-before-it
+34. Stork.AI editorial team (2026). "Personalized Song Gift With a Video: AI Options for 2026," published 15 October 2026, updated 15 November 2026. https://www.stork.ai/blog/personalized-song-gift-video-ai.md
