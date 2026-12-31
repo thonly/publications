@@ -1139,3 +1139,9 @@ The second submission (the presence call, §3.8, §8.5 and §12.1, and clause (v
 | paper | OTS | RFC 3161 | Zenodo | index |
 |---|---|---|---|---|
 | defensive-publications/a-retelling-both-approved | new `80095be47d86…` *(calendar-only at stamping)* | `2026-12-31.sha256` | — *(not deposited: full census and model round owed)* | corpus 2.7.3, held (readable, not served) |
+
+### 2026-12-31 — `a-retelling-both-approved` revised: only the writer of a thank starts a retelling (founder: *"writer"*)
+
+| paper | OTS | RFC 3161 | Zenodo | index |
+|---|---|---|---|---|
+| defensive-publications/a-retelling-both-approved | `.ots` → `.r1.ots` (⚠️ retired while still calendar-only, about 30 minutes after stamping; the upgrade job completes it); new `b471fb082582…` *(calendar-only at stamping)* | `2026-12-31.sha256`, rewritten for this text; the first text's tokens are in commit `98fd05b` | — *(not deposited)* | corpus 2.7.4, held |
